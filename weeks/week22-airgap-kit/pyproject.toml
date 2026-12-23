@@ -1,0 +1,31 @@
+[project]
+name = "airgap-kit"
+version = "0.1.0"
+description = "Week 22: build, verify and install Python bundles for machines with no internet"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "packaging>=24.2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.6"]
+
+[project.scripts]
+airgap = "airgap.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/airgap"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

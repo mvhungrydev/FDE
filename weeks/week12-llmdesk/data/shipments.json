@@ -1,0 +1,9 @@
+{
+  "SH-0007147": {"customer": "Caddo Ceramics", "status": "in_transit", "location": "Waco, TX hub", "promised_date": "2026-12-03", "carrier": "ShipFast Ground"},
+  "SH-0007143": {"customer": "Caddo Ceramics", "status": "exception", "location": "Fort Worth depot", "promised_date": "2026-11-19", "carrier": "ShipFast Ground", "note": "delivery attempt failed: dock closed"},
+  "SH-0002210": {"customer": "Mesa Tile", "status": "delivered", "location": "Austin, TX", "promised_date": "2026-11-12", "delivered_at": "2026-11-11", "carrier": "ShipFast Express"},
+  "SH-0003318": {"customer": "Pecos Hardware", "status": "in_transit", "location": "San Antonio hub", "promised_date": "2026-11-26", "carrier": "Lone Star Freight"},
+  "SH-0004402": {"customer": "Bayou Coffee", "status": "delivered", "location": "Houston, TX", "promised_date": "2026-11-20", "delivered_at": "2026-11-24", "carrier": "Partner LTL"},
+  "SH-0005590": {"customer": "Alamo Lighting", "status": "cancelled", "location": null, "promised_date": "2026-11-28", "carrier": "ShipFast Ground"},
+  "SH-0006021": {"customer": "Brazos Books", "status": "in_transit", "location": "El Paso hub", "promised_date": "2026-12-04", "carrier": "ShipFast Express"}
+}

@@ -1,0 +1,41 @@
+[project]
+name = "shipfast-mcp"
+version = "0.2.0"
+description = "Week 18: ShipFast MCP over HTTP, with OAuth, per-user access, confirmation and audit"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.20",
+    "llmdesk",
+    "mcp>=2.4,<3",
+    "pydantic>=2.9",
+    "pyjwt[crypto]>=2.10",
+    "pyyaml>=6.0",
+    "uvicorn>=0.32",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.6"]
+
+[project.scripts]
+shipfast-mcp = "shipfast_mcp.server:main"
+shipfast-mcp-http = "shipfast_mcp.http:main"
+shipfast-ask = "shipfast_mcp.bridge:main"
+
+[tool.uv.sources]
+llmdesk = { git = "https://github.com/mvhungrydev/llmdesk", tag = "v0.1.0" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shipfast_mcp"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

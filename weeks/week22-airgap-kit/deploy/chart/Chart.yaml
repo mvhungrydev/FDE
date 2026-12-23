@@ -1,0 +1,6 @@
+apiVersion: v2
+name: shipfast-mcp
+description: ShipFast's MCP server (Week 18) on Kubernetes, pulled from a private registry
+type: application
+version: 0.1.0
+appVersion: "0.2.0"

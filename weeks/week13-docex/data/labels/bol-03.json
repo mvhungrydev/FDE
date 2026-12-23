@@ -1,0 +1,49 @@
+{
+ "doc": "bol-03.txt",
+ "kind": "bol",
+ "outcome": "ok",
+ "expected": {
+  "bol_number": "SF-240150",
+  "ship_date": "2026-11-20",
+  "carrier": "ShipFast Express",
+  "pro_number": null,
+  "shipper": {
+   "name": "Bayou Coffee Co.",
+   "street": "1500 Navigation Blvd",
+   "city": "Houston",
+   "state": "TX",
+   "postal_code": "77003",
+   "country": "US"
+  },
+  "consignee": {
+   "name": "Hill Country Cafe Supply",
+   "street": "300 Main St",
+   "city": "Fredericksburg",
+   "state": "TX",
+   "postal_code": "78624",
+   "country": "US"
+  },
+  "items": [
+   {
+    "pieces": 6,
+    "description": "Roasted coffee beans in bags on pallet",
+    "weight_lb": 1080,
+    "freight_class": "55",
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 2,
+    "description": "Espresso machine parts (boxed)",
+    "weight_lb": 160,
+    "freight_class": "85",
+    "hazmat": false,
+    "un_number": null
+   }
+  ],
+  "total_pieces": 8,
+  "total_weight_lb": 1240,
+  "hazmat": false,
+  "special_instructions": "Driver needs pallet jack. Do not stack."
+ }
+}

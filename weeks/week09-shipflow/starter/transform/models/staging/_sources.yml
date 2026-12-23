@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: orders_feed
+        description: Every row from every daily file. One order appears once per change.
+      - name: customers

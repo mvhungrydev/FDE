@@ -1,0 +1,96 @@
+"""A threat model kept as data, checked like code.
+
+security/threats.yaml lists each threat to P3: the component, a STRIDE category, the
+OWASP LLM Top 10 (2026) entry if it applies, likelihood and impact (1-5), and the
+controls that address it. A control must point at evidence: a test that exists in this
+repository ("tests/test_x.py::test_name") or a document. A threat model whose evidence
+has quietly disappeared is worse than none, so the check fails when a test is renamed.
+"""
+
+from __future__ import annotations
+
+import ast
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import yaml
+
+STRIDE = {
+    "spoofing",
+    "tampering",
+    "repudiation",
+    "information_disclosure",
+    "denial_of_service",
+    "elevation_of_privilege",
+}
+OWASP_LLM_2026 = {
+    "LLM01": "Prompt Injection",
+    "LLM02": "Sensitive Information Disclosure",
+    "LLM03": "Excessive Agency",
+    "LLM04": "Supply Chain",
+    "LLM05": "Data and Model Poisoning",
+    "LLM06": "Unbounded Consumption",
+    "LLM07": "Misinformation",
+    "LLM08": "Hidden Context Exposure",
+    "LLM09": "Vector and Embedding Weaknesses",
+    "LLM10": "Improper Output Handling",
+}
+STATUSES = {"mitigated", "partly_mitigated", "accepted", "open"}
+
+
+@dataclass
+class Threat:
+    id: str
+    title: str
+    component: str
+    stride: str
+    likelihood: int
+    impact: int
+    status: str
+    owasp: str | None = None
+    controls: list[dict] = field(default_factory=list)
+    accepted_by: str | None = None
+
+    @property
+    def risk(self) -> int:
+        return self.likelihood * self.impact
+
+
+def load(path: Path) -> list[Threat]:
+    return [Threat(**raw) for raw in yaml.safe_load(path.read_text())["threats"]]
+
+
+def test_names(root: Path) -> set[str]:
+    """Every 'tests/file.py::test_function' that exists under root."""
+    names = set()
+    for path in sorted((root / "tests").rglob("test_*.py")):
+        tree = ast.parse(path.read_text())
+        rel = path.relative_to(root).as_posix()
+        names |= {
+            f"{rel}::{node.name}"
+            for node in ast.walk(tree)
+            if isinstance(node, ast.FunctionDef | ast.AsyncFunctionDef)
+            and node.name.startswith("test_")
+        }
+    return names
+
+
+def check(threats: list[Threat], root: Path) -> list[str]:
+    """Every problem in the threat model. Empty = it is complete and its evidence exists."""
+    # TODO 6: ids unique; known stride/owasp/status; scores 1-5; evidence exists;
+    raise NotImplementedError("TODO 6")
+
+
+def coverage(threats: list[Threat]) -> dict[str, list[str]]:
+    """Which OWASP LLM entries the model addresses, and which it does not mention."""
+    named = {t.owasp for t in threats if t.owasp}
+    return {"covered": sorted(named), "missing": sorted(set(OWASP_LLM_2026) - named)}
+
+
+def table(threats: list[Threat]) -> str:
+    rows = ["| Risk | Id | Threat | STRIDE | OWASP | Status |", "|---|---|---|---|---|---|"]
+    for t in sorted(threats, key=lambda t: (-t.risk, t.id)):
+        rows.append(
+            f"| {t.risk} | {t.id} | {t.title} | {t.stride} | {t.owasp or ''} | {t.status} |"
+        )
+    return "\n".join(rows)

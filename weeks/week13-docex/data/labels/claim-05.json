@@ -1,0 +1,21 @@
+{
+ "doc": "claim-05.txt",
+ "kind": "claim",
+ "outcome": "review",
+ "expected": {
+  "claimant_company": "Texoma Toys",
+  "contact_name": "Gus Lee",
+  "contact_email": "gus@texomatoys.com",
+  "shipment_id": null,
+  "delivered_date": null,
+  "damage_description": "Two boxes of kites arrived with all frames snapped.",
+  "damaged_items": [
+   "Box of kites",
+   "Box of kites"
+  ],
+  "claimed_amount_usd": null,
+  "photos_attached": true,
+  "noted_on_receipt": null,
+  "language": "en"
+ }
+}

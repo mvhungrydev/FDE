@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ClaudeOnBedrockMantle",
+      "Effect": "Allow",
+      "Action": ["bedrock-mantle:CreateInference"],
+      "Resource": ${mantle_model_arns}
+    },
+    {
+      "Sid": "DenyLongTermBearerTokens",
+      "Effect": "Deny",
+      "Action": ["bedrock-mantle:CallWithBearerToken"],
+      "Resource": "*",
+      "Condition": {"StringEquals": {"bedrock-mantle:bearerTokenType": "LONG_TERM"}}
+    },
+    {
+      "Sid": "ReadP3Data",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject"],
+      "Resource": "arn:aws:s3:::${data_bucket}/*"
+    }
+  ]
+}

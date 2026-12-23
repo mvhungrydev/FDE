@@ -1,0 +1,14 @@
+STRAIGHT BILL OF LADING - SHORT FORM - NOT NEGOTIABLE
+BOL No: SF-240117                                   Date: 11/14/2026
+Carrier: ShipFast Ground                            PRO No: 7704412
+
+SHIP FROM: Mesa Tile LLC, 2100 Industrial Pkwy, Austin, TX 78744
+SHIP TO:   Caddo Ceramics, 88 Kiln Rd, Waco, TX 76705
+
+| Pcs | Description                       | Weight (lb) | Class | HM |
+|-----|-----------------------------------|-------------|-------|----|
+| 4   | Porcelain floor tile, palletized  | 3,200       | 55    |    |
+| 1   | Grout and adhesive, palletized    | 640         | 60    |    |
+
+TOTAL: 5 pieces, 3,840 lb
+Special instructions: Liftgate required. Call 254-555-0110 before delivery.

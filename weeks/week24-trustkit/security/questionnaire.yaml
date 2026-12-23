@@ -1,0 +1,27 @@
+# A customer security questionnaire for P3. Answer every question for YOUR deployment,
+# with evidence (a file in this repo, a test, or a URL to an official source).
+questions:
+  - {id: Q01, area: Data, question: "What customer data does the system process, and for what purpose?"}
+  - {id: Q02, area: Data, question: "Is customer data used to train or improve any AI model? Cite the provider's terms."}
+  - {id: Q03, area: Data, question: "How long is each kind of data retained, by you and by the model provider?"}
+  - {id: Q04, area: Data, question: "In which regions is data stored and processed, including model inference?"}
+  - {id: Q05, area: Data, question: "How is personal data minimised before it reaches the model?"}
+  - {id: Q06, area: Data, question: "How is data encrypted in transit and at rest? Who controls the keys?"}
+  - {id: Q07, area: Access, question: "Who at your company can access our environment or data, and how is access granted, reviewed and revoked?"}
+  - {id: Q08, area: Access, question: "Is MFA enforced for all administrative access?"}
+  - {id: Q09, area: Access, question: "How are service credentials and API keys stored and rotated?"}
+  - {id: Q10, area: Access, question: "Describe the least-privilege model for the application's own identity."}
+  - {id: Q11, area: AI, question: "Which models are used, hosted where, and by which subprocessors?"}
+  - {id: Q12, area: AI, question: "How do you defend against prompt injection, including through documents and tool results?"}
+  - {id: Q13, area: AI, question: "Can the AI take actions on its own? What requires human approval?"}
+  - {id: Q14, area: AI, question: "How do you measure accuracy, and how do you detect when quality drops?"}
+  - {id: Q15, area: AI, question: "How do you prevent the model from revealing one customer's data to another?"}
+  - {id: Q16, area: AI, question: "How are prompts and model versions changed, tested and rolled back?"}
+  - {id: Q17, area: Operations, question: "What is logged, where, for how long, and who can read the logs?"}
+  - {id: Q18, area: Operations, question: "How would you detect and tell us about a security incident? Within what time?"}
+  - {id: Q19, area: Operations, question: "How are dependencies tracked and patched? Do you produce an SBOM?"}
+  - {id: Q20, area: Operations, question: "How is the software delivered and verified before installation?"}
+  - {id: Q21, area: Operations, question: "What is your backup, recovery and rollback process?"}
+  - {id: Q22, area: Compliance, question: "Do you hold a SOC 2 Type II report or equivalent? If not, what controls can you evidence?"}
+  - {id: Q23, area: Compliance, question: "Will you sign a BAA if the system processes PHI? Which components would be in scope?"}
+  - {id: Q24, area: Compliance, question: "List all subprocessors and the data each receives."}

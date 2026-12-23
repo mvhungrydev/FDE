@@ -1,0 +1,41 @@
+{
+ "doc": "bol-05.txt",
+ "kind": "bol",
+ "outcome": "ok",
+ "expected": {
+  "bol_number": "SF-240170",
+  "ship_date": "2026-11-21",
+  "carrier": "Partner LTL",
+  "pro_number": null,
+  "shipper": {
+   "name": "Brazos Books",
+   "street": "12 University Dr",
+   "city": "College Station",
+   "state": "TX",
+   "postal_code": "77840",
+   "country": "US"
+  },
+  "consignee": {
+   "name": "Llano Paper Co",
+   "street": "80 Mill St",
+   "city": "Llano",
+   "state": "TX",
+   "postal_code": "78643",
+   "country": "US"
+  },
+  "items": [
+   {
+    "pieces": 10,
+    "description": "Cartons of paperback books",
+    "weight_lb": 620,
+    "freight_class": "60",
+    "hazmat": false,
+    "un_number": null
+   }
+  ],
+  "total_pieces": 10,
+  "total_weight_lb": 620,
+  "hazmat": false,
+  "special_instructions": null
+ }
+}

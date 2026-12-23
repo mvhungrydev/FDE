@@ -1,0 +1,10 @@
+# One to three outcome metrics and at least one guardrail. Baselines are measured, not guessed.
+metrics:
+  - name:
+    unit:
+    baseline:
+    target:
+    direction:      # up or down
+    measured_by:
+    owner:
+    by:             # YYYY-MM-DD

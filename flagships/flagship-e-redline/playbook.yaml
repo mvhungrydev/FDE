@@ -1,0 +1,22 @@
+# Lone Star Freight's contract playbook, written with its general counsel.
+Governing Law:
+  preferred: [Texas]
+  acceptable: [Delaware, New York]
+  fallback: This Agreement is governed by the laws of the State of Texas.
+Cap On Liability:
+  unit: months
+  preferred_at_least: 12
+  acceptable_at_least: 6
+  fallback: each party's total liability shall not exceed the fees paid in the twelve (12)
+    months preceding the claim
+Notice Period To Terminate Renewal:
+  unit: days
+  preferred_at_most: 30
+  acceptable_at_most: 60
+  fallback: at least thirty (30) days before the end of the then-current term
+Uncapped Liability:
+  never: true
+  fallback: Delete; liability for unpaid fees is covered by the cap.
+Non-Compete:
+  never: true
+  fallback: Delete.

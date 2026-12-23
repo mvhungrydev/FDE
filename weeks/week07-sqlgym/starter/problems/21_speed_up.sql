@@ -1,0 +1,14 @@
+-- 21. Make this query at least 10x faster, WITHOUT changing it, by adding index(es).
+--     Write only CREATE INDEX statements in this file. The grader drops your old
+--     indexes, times the query, runs this file, and times it again.
+--
+--   SELECT occurred_at::date AS day, count(*) AS checkouts
+--   FROM events
+--   WHERE customer_id = 1234
+--     AND event_type = 'checkout'
+--     AND occurred_at >= timestamptz '2025-06-01 00:00:00+00'
+--     AND occurred_at <  timestamptz '2025-09-01 00:00:00+00'
+--   GROUP BY day
+--   ORDER BY day;
+
+-- Write your CREATE INDEX statement(s) below.

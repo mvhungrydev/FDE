@@ -1,0 +1,14 @@
+{
+ "columns": [
+  "customers_with_orders",
+  "repeat_customers",
+  "repeat_pct"
+ ],
+ "rows": [
+  [
+   4768,
+   4032,
+   "84.6"
+  ]
+ ]
+}

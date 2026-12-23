@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shipfast": {
+      "command": "uv",
+      "args": ["run", "--directory", "/ABSOLUTE/PATH/TO/shipfast-mcp", "shipfast-mcp"]
+    }
+  }
+}

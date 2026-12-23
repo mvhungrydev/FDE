@@ -1,0 +1,35 @@
+# OpenTelemetry Collector (or the AWS Distro for OpenTelemetry, ADOT) as a sidecar next to
+# P3 on ECS. P3 sends OTLP to localhost; the collector batches, drops what you never need,
+# and exports traces to AWS X-Ray and metrics to CloudWatch through the VPC endpoints.
+# Not run in the author's environment: check component names against your collector build.
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 127.0.0.1:4318
+
+processors:
+  batch: {}
+  attributes/strip-content:          # belt and braces: never export prompt or reply text
+    actions:
+      - key: gen_ai.input.messages
+        action: delete
+      - key: gen_ai.output.messages
+        action: delete
+
+exporters:
+  awsxray: {}
+  awsemf:
+    namespace: P3
+    dimension_rollup_option: NoDimensionRollup
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [attributes/strip-content, batch]
+      exporters: [awsxray]
+    metrics:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [awsemf]

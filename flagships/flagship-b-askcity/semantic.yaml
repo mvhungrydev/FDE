@@ -1,0 +1,41 @@
+# The semantic layer: every metric is defined once, here. The agent picks metrics and
+# dimensions; it never writes the arithmetic. Change a definition here and every answer
+# changes with it.
+tables:
+  requests:
+    time: created_date
+    dimensions:
+      sr_type: sr_type
+      community_area: community_area
+      month: "strftime(created_date, '%Y-%m')"
+      year: "year(created_date)"
+  permits:
+    time: issue_date
+    dimensions:
+      permit_type: permit_type
+      community_area: community_area
+      month: "strftime(issue_date, '%Y-%m')"
+      year: "year(issue_date)"
+metrics:
+  requests:
+    table: requests
+    expr: "count(*)"
+    description: number of 311 service requests created
+  open_requests:
+    table: requests
+    expr: "count(*)"
+    where: "status = 'Open'"
+    description: 311 requests created in the period that are still open
+  median_days_to_close:
+    table: requests
+    expr: "median(date_diff('day', created_date, closed_date))"
+    where: "status = 'Completed'"
+    description: median days from a request being created to being closed, completed requests only
+  permits:
+    table: permits
+    expr: "count(*)"
+    description: number of building permits issued
+  permit_value:
+    table: permits
+    expr: "round(sum(reported_cost), 2)"
+    description: total reported cost of permitted work, in US dollars

@@ -1,0 +1,9 @@
+-- TODO (Stage 4): one row per order, built INCREMENTALLY.
+--   config: materialized='incremental', unique_key='order_id',
+--           incremental_strategy='delete+insert'
+--   Select from ref('stg_orders'). Inside {% if is_incremental() %} ... {% endif %},
+--   keep only orders that appear in raw.orders_feed rows whose _file_date is newer than
+--   the newest _file_date already in {{ this }}.
+--   Columns: order_id, customer_id, ordered_at, order_date (the date of ordered_at),
+--   status, amount, counts_as_revenue (status not cancelled or returned),
+--   updated_at, _file_date

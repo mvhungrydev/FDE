@@ -1,0 +1,50 @@
+version: 2
+
+models:
+  - name: dim_customers
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]
+      - name: crm_id
+        data_tests: [unique]
+      - name: account_no
+        data_tests: [unique]
+
+  - name: fct_shipments
+    columns:
+      - name: shipment_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_key
+
+  - name: fct_tickets
+    columns:
+      - name: ticket_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_key
+      - name: shipment_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('fct_shipments')
+                field: shipment_id
+      - name: match_method
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [contact_email, email_domain, shipment, unmatched]
+
+  - name: customer_360
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]

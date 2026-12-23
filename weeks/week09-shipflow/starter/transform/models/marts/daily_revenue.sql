@@ -1,0 +1,3 @@
+-- TODO (Stage 4): one row per order_date from ref('fct_orders'):
+--   order_date, orders (all), revenue_orders (counts_as_revenue only),
+--   revenue (sum of amount for counts_as_revenue only). Order by order_date.

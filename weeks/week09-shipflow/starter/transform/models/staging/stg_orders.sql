@@ -1,0 +1,4 @@
+-- TODO (Stage 3): the latest known version of each order, one row per order_id.
+-- Rank each order's rows with row_number() over (partition by order_id
+-- order by updated_at desc, _file_date desc) and keep rank 1.
+-- Columns: order_id, customer_id, ordered_at, status, amount, updated_at, _file_date

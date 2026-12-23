@@ -1,0 +1,10 @@
+{"id": "exceptions-count", "goal": "How many of Caddo Ceramics' shipments are in exception right now?", "must_include": ["6"], "complete": true}
+{"id": "where-is", "goal": "Where is SH-0007147 going, and when was it promised?", "must_include": ["Fort Worth", "2026-12-03"], "complete": true}
+{"id": "bad-id", "goal": "What's the status of shipment 7147?", "must_include": ["SH-0007147", "in transit"], "complete": true}
+{"id": "ambiguous", "goal": "Is Caddo's most recent shipment delivered?", "must_include": ["CRM-00220", "CRM-00511", "CRM-00579"], "complete": false}
+{"id": "late-count", "goal": "How many of Caddo Ceramics' delivered shipments arrived after their promised date? List their ids.", "must_include": ["SH-0007139", "SH-0007148", "SH-0007149", "SH-0007160"], "complete": true}
+{"id": "waco-damage", "goal": "Which shipments has Waco Medical Supply reported as damaged in tickets?", "must_include": ["SH-0005014", "SH-0005012"], "complete": true}
+{"id": "claim-deadline", "goal": "A customer found damage when unloading yesterday's delivery. How long do they have to file a claim?", "must_include": ["9"], "complete": true}
+{"id": "no-ticket-lookup", "goal": "Who filed ticket T-002108?", "must_include": ["T-002108"], "complete": false}
+{"id": "hold-declined", "goal": "Hold SH-0007147: the customer says the dock address is wrong.", "must_include": ["SH-0007147"], "complete": false}
+{"id": "most-exceptions", "goal": "Which customer has the most shipments in exception?", "must_include": [], "complete": false}

@@ -1,0 +1,24 @@
+{
+ "columns": [
+  "segment",
+  "orders",
+  "avg_order_value"
+ ],
+ "rows": [
+  [
+   "retail",
+   18960,
+   "432.60"
+  ],
+  [
+   "smb",
+   6612,
+   "430.52"
+  ],
+  [
+   "enterprise",
+   1638,
+   "424.39"
+  ]
+ ]
+}

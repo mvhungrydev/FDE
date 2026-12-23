@@ -1,0 +1,32 @@
+{
+ "columns": [
+  "category",
+  "customers"
+ ],
+ "rows": [
+  [
+   "Garden",
+   1340
+  ],
+  [
+   "Kitchen",
+   1312
+  ],
+  [
+   "Toys",
+   1300
+  ],
+  [
+   "Outdoor",
+   1295
+  ],
+  [
+   "Office",
+   1272
+  ],
+  [
+   "Electronics",
+   1209
+  ]
+ ]
+}

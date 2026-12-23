@@ -1,0 +1,13 @@
+﻿ customer_id , full_name ,email, signup_date ,city,  lifetime_value 
+1001,Ana Ruiz,ana.ruiz@example.com,2025-03-14,Dallas,1520.50
+1002,"Okafor, Chidi",chidi@example.com,03/15/2025,Houston,880
+1003,Mei Lin,,15-Mar-2025,dallas,N/A
+1004,Ben Carter,ben.carter@example,2025/03/16,Austin,2210.00
+
+1005,Zoë Adams,zoe@example.com,TBD,Dallas,0
+1006,Raj Patel,raj@example.com,2025-02-30,NULL,445.10
+1007,Lucía Gómez,lucia@example.com,,San Antonio,-
+1008,Tom Nguyen,tom@example.com,2025-03-19,Dallas
+1009,  Sara Kim  ,SARA@EXAMPLE.COM,03/20/2025,Fort Worth,1310
+1009,Sara Kim,sara@example.com,03/20/2025,Fort Worth,1310
+1010,Omar Haddad,omar@example.com,n/a,El Paso,760.25

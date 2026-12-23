@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+ledger.sqlite
+.kb_index/
+.kb_cache.sqlite
+.env

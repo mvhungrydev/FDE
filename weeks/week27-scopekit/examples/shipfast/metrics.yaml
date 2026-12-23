@@ -1,0 +1,27 @@
+metrics:
+  - name: Handle time
+    unit: minutes per where-is-my-order ticket (median)
+    baseline: 6
+    target: 2.5
+    direction: down
+    measured_by: median handle time from the helpdesk report, in-scope tickets, weekly
+    owner: Priya Raman
+    by: 2027-03-31
+  - name: CSAT
+    unit: score out of 5 on in-scope tickets
+    baseline: 4.1
+    target: 4.1
+    direction: up
+    measured_by: the helpdesk post-ticket survey, in-scope tickets, monthly average
+    owner: Priya Raman
+    by: 2027-03-31
+    kind: guardrail
+  - name: Wrong promises
+    unit: replies promising a date the carrier data does not support, per 1,000
+    baseline: 0
+    target: 0
+    direction: down
+    measured_by: weekly review of 100 sampled sent replies by a team lead
+    owner: Leo Park
+    by: 2027-03-31
+    kind: guardrail

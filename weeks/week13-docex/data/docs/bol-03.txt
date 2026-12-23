@@ -1,0 +1,23 @@
+From: Rosa Martinez <rosa.martinez@bayoucoffee.com>
+To: dispatch@shipfast.example
+Subject: FW: BOL for Friday pickup
+Date: Wed, 18 Nov 2026 16:02:11 -0600
+
+Hi team, forwarding the BOL below for Friday. Please make sure the driver has a
+pallet jack, our dock plate is broken.
+
+Thanks!
+Rosa
+--
+Rosa Martinez | Logistics Coordinator | Bayou Coffee Co.
+"Roasted in Houston since 1998"
+
+---------- Forwarded message ---------
+BILL OF LADING #SF-240150   Ship date: November 20, 2026
+Carrier: ShipFast Express (no PRO assigned yet)
+Shipper: Bayou Coffee Co., 1500 Navigation Blvd, Houston, TX 77003
+Consignee: Hill Country Cafe Supply, 300 Main St, Fredericksburg, TX 78624
+Line 1: 6 pcs, roasted coffee beans in bags on pallet, 1,080 lb, class 55
+Line 2: 2 pcs, espresso machine parts (boxed), 160 lb, class 85
+Total: 8 pieces / 1,240 lb
+Notes: Driver needs pallet jack. Do not stack.

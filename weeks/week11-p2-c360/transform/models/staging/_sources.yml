@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Loaded by c360.extract, one upsert per batch.
+    loaded_at_field: _loaded_at
+    config:
+      freshness:
+        warn_after: {count: 26, period: hour}
+        error_after: {count: 50, period: hour}
+    tables:
+      - name: crm_customers
+      - name: accounts
+      - name: shipments
+      - name: tickets
+
+  - name: resolved
+    description: Written by c360.resolve (entity resolution), rebuilt every run.
+    tables:
+      - name: customer_links
+      - name: ticket_links

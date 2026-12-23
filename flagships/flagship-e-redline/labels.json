@@ -1,0 +1,38 @@
+{
+ "acme-saas.txt": [
+  {
+   "clause_type": "Notice Period To Terminate Renewal",
+   "quote": "at least\nninety (90) days before the end of the then-current term"
+  },
+  {
+   "clause_type": "Cap On Liability",
+   "quote": "each party's total liability under this\nAgreement shall not exceed the fees paid by Customer in the six (6) months preceding the\nclaim"
+  },
+  {
+   "clause_type": "Uncapped Liability",
+   "quote": "Customer's liability for unpaid fees and for any breach of\nSection 6 (Acceptable Use) shall be unlimited"
+  },
+  {
+   "clause_type": "Non-Compete",
+   "quote": "Customer shall not develop or sell any\nproduct that competes with the Services"
+  },
+  {
+   "clause_type": "Governing Law",
+   "quote": "This Agreement is governed by the laws of the State of California"
+  }
+ ],
+ "blue-logistics.txt": [
+  {
+   "clause_type": "Notice Period To Terminate Renewal",
+   "quote": "notice of non-renewal at least thirty\n(30) days before renewal"
+  },
+  {
+   "clause_type": "Cap On Liability",
+   "quote": "Each party's aggregate liability arising out of this Agreement is limited to\nthe fees paid or payable in the twelve (12) months before the event"
+  },
+  {
+   "clause_type": "Governing Law",
+   "quote": "The laws of the State of Texas govern this Agreement."
+  }
+ ]
+}

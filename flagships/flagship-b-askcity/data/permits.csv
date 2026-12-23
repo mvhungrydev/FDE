@@ -1,0 +1,401 @@
+permit_id,community_area,issue_date,permit_type,reported_cost
+P000001,Lincoln Park,2025-04-03,Renovation,24762.99
+P000002,Austin,2026-11-06,Renovation,2942.7
+P000003,Austin,2025-03-25,Electrical,13928.26
+P000004,Hyde Park,2025-10-12,Signage,3635.85
+P000005,Logan Square,2026-06-06,Electrical,23915.25
+P000006,Uptown,2026-11-10,Electrical,18675.73
+P000007,Lincoln Park,2025-05-31,Electrical,24285.55
+P000008,Lincoln Park,2025-06-28,Renovation,18730.9
+P000009,Austin,2025-02-08,Signage,21290.23
+P000010,Logan Square,2026-08-04,New Construction,442390.75
+P000011,Pilsen,2025-03-02,New Construction,202686.68
+P000012,Uptown,2026-05-15,New Construction,447891.31
+P000013,Pilsen,2026-04-03,Renovation,16794.8
+P000014,Pilsen,2026-03-22,Electrical,1946.26
+P000015,Austin,2026-01-23,Signage,11825.2
+P000016,Lincoln Park,2025-06-03,Signage,11335.03
+P000017,Uptown,2025-04-22,Renovation,591.46
+P000018,Hyde Park,2025-09-08,Renovation,3861.09
+P000019,Hyde Park,2026-12-13,Renovation,17078.76
+P000020,Austin,2026-11-18,Renovation,18428.24
+P000021,Uptown,2025-06-29,Electrical,2538.55
+P000022,Pilsen,2025-03-15,Electrical,16768.86
+P000023,Austin,2026-11-29,New Construction,337269.54
+P000024,Uptown,2026-05-12,New Construction,480238.52
+P000025,Hyde Park,2026-04-16,New Construction,304619.22
+P000026,Uptown,2026-10-16,Renovation,21644.85
+P000027,Uptown,2026-01-10,Electrical,2027.62
+P000028,Pilsen,2025-11-28,Signage,24640.39
+P000029,Uptown,2025-07-22,New Construction,388423.11
+P000030,Lincoln Park,2026-04-19,Signage,17859.76
+P000031,Uptown,2025-11-30,Electrical,1984.62
+P000032,Uptown,2026-02-09,Electrical,7230.75
+P000033,Pilsen,2025-04-10,Electrical,18733.18
+P000034,Pilsen,2025-05-08,New Construction,303018.04
+P000035,Hyde Park,2026-01-01,New Construction,176339.66
+P000036,Pilsen,2025-07-20,Electrical,6043.43
+P000037,Austin,2026-06-21,Electrical,10706.1
+P000038,Pilsen,2025-10-26,Electrical,12466.49
+P000039,Uptown,2026-09-19,Electrical,17593.28
+P000040,Logan Square,2025-03-08,Signage,9059.83
+P000041,Logan Square,2026-12-19,Renovation,21729.02
+P000042,Pilsen,2026-01-22,New Construction,179858.14
+P000043,Lincoln Park,2025-04-09,Renovation,20736.12
+P000044,Austin,2026-10-02,Signage,15314.7
+P000045,Lincoln Park,2026-01-28,Electrical,13004.22
+P000046,Logan Square,2025-03-02,Signage,9927.2
+P000047,Austin,2026-11-17,New Construction,137252.37
+P000048,Lincoln Park,2025-06-24,Electrical,11621.33
+P000049,Hyde Park,2025-11-24,Renovation,22279.65
+P000050,Pilsen,2025-09-17,Electrical,2699.29
+P000051,Uptown,2025-03-19,Signage,2929.34
+P000052,Pilsen,2025-05-10,Renovation,18071.35
+P000053,Uptown,2026-08-22,New Construction,414335.1
+P000054,Lincoln Park,2025-03-04,Signage,21502.52
+P000055,Hyde Park,2025-01-29,Signage,17649.76
+P000056,Austin,2026-10-28,New Construction,463434.97
+P000057,Pilsen,2025-04-30,Electrical,18165.53
+P000058,Pilsen,2026-03-01,Electrical,18128.05
+P000059,Uptown,2025-05-10,Signage,13129.04
+P000060,Logan Square,2025-10-22,Electrical,9063.05
+P000061,Hyde Park,2026-01-11,Renovation,5162.48
+P000062,Austin,2025-04-13,New Construction,378292.05
+P000063,Uptown,2026-05-15,New Construction,241515.82
+P000064,Austin,2026-12-24,Electrical,15739.11
+P000065,Logan Square,2025-10-06,Renovation,2570.68
+P000066,Austin,2025-05-31,New Construction,88313.13
+P000067,Uptown,2026-03-07,Signage,9516.92
+P000068,Logan Square,2025-11-10,Renovation,13545.14
+P000069,Austin,2026-04-20,New Construction,184232.79
+P000070,Uptown,2026-06-12,New Construction,129464.07
+P000071,Lincoln Park,2025-08-27,Electrical,17334.93
+P000072,Pilsen,2025-07-27,Renovation,7738.03
+P000073,Uptown,2026-05-24,New Construction,462471.25
+P000074,Uptown,2026-05-20,New Construction,411796.88
+P000075,Lincoln Park,2025-03-10,Renovation,7734.78
+P000076,Austin,2025-01-03,Electrical,21765.19
+P000077,Logan Square,2025-02-17,Renovation,23727.25
+P000078,Lincoln Park,2026-09-23,Renovation,2863.12
+P000079,Uptown,2025-11-02,New Construction,71342.65
+P000080,Austin,2025-09-26,Signage,20651.36
+P000081,Lincoln Park,2026-08-14,Signage,20683.59
+P000082,Logan Square,2025-01-04,Signage,13646.48
+P000083,Pilsen,2026-04-05,Renovation,17515.23
+P000084,Lincoln Park,2025-07-23,New Construction,246075.92
+P000085,Logan Square,2025-08-17,New Construction,259563.91
+P000086,Logan Square,2026-03-03,New Construction,269130.27
+P000087,Austin,2026-10-09,Signage,22088.22
+P000088,Hyde Park,2025-08-30,Renovation,2037.09
+P000089,Hyde Park,2026-07-29,Renovation,24891.52
+P000090,Lincoln Park,2025-05-10,Signage,2547.16
+P000091,Uptown,2026-05-03,Signage,3306.02
+P000092,Pilsen,2025-01-15,Renovation,7443.93
+P000093,Austin,2026-09-01,Electrical,16265.78
+P000094,Uptown,2025-05-21,Electrical,11560.88
+P000095,Hyde Park,2026-05-18,New Construction,319933.84
+P000096,Lincoln Park,2026-11-30,Signage,22221.98
+P000097,Lincoln Park,2026-05-20,Renovation,8268.15
+P000098,Lincoln Park,2025-02-27,Signage,19226.56
+P000099,Hyde Park,2026-03-26,Renovation,7593.96
+P000100,Hyde Park,2025-10-27,Renovation,22122.17
+P000101,Logan Square,2025-11-06,New Construction,494025.03
+P000102,Uptown,2026-06-02,Renovation,14099.74
+P000103,Uptown,2025-03-09,Electrical,11808.12
+P000104,Austin,2026-03-04,Signage,20537.47
+P000105,Pilsen,2025-03-29,Signage,11706.04
+P000106,Hyde Park,2025-02-26,New Construction,289202.36
+P000107,Hyde Park,2025-05-29,Signage,18157.2
+P000108,Lincoln Park,2025-05-03,New Construction,330496.46
+P000109,Austin,2025-05-21,New Construction,415383.94
+P000110,Uptown,2025-03-17,Signage,14060.27
+P000111,Lincoln Park,2025-10-10,New Construction,21014.25
+P000112,Logan Square,2026-03-18,New Construction,423668.08
+P000113,Lincoln Park,2026-08-29,New Construction,137139.82
+P000114,Austin,2025-08-11,Electrical,10523.17
+P000115,Uptown,2025-07-31,Signage,5517.83
+P000116,Austin,2026-02-26,New Construction,55453.8
+P000117,Hyde Park,2025-06-07,New Construction,181976.07
+P000118,Logan Square,2025-09-10,Renovation,15556.06
+P000119,Pilsen,2026-06-26,Electrical,18335.66
+P000120,Uptown,2025-10-24,Electrical,19109.4
+P000121,Logan Square,2026-11-26,Renovation,22350.28
+P000122,Logan Square,2025-06-22,New Construction,136059.12
+P000123,Pilsen,2025-02-08,Electrical,18482.07
+P000124,Austin,2026-08-20,Renovation,6426.52
+P000125,Austin,2025-07-15,Renovation,22445.08
+P000126,Hyde Park,2025-10-07,Renovation,9403.03
+P000127,Austin,2026-10-06,Renovation,15289.38
+P000128,Lincoln Park,2026-09-30,Renovation,14762.82
+P000129,Logan Square,2025-04-13,Signage,15298.42
+P000130,Logan Square,2025-09-11,Signage,21668.52
+P000131,Pilsen,2025-08-19,New Construction,128987.6
+P000132,Austin,2026-03-21,Renovation,21239.57
+P000133,Uptown,2025-10-30,New Construction,342295.65
+P000134,Uptown,2026-07-20,Renovation,7675.88
+P000135,Uptown,2026-03-27,Electrical,22221.25
+P000136,Logan Square,2025-01-22,Signage,13199.95
+P000137,Hyde Park,2026-04-28,Renovation,23936.72
+P000138,Uptown,2025-03-29,Renovation,17216.92
+P000139,Lincoln Park,2025-01-08,Renovation,16698.8
+P000140,Lincoln Park,2026-06-21,Renovation,14836.5
+P000141,Pilsen,2026-09-07,Signage,12043.29
+P000142,Lincoln Park,2025-10-30,Signage,13363.04
+P000143,Uptown,2025-08-09,Electrical,18466.53
+P000144,Uptown,2025-11-03,Electrical,13946.92
+P000145,Lincoln Park,2025-10-23,Electrical,9627.39
+P000146,Hyde Park,2026-05-20,Renovation,9223.8
+P000147,Lincoln Park,2026-06-01,Signage,13206.95
+P000148,Logan Square,2026-09-29,Renovation,9922.81
+P000149,Austin,2025-05-03,New Construction,165331.32
+P000150,Pilsen,2026-09-23,Renovation,19678.91
+P000151,Hyde Park,2026-05-13,Electrical,16843.76
+P000152,Uptown,2025-10-03,New Construction,431488.04
+P000153,Uptown,2026-12-22,New Construction,219678.01
+P000154,Pilsen,2026-05-08,Renovation,10095.28
+P000155,Uptown,2026-01-02,Electrical,4553.77
+P000156,Lincoln Park,2025-07-01,Renovation,4667.43
+P000157,Uptown,2025-08-16,Electrical,2674.59
+P000158,Hyde Park,2025-01-07,Renovation,22758.16
+P000159,Hyde Park,2025-03-21,Signage,24309.8
+P000160,Logan Square,2026-01-14,Signage,7506.05
+P000161,Austin,2026-09-21,Signage,20530.79
+P000162,Austin,2026-08-02,Signage,8422.66
+P000163,Uptown,2026-12-01,Electrical,8859.16
+P000164,Uptown,2026-08-27,New Construction,460506.75
+P000165,Lincoln Park,2026-05-15,Electrical,7555.67
+P000166,Lincoln Park,2026-03-30,Renovation,5611.4
+P000167,Lincoln Park,2026-03-09,Electrical,15234.32
+P000168,Logan Square,2026-04-23,Signage,16064.94
+P000169,Lincoln Park,2025-08-31,Electrical,9339.05
+P000170,Hyde Park,2026-12-31,Signage,12670.85
+P000171,Logan Square,2026-09-15,Electrical,9876.04
+P000172,Hyde Park,2026-02-08,Signage,10856.6
+P000173,Lincoln Park,2026-06-20,Signage,14234.67
+P000174,Lincoln Park,2025-07-18,New Construction,184568.97
+P000175,Austin,2025-01-16,New Construction,438112.62
+P000176,Logan Square,2025-01-31,Renovation,23202.57
+P000177,Austin,2026-04-18,New Construction,481447.98
+P000178,Logan Square,2025-01-14,New Construction,201730.53
+P000179,Hyde Park,2026-05-18,Renovation,14973.91
+P000180,Austin,2026-11-21,Renovation,12147.01
+P000181,Logan Square,2026-05-07,New Construction,213118.81
+P000182,Hyde Park,2026-05-10,Renovation,5405.71
+P000183,Hyde Park,2026-05-13,Electrical,6190.69
+P000184,Austin,2025-04-04,Renovation,1846.1
+P000185,Logan Square,2026-06-02,Signage,17347.9
+P000186,Lincoln Park,2025-01-12,Electrical,18895.24
+P000187,Austin,2025-12-08,Renovation,24911.48
+P000188,Hyde Park,2025-07-20,Renovation,6655.43
+P000189,Pilsen,2026-10-23,New Construction,429090.61
+P000190,Austin,2025-03-28,New Construction,275825.75
+P000191,Lincoln Park,2025-09-27,Signage,8531.48
+P000192,Hyde Park,2026-11-27,Renovation,11403.64
+P000193,Uptown,2025-07-23,Signage,19747.84
+P000194,Lincoln Park,2025-01-20,New Construction,430733.18
+P000195,Austin,2026-06-04,Renovation,5021.99
+P000196,Uptown,2025-09-17,Electrical,688.94
+P000197,Logan Square,2026-03-20,Signage,6835.33
+P000198,Austin,2026-05-20,Signage,6963.15
+P000199,Hyde Park,2026-11-06,Electrical,17351.35
+P000200,Logan Square,2025-03-12,Electrical,21212.51
+P000201,Lincoln Park,2025-12-29,New Construction,397567.21
+P000202,Logan Square,2026-06-09,Renovation,11726.27
+P000203,Uptown,2025-09-17,Signage,930.91
+P000204,Logan Square,2026-09-04,Signage,18006.8
+P000205,Uptown,2026-03-12,Electrical,14001.89
+P000206,Austin,2026-05-19,Signage,15314.29
+P000207,Logan Square,2026-03-16,Signage,2422.41
+P000208,Logan Square,2025-06-09,New Construction,203752.42
+P000209,Lincoln Park,2025-01-26,Renovation,22731.18
+P000210,Logan Square,2026-01-12,New Construction,384790.8
+P000211,Hyde Park,2026-11-10,Renovation,1614.73
+P000212,Hyde Park,2025-03-11,Signage,6210.48
+P000213,Uptown,2025-08-28,Signage,12952.41
+P000214,Uptown,2026-09-11,Renovation,13367.16
+P000215,Lincoln Park,2025-08-18,New Construction,387139.65
+P000216,Logan Square,2026-06-22,Signage,11777.08
+P000217,Pilsen,2026-10-14,Signage,10569.82
+P000218,Uptown,2026-01-10,Renovation,24655.26
+P000219,Pilsen,2026-07-20,Renovation,14848.89
+P000220,Austin,2026-11-08,Electrical,6580.48
+P000221,Uptown,2025-06-04,Signage,15376.04
+P000222,Hyde Park,2025-09-03,Renovation,7939.42
+P000223,Pilsen,2025-01-07,Renovation,8310.86
+P000224,Logan Square,2026-06-03,Signage,2132.4
+P000225,Uptown,2026-10-10,New Construction,386176.56
+P000226,Pilsen,2026-08-22,Signage,11492.01
+P000227,Hyde Park,2026-06-13,Electrical,8190.07
+P000228,Logan Square,2026-03-04,Renovation,14143.95
+P000229,Uptown,2026-03-16,Electrical,7387.41
+P000230,Logan Square,2026-10-31,Signage,13697.62
+P000231,Lincoln Park,2025-03-18,New Construction,397656.56
+P000232,Logan Square,2025-01-20,Renovation,2175.99
+P000233,Logan Square,2025-12-22,Renovation,22585.9
+P000234,Austin,2026-01-23,Renovation,12647.24
+P000235,Pilsen,2025-10-24,Renovation,11576.59
+P000236,Austin,2026-08-18,Signage,12248.08
+P000237,Hyde Park,2025-03-12,Renovation,13281.63
+P000238,Pilsen,2026-07-19,New Construction,303696.13
+P000239,Logan Square,2026-11-27,Signage,1640.41
+P000240,Logan Square,2026-04-24,Renovation,5536.34
+P000241,Uptown,2026-10-06,Renovation,21438.2
+P000242,Uptown,2025-10-01,Electrical,14743.98
+P000243,Lincoln Park,2026-04-23,New Construction,182458.77
+P000244,Uptown,2026-03-05,Renovation,18834.94
+P000245,Lincoln Park,2025-05-02,Signage,1163.98
+P000246,Uptown,2026-04-11,Signage,20609.42
+P000247,Lincoln Park,2026-09-16,Electrical,16631.74
+P000248,Logan Square,2026-11-29,Electrical,18728.6
+P000249,Pilsen,2025-09-07,Renovation,23823.11
+P000250,Pilsen,2026-02-16,Renovation,2682.44
+P000251,Austin,2025-06-09,Electrical,9942.48
+P000252,Hyde Park,2025-09-09,Electrical,7920.45
+P000253,Lincoln Park,2025-06-14,Renovation,10304.26
+P000254,Austin,2025-10-25,Electrical,6961.59
+P000255,Lincoln Park,2026-03-15,Renovation,22048.62
+P000256,Pilsen,2026-05-23,Electrical,22882.76
+P000257,Hyde Park,2026-02-28,Renovation,15026.18
+P000258,Austin,2025-01-29,Electrical,14382.1
+P000259,Hyde Park,2026-09-30,Electrical,682.83
+P000260,Hyde Park,2025-03-18,Signage,740.23
+P000261,Pilsen,2025-02-23,New Construction,82363.28
+P000262,Pilsen,2025-11-23,Renovation,17337.6
+P000263,Lincoln Park,2026-02-28,Signage,6446.73
+P000264,Uptown,2025-11-14,Electrical,9036.41
+P000265,Lincoln Park,2025-03-04,New Construction,413717.84
+P000266,Pilsen,2026-05-23,New Construction,314883.74
+P000267,Pilsen,2025-07-01,Signage,7947.94
+P000268,Lincoln Park,2026-03-06,Electrical,17538.17
+P000269,Logan Square,2025-01-27,Renovation,16996.38
+P000270,Pilsen,2026-05-12,New Construction,271142.06
+P000271,Pilsen,2026-05-18,Renovation,7779.55
+P000272,Uptown,2026-06-03,Electrical,9666.42
+P000273,Austin,2026-12-07,New Construction,200850.46
+P000274,Austin,2026-11-02,Signage,13440.13
+P000275,Lincoln Park,2026-12-30,New Construction,233209.72
+P000276,Logan Square,2026-03-23,Renovation,18453.98
+P000277,Uptown,2025-06-01,Signage,3052.53
+P000278,Pilsen,2026-04-13,Signage,24966.62
+P000279,Uptown,2025-02-13,New Construction,154053.21
+P000280,Austin,2026-02-04,Signage,8404.24
+P000281,Lincoln Park,2025-11-20,Electrical,8793.6
+P000282,Hyde Park,2025-01-02,Electrical,1981.1
+P000283,Austin,2026-01-31,Electrical,13834.62
+P000284,Austin,2026-07-07,New Construction,293236.16
+P000285,Uptown,2026-10-05,Signage,2882.76
+P000286,Logan Square,2026-04-06,Renovation,20688.4
+P000287,Hyde Park,2026-03-15,Renovation,13389.79
+P000288,Austin,2026-12-23,Renovation,18656.41
+P000289,Uptown,2025-06-20,Signage,24248.4
+P000290,Uptown,2025-12-05,Signage,9824.7
+P000291,Hyde Park,2025-01-27,Signage,4642.85
+P000292,Uptown,2026-12-19,Renovation,21597.28
+P000293,Uptown,2026-09-23,Signage,2440.09
+P000294,Pilsen,2025-02-16,Signage,7548.5
+P000295,Austin,2026-02-26,Renovation,8246.48
+P000296,Hyde Park,2026-06-13,New Construction,423462.56
+P000297,Pilsen,2026-02-04,Renovation,12101.42
+P000298,Austin,2025-07-06,Renovation,11769.57
+P000299,Lincoln Park,2026-04-14,Electrical,12598.15
+P000300,Lincoln Park,2025-11-21,New Construction,452839.53
+P000301,Austin,2026-11-14,Renovation,6664.54
+P000302,Pilsen,2026-03-10,Signage,4010.54
+P000303,Austin,2026-10-27,Signage,24111.93
+P000304,Pilsen,2025-11-12,New Construction,148851.33
+P000305,Austin,2026-12-04,New Construction,67332.44
+P000306,Pilsen,2025-11-01,Renovation,1340.3
+P000307,Pilsen,2026-09-29,Renovation,16097.39
+P000308,Austin,2026-01-09,New Construction,318398.78
+P000309,Hyde Park,2026-02-28,New Construction,427796.25
+P000310,Pilsen,2026-12-18,Renovation,6819.0
+P000311,Hyde Park,2026-12-20,Renovation,10064.14
+P000312,Hyde Park,2025-01-11,Renovation,23464.49
+P000313,Austin,2025-06-14,Signage,18482.58
+P000314,Hyde Park,2025-10-02,Renovation,2368.25
+P000315,Austin,2025-09-21,New Construction,287363.14
+P000316,Austin,2026-08-12,Signage,12817.58
+P000317,Austin,2026-04-18,Signage,11428.37
+P000318,Pilsen,2025-12-09,Signage,23552.97
+P000319,Logan Square,2026-03-26,Signage,22018.39
+P000320,Logan Square,2025-01-30,Electrical,15231.15
+P000321,Uptown,2026-11-10,Renovation,4628.87
+P000322,Pilsen,2026-12-29,Signage,23943.79
+P000323,Logan Square,2026-01-07,Electrical,14025.58
+P000324,Logan Square,2025-02-26,Renovation,19763.28
+P000325,Austin,2026-10-26,Electrical,23942.36
+P000326,Austin,2025-11-01,Signage,20684.5
+P000327,Lincoln Park,2026-10-08,New Construction,185997.47
+P000328,Hyde Park,2025-02-21,Renovation,1200.31
+P000329,Uptown,2026-09-21,New Construction,250009.7
+P000330,Hyde Park,2026-06-20,New Construction,159185.49
+P000331,Lincoln Park,2026-07-24,Renovation,14480.23
+P000332,Logan Square,2026-01-11,Signage,14843.63
+P000333,Pilsen,2025-10-10,Renovation,15376.5
+P000334,Logan Square,2026-01-19,Renovation,23519.33
+P000335,Uptown,2026-01-21,Electrical,19915.65
+P000336,Logan Square,2025-01-05,Electrical,9126.96
+P000337,Lincoln Park,2025-05-12,Renovation,23003.84
+P000338,Pilsen,2026-10-29,Signage,19145.14
+P000339,Uptown,2026-06-29,Signage,8843.88
+P000340,Logan Square,2025-02-23,Renovation,3216.7
+P000341,Logan Square,2025-11-02,New Construction,221368.49
+P000342,Logan Square,2026-01-25,Renovation,11601.28
+P000343,Austin,2025-11-02,Signage,1901.43
+P000344,Logan Square,2025-01-26,Electrical,2838.55
+P000345,Uptown,2025-03-22,New Construction,370513.79
+P000346,Hyde Park,2025-06-23,Electrical,2736.73
+P000347,Austin,2026-06-04,New Construction,393408.25
+P000348,Pilsen,2026-05-04,Renovation,15128.7
+P000349,Uptown,2025-03-25,Signage,11088.7
+P000350,Logan Square,2026-09-23,New Construction,206008.97
+P000351,Austin,2025-05-03,New Construction,60583.37
+P000352,Hyde Park,2025-08-13,Renovation,15077.26
+P000353,Uptown,2025-08-10,Signage,4135.35
+P000354,Lincoln Park,2026-07-27,Electrical,802.13
+P000355,Hyde Park,2025-03-19,New Construction,217451.98
+P000356,Logan Square,2025-03-01,Signage,5326.34
+P000357,Hyde Park,2025-05-28,New Construction,369428.6
+P000358,Logan Square,2025-03-13,Electrical,3880.47
+P000359,Uptown,2026-12-19,Renovation,12607.04
+P000360,Logan Square,2026-02-07,New Construction,245894.33
+P000361,Uptown,2026-04-05,Renovation,4735.33
+P000362,Logan Square,2026-10-05,New Construction,56550.89
+P000363,Hyde Park,2025-08-15,Signage,23771.13
+P000364,Pilsen,2026-04-13,Renovation,24057.55
+P000365,Lincoln Park,2026-05-10,Renovation,22964.34
+P000366,Logan Square,2026-10-18,Renovation,14562.35
+P000367,Austin,2026-09-11,Renovation,6365.46
+P000368,Austin,2026-07-10,Renovation,21777.54
+P000369,Pilsen,2025-08-06,Electrical,17183.74
+P000370,Uptown,2026-09-23,Electrical,14050.34
+P000371,Lincoln Park,2026-02-14,Renovation,12392.2
+P000372,Logan Square,2025-02-28,Electrical,14738.81
+P000373,Austin,2026-10-25,Renovation,23995.48
+P000374,Lincoln Park,2026-04-08,New Construction,217500.02
+P000375,Hyde Park,2026-01-05,Renovation,8072.79
+P000376,Austin,2025-09-07,Signage,924.09
+P000377,Hyde Park,2026-09-17,Signage,8313.58
+P000378,Pilsen,2026-04-25,Renovation,12739.71
+P000379,Hyde Park,2025-12-28,Electrical,19557.17
+P000380,Logan Square,2025-05-25,Renovation,9107.95
+P000381,Lincoln Park,2026-03-06,Signage,3284.66
+P000382,Pilsen,2025-02-01,Electrical,12207.07
+P000383,Austin,2026-09-05,New Construction,365631.15
+P000384,Pilsen,2026-04-28,New Construction,348396.43
+P000385,Uptown,2026-11-08,Signage,13582.59
+P000386,Uptown,2025-11-04,Renovation,5157.44
+P000387,Uptown,2026-08-15,Electrical,5924.96
+P000388,Logan Square,2026-10-14,Signage,549.78
+P000389,Lincoln Park,2025-07-01,Signage,12701.41
+P000390,Pilsen,2026-04-26,Electrical,3228.35
+P000391,Pilsen,2026-02-04,Electrical,2750.01
+P000392,Uptown,2026-03-30,Renovation,12882.41
+P000393,Uptown,2025-09-26,Signage,6868.71
+P000394,Pilsen,2026-04-29,New Construction,493729.57
+P000395,Austin,2025-08-26,Signage,20555.59
+P000396,Lincoln Park,2026-09-01,Signage,22505.06
+P000397,Lincoln Park,2025-08-15,New Construction,42551.41
+P000398,Austin,2025-10-26,Renovation,15552.88
+P000399,Hyde Park,2025-10-28,Electrical,7985.06
+P000400,Lincoln Park,2025-06-28,New Construction,423019.99

@@ -1,0 +1,7 @@
+# Ranges: [low, high]. Write where each number came from.
+items_per_year: [0, 0]
+share_in_scope: [0, 0]
+minutes_saved: [0, 0]
+loaded_cost_per_hour: [0, 0]
+run_cost_per_item: [0, 0]
+build_cost: [0, 0]

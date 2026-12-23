@@ -1,0 +1,9 @@
+CONOCIMIENTO DE EMBARQUE / BILL OF LADING
+No.: SF-240190            Fecha / Date: 18/11/2026
+Transportista / Carrier: Lone Star Freight     PRO: 5512177
+Remitente / Shipper: Ceramica del Norte SA, Av. Industrial 300, Monterrey, NL 64000, Mexico
+Destinatario / Consignee: Mesa Tile LLC, 2100 Industrial Pkwy, Austin, TX 78744
+Bultos / Pcs: 6   Descripcion: Azulejo ceramico / Ceramic wall tile, palletized
+Peso / Weight: 2,400 lb    Clase / Class: 55
+Total: 6 bultos / pcs, 2,400 lb
+Instrucciones: Cita previa requerida / Appointment required.

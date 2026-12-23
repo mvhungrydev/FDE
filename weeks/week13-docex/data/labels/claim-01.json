@@ -1,0 +1,21 @@
+{
+ "doc": "claim-01.txt",
+ "kind": "claim",
+ "outcome": "ok",
+ "expected": {
+  "claimant_company": "Caddo Ceramics",
+  "contact_name": "Tara Nguyen",
+  "contact_email": "tara.nguyen@caddoceramics.com",
+  "shipment_id": "SH-0007147",
+  "delivered_date": "2026-11-21",
+  "damage_description": "Two of four tile pallets arrived with crushed corner boxes; about 40 tiles cracked.",
+  "damaged_items": [
+   "Pallet of porcelain tile",
+   "Pallet of porcelain tile"
+  ],
+  "claimed_amount_usd": 1240.5,
+  "photos_attached": true,
+  "noted_on_receipt": true,
+  "language": "en"
+ }
+}

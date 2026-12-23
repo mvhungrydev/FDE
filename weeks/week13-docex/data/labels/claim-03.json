@@ -1,0 +1,21 @@
+{
+ "doc": "claim-03.txt",
+ "kind": "claim",
+ "outcome": "ok",
+ "expected": {
+  "claimant_company": "Hill Country Cafe",
+  "contact_name": "Marta Lopez",
+  "contact_email": "marta@hillcountrycafe.com",
+  "shipment_id": "SH-0006021",
+  "delivered_date": "2026-11-24",
+  "damage_description": "One box of espresso machine parts arrived open with two parts missing; another box has a broken lid.",
+  "damaged_items": [
+   "Box of espresso machine parts",
+   "Box with broken lid"
+  ],
+  "claimed_amount_usd": 385,
+  "photos_attached": true,
+  "noted_on_receipt": true,
+  "language": "es"
+ }
+}

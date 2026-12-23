@@ -1,0 +1,7 @@
+{
+  "system": "B",
+  "note": "Raise these only in a reviewed commit. Add judge_correct_rate and judge_faithful_rate after your first recorded judge run (Stage 7).",
+  "metrics": {
+    "check_pass_rate": {"value": 0.938, "tolerance": 0.035}
+  }
+}

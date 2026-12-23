@@ -1,0 +1,35 @@
+# A synthetic company on real-shaped freight lanes. Units per week; costs in USD per unit.
+products:
+  P1: {name: pump assembly, bom: {C1: 1, C2: 2}}
+  P2: {name: valve kit, bom: {C1: 2}}
+suppliers:
+  SUP-SZ: {city: Shenzhen, supplies: {C1: 900}}
+  SUP-BN: {city: Busan, supplies: {C2: 1200}}
+  SUP-MX: {city: Monterrey, supplies: {C1: 300}}
+plants:
+  PL-DAL: {city: Dallas, makes: {P1: 300, P2: 200}}
+  PL-ATL: {city: Atlanta, makes: {P1: 250}}
+dcs:
+  DC-CHI: {city: Chicago}
+  DC-LAX: {city: Los Angeles}
+customers:
+  CU-ACME: {city: Chicago, demand: {P1: 220, P2: 90}, penalty: 400}
+  CU-BETA: {city: Los Angeles, demand: {P1: 160, P2: 70}, penalty: 350}
+  CU-GAMMA: {city: New York, demand: {P1: 120}, penalty: 500}
+lanes:
+  # inbound components; via is the US port of entry
+  - {from: SUP-SZ, to: PL-DAL, mode: ocean+rail, via: LGB, capacity: 800, cost: 9, days: 24}
+  - {from: SUP-SZ, to: PL-DAL, mode: ocean+rail, via: OAK, capacity: 400, cost: 11, days: 27}
+  - {from: SUP-SZ, to: PL-ATL, mode: ocean, via: SAV, capacity: 500, cost: 14, days: 35}
+  - {from: SUP-BN, to: PL-DAL, mode: ocean+rail, via: LGB, capacity: 900, cost: 8, days: 22}
+  - {from: SUP-BN, to: PL-ATL, mode: ocean, via: SAV, capacity: 600, cost: 12, days: 33}
+  - {from: SUP-MX, to: PL-DAL, mode: truck, capacity: 300, cost: 6, days: 3}
+  - {from: SUP-MX, to: PL-ATL, mode: truck, capacity: 200, cost: 10, days: 5}
+  # outbound finished goods
+  - {from: PL-DAL, to: DC-CHI, mode: truck, capacity: 600, cost: 5, days: 2}
+  - {from: PL-DAL, to: DC-LAX, mode: truck, capacity: 500, cost: 6, days: 3}
+  - {from: PL-ATL, to: DC-CHI, mode: truck, capacity: 400, cost: 4, days: 2}
+  - {from: PL-ATL, to: CU-GAMMA, mode: truck, capacity: 300, cost: 5, days: 2}
+  - {from: DC-CHI, to: CU-ACME, mode: truck, capacity: 500, cost: 2, days: 1}
+  - {from: DC-CHI, to: CU-GAMMA, mode: truck, capacity: 300, cost: 6, days: 2}
+  - {from: DC-LAX, to: CU-BETA, mode: truck, capacity: 500, cost: 2, days: 1}

@@ -1,0 +1,4 @@
+{"claims": [
+  {"claim_id": "CL-7001", "policy_id": "AU-10024", "type": "glass", "loss_date": "2026-11-20", "amount": 840.0, "status": "paid"},
+  {"claim_id": "CL-7002", "policy_id": "AU-10021", "type": "collision", "loss_date": "2026-05-02", "amount": 3200.0, "status": "paid"}
+]}

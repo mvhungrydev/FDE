@@ -1,0 +1,27 @@
+[project]
+name = "csvprof"
+version = "0.2.0"
+description = "Profile messy CSV files before you trust them."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["typer>=0.12", "pydantic>=2.7"]
+
+[project.scripts]
+csvprof = "csvprof.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

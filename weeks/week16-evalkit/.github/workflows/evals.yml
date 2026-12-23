@@ -1,0 +1,14 @@
+# Runs on every pull request: unit tests, then the eval gate in replay mode.
+# No API key needed: the judge's answers come from the committed cassettes.
+name: evals
+on: [pull_request]
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - run: uv run pytest -q
+      - run: uv run evalkit judge --system B          # replays cassettes/judge-B-*.json
+      - run: uv run evalkit gate --system B

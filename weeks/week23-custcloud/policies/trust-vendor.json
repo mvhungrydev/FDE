@@ -1,0 +1,15 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ShipFastVendorDeploys",
+      "Effect": "Allow",
+      "Principal": {"AWS": "arn:aws:iam::${vendor_account_id}:role/p3-deployer"},
+      "Action": ["sts:AssumeRole", "sts:SetSourceIdentity"],
+      "Condition": {
+        "StringEquals": {"sts:ExternalId": "${external_id}"},
+        "StringLike": {"sts:SourceIdentity": "*@shipfast.example"}
+      }
+    }
+  ]
+}

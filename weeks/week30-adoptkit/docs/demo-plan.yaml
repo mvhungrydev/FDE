@@ -1,0 +1,26 @@
+# The 10-minute recorded demo for your portfolio. kinds: problem, demo, result, lesson, next
+segments:
+  - title: The email that started it
+    kind: problem
+    minutes: 1
+    say: 'The email said "Our claims team is drowning. Can AI help?" What discovery found instead.'
+  - title: A claim end to end
+    kind: demo
+    minutes: 3
+    say: An email arrives, is read, checked against the policy and history, and approved.
+  - title: The hard cases
+    kind: demo
+    minutes: 2
+    say: The repeat glass claim sent to SIU, a decline with its letter, a failed extraction.
+  - title: What changed
+    kind: result
+    minutes: 2
+    say: Median email-to-decision time fell from 52 hours to 7.5; 62% of glass claims used it.
+  - title: What I would do differently
+    kind: lesson
+    minutes: 1
+    say: Start the golden set on day one; agree the override rule before the pilot.
+  - title: Next
+    kind: next
+    minutes: 1
+    say: Phone claims and partner ordering, the second proposal.

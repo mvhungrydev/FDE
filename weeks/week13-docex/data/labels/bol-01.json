@@ -1,0 +1,49 @@
+{
+ "doc": "bol-01.txt",
+ "kind": "bol",
+ "outcome": "ok",
+ "expected": {
+  "bol_number": "SF-240117",
+  "ship_date": "2026-11-14",
+  "carrier": "ShipFast Ground",
+  "pro_number": "7704412",
+  "shipper": {
+   "name": "Mesa Tile LLC",
+   "street": "2100 Industrial Pkwy",
+   "city": "Austin",
+   "state": "TX",
+   "postal_code": "78744",
+   "country": "US"
+  },
+  "consignee": {
+   "name": "Caddo Ceramics",
+   "street": "88 Kiln Rd",
+   "city": "Waco",
+   "state": "TX",
+   "postal_code": "76705",
+   "country": "US"
+  },
+  "items": [
+   {
+    "pieces": 4,
+    "description": "Porcelain floor tile, palletized",
+    "weight_lb": 3200,
+    "freight_class": "55",
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 1,
+    "description": "Grout and adhesive, palletized",
+    "weight_lb": 640,
+    "freight_class": "60",
+    "hazmat": false,
+    "un_number": null
+   }
+  ],
+  "total_pieces": 5,
+  "total_weight_lb": 3840,
+  "hazmat": false,
+  "special_instructions": "Liftgate required. Call 254-555-0110 before delivery."
+ }
+}

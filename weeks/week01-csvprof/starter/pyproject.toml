@@ -1,0 +1,25 @@
+[project]
+name = "csvprof"
+version = "0.1.0"
+description = "Profile messy CSV files before you trust them."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["typer>=0.12"]
+
+# TODO (Stage 1): register a console script so that typing `csvprof` in a
+# terminal runs the Typer app called `app` in src/csvprof/cli.py.
+# Hint: the table is [project.scripts] and the value is "module.path:object".
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3"]
+
+# TODO (Stage 7): configure Ruff under [tool.ruff] and [tool.ruff.lint]:
+#   - line length 100, target Python 3.12
+#   - lint rule groups: E, F, I, UP, B
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

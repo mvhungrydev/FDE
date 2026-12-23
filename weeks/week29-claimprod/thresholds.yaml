@@ -1,0 +1,9 @@
+# Release gate, agreed with the head of claims. Raise these as the golden set grows.
+field_minimum:
+  policy_id: 0.98
+  loss_date: 0.95
+  amount: 0.98
+  document: 0.95
+  vin: 0.90
+route_accuracy: 0.90
+max_failure_rate: 0.05

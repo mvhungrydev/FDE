@@ -1,0 +1,73 @@
+{
+ "doc": "bol-08.txt",
+ "kind": "bol",
+ "outcome": "ok",
+ "expected": {
+  "bol_number": "SF-240199",
+  "ship_date": "2026-11-24",
+  "carrier": "ShipFast Express",
+  "pro_number": null,
+  "shipper": {
+   "name": "Texoma Toys",
+   "street": "400 Lake Rd",
+   "city": "Denison",
+   "state": "TX",
+   "postal_code": "75020",
+   "country": "US"
+  },
+  "consignee": {
+   "name": "Gulf Toys Outlet",
+   "street": "22 Seawall Blvd",
+   "city": "Galveston",
+   "state": "TX",
+   "postal_code": "77550",
+   "country": "US"
+  },
+  "items": [
+   {
+    "pieces": 4,
+    "description": "Plush toys",
+    "weight_lb": 88.18,
+    "freight_class": null,
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 2,
+    "description": "Board games",
+    "weight_lb": 66.14,
+    "freight_class": null,
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 1,
+    "description": "Wooden train sets",
+    "weight_lb": 55.12,
+    "freight_class": null,
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 3,
+    "description": "Puzzles",
+    "weight_lb": 99.21,
+    "freight_class": null,
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 2,
+    "description": "Kites",
+    "weight_lb": 176.37,
+    "freight_class": null,
+    "hazmat": false,
+    "un_number": null
+   }
+  ],
+  "total_pieces": 12,
+  "total_weight_lb": 485.02,
+  "hazmat": false,
+  "special_instructions": null
+ }
+}

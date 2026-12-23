@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}
+  labels: {app.kubernetes.io/name: shipfast-mcp, app.kubernetes.io/instance: {{ .Release.Name }}}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels: {app.kubernetes.io/name: shipfast-mcp, app.kubernetes.io/instance: {{ .Release.Name }}}
+  template:
+    metadata:
+      labels: {app.kubernetes.io/name: shipfast-mcp, app.kubernetes.io/instance: {{ .Release.Name }}}
+    spec:
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets: {{- toYaml . | nindent 8 }}
+      {{- end }}
+      securityContext: {runAsNonRoot: true, seccompProfile: {type: RuntimeDefault}}
+      containers:
+        - name: shipfast-mcp
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports: [{name: http, containerPort: 8000}]
+          env:
+            - {name: SHIPFAST_ISSUER, value: {{ .Values.config.issuer | quote }}}
+            - {name: SHIPFAST_RESOURCE_URL, value: {{ .Values.config.resourceUrl | quote }}}
+            - {name: SHIPFAST_JWKS_URL, value: {{ .Values.config.jwksUrl | quote }}}
+            - name: SHIPFAST_STATE_KEYS
+              valueFrom: {secretKeyRef: {name: {{ .Values.stateKeysSecret }}, key: SHIPFAST_STATE_KEYS}}
+          readinessProbe: {httpGet: {path: /healthz, port: http}, periodSeconds: 10}
+          livenessProbe: {httpGet: {path: /healthz, port: http}, periodSeconds: 30}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          resources: {{- toYaml .Values.resources | nindent 12 }}

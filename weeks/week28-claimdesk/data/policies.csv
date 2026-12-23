@@ -1,0 +1,6 @@
+policy_id,holder,vehicle_vin,start,end,glass_cover,glass_limit,glass_deductible,status
+AU-10021,Maria Lopez,1HGCM82633A004352,2026-03-01,2027-02-28,yes,1500,100,active
+AU-10022,James Carter,2T1BURHE0JC034511,2026-01-15,2027-01-14,no,0,0,active
+AU-10023,Aisha Khan,3VWFE21C04M000001,2025-06-01,2026-05-31,yes,1500,100,expired
+AU-10024,Tom Becker,5YJ3E1EA7KF317000,2026-07-01,2027-06-30,yes,2500,0,active
+AU-10025,Grace Liu,1FTFW1ET5DFC10312,2026-09-10,2027-09-09,yes,1000,250,cancelled

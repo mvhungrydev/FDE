@@ -1,0 +1,8 @@
+# Every alert P3 can raise (Week 25 alarms). Each must have exactly one runbook.
+alerts:
+  - p3-error-budget-fast-burn      # page: 14.4x over 1h and 5m, or 6x over 6h and 30m
+  - p3-error-budget-slow-burn      # ticket: 1x over 3d and 6h
+  - p3-latency-p95                 # page: p95 time to proposal above 8 s for 15 min
+  - p3-golden-accuracy-drop        # page: daily golden sample below 95%
+  - p3-cost-per-ticket-spike       # ticket: cost per ticket 50% above the 7-day average
+  - p3-bedrock-probe-failed        # page: the 1-minute synthetic Bedrock probe failing

@@ -1,0 +1,33 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+
+This Software Subscription Agreement (the "Agreement") is entered into between Acme Cloud
+Inc. ("Provider") and Lone Star Freight LLC ("Customer").
+
+1. TERM AND RENEWAL
+1.1 The initial term is twelve (12) months. This Agreement renews automatically for
+successive one-year terms unless either party gives written notice of non-renewal at least
+ninety (90) days before the end of the then-current term.
+
+2. FEES
+2.1 Customer shall pay the fees set out in each Order Form within thirty (30) days of invoice.
+
+3. LIMITATION OF LIABILITY
+3.1 Except for breach of Section 5 (Confidentiality), each party's total liability under this
+Agreement shall not exceed the fees paid by Customer in the six (6) months preceding the
+claim.
+3.2 Notwithstanding Section 3.1, Customer's liability for unpaid fees and for any breach of
+Section 6 (Acceptable Use) shall be unlimited.
+
+4. NON-COMPETITION
+4.1 During the term and for two (2) years after, Customer shall not develop or sell any
+product that competes with the Services.
+
+5. CONFIDENTIALITY
+5.1 Each party shall keep the other's Confidential Information secret.
+
+6. ACCEPTABLE USE
+6.1 Customer shall not use the Services for unlawful purposes.
+
+7. GOVERNING LAW
+7.1 This Agreement is governed by the laws of the State of California, without regard to its
+conflict of laws rules.

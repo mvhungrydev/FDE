@@ -1,0 +1,24 @@
+[project]
+name = "tidy"
+version = "0.1.0"
+description = "Week 8: clean, deduplicate and validate a messy customer export."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["polars>=1.10", "pandas>=2.2", "pyarrow>=17", "duckdb>=1.1", "pandera[polars]>=0.22"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

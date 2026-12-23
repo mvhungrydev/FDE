@@ -1,0 +1,14 @@
+BlLL 0F LADlNG
+B0L N0: SF-240133        Shlp Date: 11-18-2026
+Carrler: Lone Star Freight     PR0#: 5512098
+SHlPPER: Pecos Hardware lnc
+  410 W Main St
+  San Antonio TX 78205
+C0NSlGNEE: Big Bend Tools C0
+  9 Ranch Rd 170
+  Alpine TX 79830
+PCS   DESCRlPTl0N                 WElGHT   CLASS
+2     Hand tools, boxed, on skid  1,2O0    70
+1     Steel shelving kit          850      85
+T0TAL WElGHT 2,050 LBS
+NO SPEClAL lNSTRUCTl0NS

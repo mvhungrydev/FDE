@@ -1,0 +1,13 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "OnlyOurAccount",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": ["bedrock-mantle:CreateInference"],
+      "Resource": ${mantle_model_arns},
+      "Condition": {"StringEquals": {"aws:PrincipalAccount": "${account_id}"}}
+    }
+  ]
+}

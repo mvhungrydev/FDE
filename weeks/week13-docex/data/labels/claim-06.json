@@ -1,0 +1,22 @@
+{
+ "doc": "claim-06.txt",
+ "kind": "claim",
+ "outcome": "ok",
+ "expected": {
+  "claimant_company": "Llano Paper",
+  "contact_name": "Priya Khan",
+  "contact_email": "priya.khan@llanopaper.com",
+  "shipment_id": "SH-0001120",
+  "delivered_date": "2026-11-27",
+  "damage_description": "Three of ten cartons were torn and about 25 books have water-stained covers.",
+  "damaged_items": [
+   "Carton of books",
+   "Carton of books",
+   "Carton of books"
+  ],
+  "claimed_amount_usd": 212.0,
+  "photos_attached": true,
+  "noted_on_receipt": true,
+  "language": "en"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "doc": "bol-04.txt",
+ "kind": "bol",
+ "outcome": "review",
+ "expected": {
+  "bol_number": "SF-240161",
+  "ship_date": "2026-11-19",
+  "carrier": "ShipFast Ground",
+  "pro_number": "7704599",
+  "shipper": {
+   "name": "Alamo Lighting Corp",
+   "street": "77 Commerce St",
+   "city": "San Antonio",
+   "state": "TX",
+   "postal_code": "78205",
+   "country": "US"
+  },
+  "consignee": {
+   "name": "Rio Hardware Supply",
+   "street": "450 Border Ave",
+   "city": "Laredo",
+   "state": "TX",
+   "postal_code": "78040",
+   "country": "US"
+  },
+  "items": [
+   {
+    "pieces": 3,
+    "description": "UN1263, Paint, 3, PG II (fixture coating), drums",
+    "weight_lb": 1050,
+    "freight_class": "55",
+    "hazmat": true,
+    "un_number": "UN1263"
+   },
+   {
+    "pieces": 5,
+    "description": "LED fixtures, boxed",
+    "weight_lb": 400,
+    "freight_class": "92.5",
+    "hazmat": false,
+    "un_number": null
+   }
+  ],
+  "total_pieces": 8,
+  "total_weight_lb": 1450,
+  "hazmat": true,
+  "special_instructions": "Hazmat placards required. Deliver weekdays 8-4 only."
+ }
+}

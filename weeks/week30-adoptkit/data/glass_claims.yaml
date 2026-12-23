@@ -1,0 +1,8 @@
+# All glass claims per ISO week, from the claims system (desk and phone together).
+baseline_median_hours: 52     # from discovery: email to decision before the desk
+weeks:
+  2027-W01: 96
+  2027-W02: 101
+  2027-W03: 94
+  2027-W04: 99
+  2027-W05: 97

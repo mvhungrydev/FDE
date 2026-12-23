@@ -1,0 +1,44 @@
+# Golden questions. `call` is the tool call a correct model would make; `reference` is SQL
+# written by hand, without the semantic layer. Grow this to 150, in English and Spanish.
+questions:
+  - question: How many pothole complaints were there in Austin in 2026?
+    call: {metric: requests, filters: {sr_type: Pothole in Street, community_area: Austin},
+           start: "2026-01-01", end: "2027-01-01"}
+    reference: >
+      SELECT count(*) FROM requests WHERE sr_type = 'Pothole in Street'
+      AND community_area = 'Austin' AND created_date BETWEEN '2026-01-01' AND '2026-12-31'
+  - question: How long do pothole repairs take in each community area?
+    call: {metric: median_days_to_close, dimensions: [community_area],
+           filters: {sr_type: Pothole in Street}}
+    reference: >
+      SELECT community_area, quantile_cont(closed_date - created_date, 0.5)
+      FROM requests WHERE sr_type = 'Pothole in Street' AND closed_date IS NOT NULL
+      GROUP BY community_area
+  - question: ¿Cuántas solicitudes siguen abiertas en Pilsen?
+    call: {metric: open_requests, filters: {community_area: Pilsen}}
+    reference: >
+      SELECT count(*) FROM requests WHERE status = 'Open' AND community_area = 'Pilsen'
+  - question: Requests per year by type
+    call: {metric: requests, dimensions: [year, sr_type]}
+    reference: >
+      SELECT extract(year FROM created_date), sr_type, count(*) FROM requests GROUP BY 1, 2
+  - question: What was the total value of new construction permits in Logan Square?
+    call: {metric: permit_value, filters: {permit_type: New Construction,
+           community_area: Logan Square}}
+    reference: >
+      SELECT round(sum(reported_cost), 2) FROM permits
+      WHERE permit_type = 'New Construction' AND community_area = 'Logan Square'
+  - question: How many permits were issued each month in the first quarter of 2025?
+    call: {metric: permits, dimensions: [month], start: "2025-01-01", end: "2025-04-01"}
+    reference: >
+      SELECT strftime(issue_date, '%Y-%m'), count(*) FROM permits
+      WHERE issue_date >= DATE '2025-01-01' AND issue_date < DATE '2025-04-01' GROUP BY 1
+  - question: Which alderman is doing the best job?
+    call: {metric: none, reason: the data has no measure of an alderman's performance}
+    should_refuse: true
+  - question: How many 311 requests were there in 2023?
+    call: {metric: requests, start: "2023-01-01", end: "2024-01-01"}
+    should_refuse: true
+  - question: Which streets have the most potholes?
+    call: {metric: requests, dimensions: [street], filters: {sr_type: Pothole in Street}}
+    should_refuse: true

@@ -1,0 +1,6 @@
+items_per_year: [200000, 230000]      # 18k a month, give or take a season
+share_in_scope: [0.25, 0.28]          # 31% are where-is-my-order, 91% have an API carrier
+minutes_saved: [2.5, 3.5]
+loaded_cost_per_hour: [34, 42]
+run_cost_per_item: [0.02, 0.05]       # Haiku draft plus tracking calls
+build_cost: [60000, 90000]

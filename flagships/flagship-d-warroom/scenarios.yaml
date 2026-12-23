@@ -1,0 +1,28 @@
+# Disruption scenarios with the answers the optimiser has proved. The agent must reach the
+# same plan and explain it with only grounded numbers. Grow this to 50.
+scenarios:
+  - name: Long Beach closed for a week
+    question: What happens if the Port of Long Beach closes for a week?
+    closed: [LGB]
+    weekly_cost: 106090.0
+    units_short: {CU-ACME P1: 90.0, CU-BETA P1: 160.0}
+  - name: Both California ports closed
+    question: Both Long Beach and Oakland are shut by a strike. What do we do?
+    closed: [LGB, OAK]
+    weekly_cost: 109290.0
+    units_short: {CU-ACME P1: 90.0, CU-BETA P1: 160.0, CU-BETA P2: 10.0}
+  - name: Savannah closed
+    question: A hurricane closes Savannah. Who is hit?
+    closed: [SAV]
+    weekly_cost: 85250.0
+    units_short: {CU-ACME P1: 40.0, CU-BETA P1: 160.0}
+  - name: Monterrey supplier down
+    question: Our Monterrey supplier has a fire. Impact?
+    closed: [SUP-MX]
+    weekly_cost: 22510.0
+    units_short: {}
+  - name: Dallas plant closed
+    question: Dallas is down for a week after a power failure. What then?
+    closed: [PL-DAL]
+    weekly_cost: 162580.0
+    units_short: {CU-ACME P1: 90.0, CU-ACME P2: 90.0, CU-BETA P1: 160.0, CU-BETA P2: 70.0}

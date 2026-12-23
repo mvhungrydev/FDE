@@ -1,0 +1,7 @@
+c360:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('C360_WAREHOUSE', 'warehouse.duckdb') }}"
+      threads: 4

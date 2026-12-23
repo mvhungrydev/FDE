@@ -1,0 +1,12 @@
+BILL OF LADING           No. SF-240161          Date 2026-11-19
+CARRIER  ShipFast Ground          PRO  7704599
+FROM  Alamo Lighting Corp, 77 Commerce St, San Antonio, TX 78205
+TO    Rio Hardware Supply, 450 Border Ave, Laredo, TX 78040
+
+HM  PCS  DESCRIPTION                                         WT LB   CLASS
+X   3    UN1263, Paint, 3, PG II (fixture coating), drums    1,050   55
+    5    LED fixtures, boxed                                 400     92.5
+
+TOTAL 8 PCS   1,450 LB
+EMERGENCY CONTACT: CHEMTREC 800-424-9300
+SPECIAL INSTRUCTIONS: Hazmat placards required. Deliver weekdays 8-4 only.

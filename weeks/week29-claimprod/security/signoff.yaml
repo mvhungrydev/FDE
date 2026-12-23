@@ -1,0 +1,51 @@
+# Security sign-off for claimdesk v1 (auto glass, email channel). Reviewed with the
+# insurer's security lead. Every status must be done or an accepted risk with an end date.
+controls:
+  - id: C01
+    control: Emails are untrusted. The model only fills fields through a forced tool call;
+      it has no tools that act. Every field is validated before use; money moves only
+      after a named handler decides.
+    owasp: [LLM01, LLM03, LLM10]
+    owner: Mike (vendor)
+    evidence: security/threat-model.md
+    status: done
+  - id: C02
+    control: Claimant data stays in the insurer's AWS account; Bedrock through a VPC
+      endpoint; logs scrubbed of names, emails and VINs.
+    owasp: [LLM02]
+    owner: Insurer cloud team
+    evidence: security/data-flow.md
+    status: done
+  - id: C03
+    control: Dependencies locked with hashes and installed from the offline bundle.
+    owasp: [LLM04]
+    owner: Mike (vendor)
+    evidence: security/supply-chain.md
+    status: done
+  - id: C04
+    control: Golden set labelled by handlers; release gate blocks any critical routing error.
+    owasp: [LLM07]
+    owner: Head of claims
+    evidence: data/golden.jsonl
+    status: done
+  - id: C05
+    control: Daily model spend alarm at 2x the forecast; max_tokens on every call.
+      Hard spend cap not yet automated.
+    owasp: [LLM06]
+    owner: Insurer cloud team
+    evidence: security/cost-controls.md
+    status: accepted_risk
+    accepted_by: Head of claims IT
+    until: 2027-03-31
+  - id: C06
+    control: The system prompt holds no secrets, rules or other customers' data; it is
+      in the repo and reviewed like code.
+    owasp: [LLM08]
+    owner: Mike (vendor)
+    evidence: security/threat-model.md
+    status: done
+not_applicable:
+  - owasp: LLM05
+    reason: No training or fine-tuning; the model is used as provided by Bedrock.
+  - owasp: LLM09
+    reason: The first version has no retrieval or vector store.

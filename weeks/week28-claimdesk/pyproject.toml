@@ -1,0 +1,24 @@
+[project]
+name = "claimdesk"
+version = "0.1.0"
+description = "Capstone prototype: a claims desk for auto glass claims at a regional insurer"
+requires-python = ">=3.12"
+dependencies = ["fastapi>=0.115", "uvicorn>=0.30", "python-multipart>=0.0.9"]
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.70"]
+
+[project.scripts]
+claimdesk = "claimdesk.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8", "httpx2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

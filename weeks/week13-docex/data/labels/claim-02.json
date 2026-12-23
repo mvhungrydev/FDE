@@ -1,0 +1,22 @@
+{
+ "doc": "claim-02.txt",
+ "kind": "claim",
+ "outcome": "ok",
+ "expected": {
+  "claimant_company": "Bayou Coffee",
+  "contact_name": null,
+  "contact_email": "ops@bayoucoffee.com",
+  "shipment_id": "SH-0004402",
+  "delivered_date": "2026-11-23",
+  "damage_description": "Three coffee pallets arrived soaked; the bags are wet and the beans ruined.",
+  "damaged_items": [
+   "Coffee pallet",
+   "Coffee pallet",
+   "Coffee pallet"
+  ],
+  "claimed_amount_usd": null,
+  "photos_attached": true,
+  "noted_on_receipt": false,
+  "language": "en"
+ }
+}

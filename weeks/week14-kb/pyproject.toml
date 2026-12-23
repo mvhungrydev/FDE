@@ -1,0 +1,37 @@
+[project]
+name = "kb"
+version = "0.1.0"
+description = "Week 14: RAG foundations - ShipFast's knowledge base with cited answers"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.20",
+    "llmdesk",
+    "numpy>=2.0",
+    "pyyaml>=6.0",
+    "voyageai>=0.3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.6"]
+
+[project.scripts]
+kb = "kb.cli:main"
+
+[tool.uv.sources]
+llmdesk = { git = "https://github.com/mvhungrydev/llmdesk", tag = "v0.1.0" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kb"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

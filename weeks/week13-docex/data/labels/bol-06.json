@@ -1,0 +1,49 @@
+{
+ "doc": "bol-06.txt",
+ "kind": "bol",
+ "outcome": "review",
+ "expected": {
+  "bol_number": "SF-240184",
+  "ship_date": "2026-11-23",
+  "carrier": "ShipFast Ground",
+  "pro_number": "7704630",
+  "shipper": {
+   "name": "Waco Electronics Inc",
+   "street": "5 Tech Dr",
+   "city": "Waco",
+   "state": "TX",
+   "postal_code": "76701",
+   "country": "US"
+  },
+  "consignee": {
+   "name": "Sabine Appliances LLC",
+   "street": "1200 Gulf Fwy",
+   "city": "Beaumont",
+   "state": "TX",
+   "postal_code": "77701",
+   "country": "US"
+  },
+  "items": [
+   {
+    "pieces": 3,
+    "description": "Refrigerators, crated",
+    "weight_lb": 1350,
+    "freight_class": "125",
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 2,
+    "description": "Washing machines, crated",
+    "weight_lb": 420,
+    "freight_class": "125",
+    "hazmat": false,
+    "un_number": null
+   }
+  ],
+  "total_pieces": 5,
+  "total_weight_lb": 1950,
+  "hazmat": false,
+  "special_instructions": "Inside delivery."
+ }
+}

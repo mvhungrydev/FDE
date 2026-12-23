@@ -1,0 +1,6 @@
+order_id;customer;order_date;amount_eur;status
+A-17;José Martín;2025-03-01;120,50;shipped
+A-18;Françoise Dupont;2025-03-02;;pending
+A-19;Søren Holm;02-Mar-2025;99,00;NA
+A-20;Ana Ruiz;03/04/2025;1.250,00;shipped
+A-21;Chidi Okafor;soon;45,00;cancelled

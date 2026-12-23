@@ -1,0 +1,4 @@
+# Settings for `csvprof check --config csvprof.example.toml`
+max_null_pct = 25      # warn when a column is more than this % empty
+key = "customer_id"    # report duplicate values in this column
+fail_on = "error"      # exit code 1 at this severity or above: info, warning, error

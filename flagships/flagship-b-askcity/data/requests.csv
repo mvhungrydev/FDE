@@ -1,0 +1,1201 @@
+sr_number,sr_type,community_area,created_date,closed_date,status
+SR25-00001,Tree Trim,Uptown,2026-04-22,2026-06-23,Completed
+SR25-00002,Rodent Baiting,Uptown,2025-07-14,2025-07-21,Completed
+SR25-00003,Rodent Baiting,Hyde Park,2026-10-07,2026-10-28,Completed
+SR25-00004,Street Light Out,Austin,2026-04-03,2026-04-19,Completed
+SR25-00005,Street Light Out,Austin,2026-07-06,2026-07-09,Completed
+SR25-00006,Rodent Baiting,Hyde Park,2026-04-09,2026-05-01,Completed
+SR25-00007,Rodent Baiting,Pilsen,2025-06-11,2025-07-14,Completed
+SR25-00008,Pothole in Street,Uptown,2025-03-06,2025-03-11,Completed
+SR25-00009,Pothole in Street,Lincoln Park,2025-09-05,2025-10-15,Completed
+SR25-00010,Pothole in Street,Hyde Park,2025-12-01,2025-12-31,Completed
+SR25-00011,Rodent Baiting,Lincoln Park,2026-06-16,2026-06-25,Completed
+SR25-00012,Graffiti Removal,Hyde Park,2025-01-05,2025-01-07,Completed
+SR25-00013,Tree Trim,Pilsen,2025-10-12,2026-01-11,Completed
+SR25-00014,Rodent Baiting,Austin,2026-12-26,,Open
+SR25-00015,Street Light Out,Uptown,2025-10-23,2025-10-24,Completed
+SR25-00016,Pothole in Street,Uptown,2025-04-21,2025-05-18,Completed
+SR25-00017,Pothole in Street,Logan Square,2026-01-31,2026-02-06,Completed
+SR25-00018,Pothole in Street,Pilsen,2025-01-01,2025-01-25,Completed
+SR25-00019,Street Light Out,Austin,2026-04-27,2026-05-17,Completed
+SR25-00020,Tree Trim,Hyde Park,2025-03-16,2025-06-01,Completed
+SR25-00021,Street Light Out,Pilsen,2025-10-04,2025-10-21,Completed
+SR25-00022,Pothole in Street,Logan Square,2025-12-07,2025-12-09,Completed
+SR25-00023,Tree Trim,Austin,2025-05-18,2025-07-14,Completed
+SR25-00024,Pothole in Street,Austin,2025-03-03,2025-04-21,Completed
+SR25-00025,Tree Trim,Lincoln Park,2026-11-30,2027-02-14,Completed
+SR25-00026,Street Light Out,Hyde Park,2026-06-06,2026-06-13,Completed
+SR25-00027,Street Light Out,Hyde Park,2026-10-22,2026-11-04,Completed
+SR25-00028,Pothole in Street,Hyde Park,2026-03-07,2026-03-22,Completed
+SR25-00029,Pothole in Street,Logan Square,2026-08-30,2026-09-20,Completed
+SR25-00030,Pothole in Street,Lincoln Park,2025-07-11,2025-08-07,Completed
+SR25-00031,Rodent Baiting,Pilsen,2026-08-14,2026-08-22,Completed
+SR25-00032,Pothole in Street,Lincoln Park,2025-08-07,2025-09-06,Completed
+SR25-00033,Graffiti Removal,Austin,2026-09-17,2026-09-26,Completed
+SR25-00034,Graffiti Removal,Hyde Park,2025-03-17,2025-03-19,Completed
+SR25-00035,Pothole in Street,Lincoln Park,2026-08-20,2026-09-06,Completed
+SR25-00036,Pothole in Street,Uptown,2026-01-13,2026-02-07,Completed
+SR25-00037,Rodent Baiting,Hyde Park,2025-05-11,2025-05-31,Completed
+SR25-00038,Tree Trim,Uptown,2025-05-19,2025-07-12,Completed
+SR25-00039,Street Light Out,Pilsen,2025-06-07,2025-06-23,Completed
+SR25-00040,Street Light Out,Uptown,2025-09-13,2025-09-20,Completed
+SR25-00041,Street Light Out,Pilsen,2026-10-07,2026-11-04,Completed
+SR25-00042,Street Light Out,Pilsen,2026-02-02,2026-02-27,Completed
+SR25-00043,Rodent Baiting,Austin,2026-03-08,2026-03-12,Completed
+SR25-00044,Pothole in Street,Austin,2025-02-09,2025-04-04,Completed
+SR25-00045,Graffiti Removal,Lincoln Park,2026-12-23,,Open
+SR25-00046,Tree Trim,Uptown,2026-05-18,2026-06-29,Completed
+SR25-00047,Rodent Baiting,Lincoln Park,2025-03-12,2025-03-18,Completed
+SR25-00048,Street Light Out,Hyde Park,2026-07-27,2026-08-16,Completed
+SR25-00049,Rodent Baiting,Austin,2025-10-14,2025-10-26,Completed
+SR25-00050,Street Light Out,Pilsen,2025-01-17,2025-01-21,Completed
+SR25-00051,Graffiti Removal,Hyde Park,2026-04-02,2026-04-06,Completed
+SR25-00052,Pothole in Street,Austin,2025-06-30,2025-08-01,Completed
+SR25-00053,Graffiti Removal,Uptown,2026-08-09,2026-08-12,Completed
+SR25-00054,Pothole in Street,Logan Square,2025-05-22,2025-06-21,Completed
+SR25-00055,Graffiti Removal,Pilsen,2026-12-09,,Open
+SR25-00056,Street Light Out,Uptown,2025-02-05,2025-02-06,Completed
+SR25-00057,Tree Trim,Logan Square,2026-12-19,,Open
+SR25-00058,Pothole in Street,Austin,2026-09-05,2026-09-14,Completed
+SR25-00059,Tree Trim,Austin,2025-11-15,2026-01-26,Completed
+SR25-00060,Street Light Out,Austin,2025-03-19,2025-04-12,Completed
+SR25-00061,Rodent Baiting,Logan Square,2025-02-15,2025-03-17,Completed
+SR25-00062,Street Light Out,Logan Square,2025-12-27,2025-12-30,Completed
+SR25-00063,Tree Trim,Austin,2026-03-04,2026-03-16,Completed
+SR25-00064,Tree Trim,Uptown,2025-01-15,2025-04-09,Completed
+SR25-00065,Tree Trim,Hyde Park,2026-08-20,2026-08-26,Completed
+SR25-00066,Rodent Baiting,Austin,2025-03-24,2025-03-30,Completed
+SR25-00067,Pothole in Street,Logan Square,2026-03-03,2026-03-26,Completed
+SR25-00068,Tree Trim,Pilsen,2026-12-12,,Open
+SR25-00069,Tree Trim,Hyde Park,2026-07-09,2026-07-24,Completed
+SR25-00070,Rodent Baiting,Uptown,2025-01-31,2025-02-11,Completed
+SR25-00071,Rodent Baiting,Austin,2026-05-08,2026-05-11,Completed
+SR25-00072,Street Light Out,Pilsen,2025-04-26,2025-05-21,Completed
+SR25-00073,Rodent Baiting,Pilsen,2026-05-13,2026-05-29,Completed
+SR25-00074,Pothole in Street,Logan Square,2025-11-05,2025-11-16,Completed
+SR25-00075,Rodent Baiting,Lincoln Park,2026-06-15,2026-06-22,Completed
+SR25-00076,Graffiti Removal,Pilsen,2026-03-29,2026-04-10,Completed
+SR25-00077,Street Light Out,Logan Square,2026-02-19,2026-02-28,Completed
+SR25-00078,Street Light Out,Pilsen,2026-03-18,2026-03-29,Completed
+SR25-00079,Street Light Out,Hyde Park,2025-08-13,2025-09-01,Completed
+SR25-00080,Graffiti Removal,Lincoln Park,2025-05-20,2025-05-23,Completed
+SR25-00081,Tree Trim,Logan Square,2025-02-11,2025-02-24,Completed
+SR25-00082,Graffiti Removal,Lincoln Park,2025-04-26,2025-05-04,Completed
+SR25-00083,Tree Trim,Logan Square,2025-08-08,2025-10-04,Completed
+SR25-00084,Tree Trim,Pilsen,2026-06-17,2026-10-03,Completed
+SR25-00085,Graffiti Removal,Pilsen,2026-10-02,2026-10-14,Completed
+SR25-00086,Graffiti Removal,Austin,2025-02-02,2025-02-10,Completed
+SR25-00087,Rodent Baiting,Austin,2026-11-26,2027-01-03,Completed
+SR25-00088,Graffiti Removal,Uptown,2025-12-29,2026-01-03,Completed
+SR25-00089,Rodent Baiting,Austin,2026-10-19,2026-10-28,Completed
+SR25-00090,Tree Trim,Hyde Park,2025-07-14,2025-07-22,Completed
+SR25-00091,Graffiti Removal,Lincoln Park,2025-05-25,2025-05-26,Completed
+SR25-00092,Pothole in Street,Hyde Park,2025-04-22,2025-05-28,Completed
+SR25-00093,Graffiti Removal,Austin,2026-12-02,,Open
+SR25-00094,Tree Trim,Logan Square,2025-07-02,2025-07-08,Completed
+SR25-00095,Tree Trim,Uptown,2025-02-07,2025-03-06,Completed
+SR25-00096,Street Light Out,Logan Square,2025-12-21,2026-01-08,Completed
+SR25-00097,Rodent Baiting,Uptown,2026-09-22,2026-10-18,Completed
+SR25-00098,Street Light Out,Hyde Park,2026-12-18,2026-12-21,Completed
+SR25-00099,Tree Trim,Pilsen,2026-02-02,2026-03-07,Completed
+SR25-00100,Tree Trim,Hyde Park,2025-07-21,2025-10-14,Completed
+SR25-00101,Pothole in Street,Hyde Park,2026-07-18,2026-08-25,Completed
+SR25-00102,Rodent Baiting,Logan Square,2026-04-20,2026-05-02,Completed
+SR25-00103,Street Light Out,Austin,2026-10-20,2026-10-26,Completed
+SR25-00104,Street Light Out,Lincoln Park,2026-02-04,2026-02-07,Completed
+SR25-00105,Graffiti Removal,Uptown,2025-11-25,2025-11-30,Completed
+SR25-00106,Pothole in Street,Logan Square,2026-06-01,2026-06-08,Completed
+SR25-00107,Pothole in Street,Hyde Park,2025-12-17,2026-01-23,Completed
+SR25-00108,Tree Trim,Logan Square,2026-05-15,2026-05-23,Completed
+SR25-00109,Street Light Out,Austin,2026-03-16,2026-03-19,Completed
+SR25-00110,Street Light Out,Uptown,2025-12-10,2025-12-15,Completed
+SR25-00111,Tree Trim,Lincoln Park,2026-06-13,2026-08-23,Completed
+SR25-00112,Tree Trim,Hyde Park,2026-08-16,2026-09-01,Completed
+SR25-00113,Street Light Out,Hyde Park,2026-06-24,2026-07-12,Completed
+SR25-00114,Graffiti Removal,Pilsen,2026-07-30,2026-08-03,Completed
+SR25-00115,Rodent Baiting,Uptown,2026-07-28,2026-08-07,Completed
+SR25-00116,Graffiti Removal,Pilsen,2026-01-26,2026-02-11,Completed
+SR25-00117,Street Light Out,Logan Square,2025-05-25,2025-06-12,Completed
+SR25-00118,Rodent Baiting,Logan Square,2026-08-10,2026-08-27,Completed
+SR25-00119,Street Light Out,Hyde Park,2026-07-03,2026-07-07,Completed
+SR25-00120,Rodent Baiting,Austin,2026-09-12,2026-10-04,Completed
+SR25-00121,Pothole in Street,Uptown,2025-02-15,2025-03-22,Completed
+SR25-00122,Tree Trim,Uptown,2026-07-31,2026-08-20,Completed
+SR25-00123,Tree Trim,Austin,2026-12-09,,Open
+SR25-00124,Rodent Baiting,Hyde Park,2026-02-28,2026-03-27,Completed
+SR25-00125,Tree Trim,Logan Square,2025-09-10,2025-11-14,Completed
+SR25-00126,Tree Trim,Lincoln Park,2025-12-14,2026-02-12,Completed
+SR25-00127,Tree Trim,Uptown,2025-11-21,2025-12-09,Completed
+SR25-00128,Street Light Out,Hyde Park,2026-09-25,2026-09-26,Completed
+SR25-00129,Graffiti Removal,Lincoln Park,2026-12-20,2026-12-21,Completed
+SR25-00130,Pothole in Street,Lincoln Park,2025-06-09,2025-06-25,Completed
+SR25-00131,Pothole in Street,Pilsen,2025-10-18,2025-11-22,Completed
+SR25-00132,Graffiti Removal,Lincoln Park,2026-09-27,2026-10-05,Completed
+SR25-00133,Pothole in Street,Hyde Park,2026-08-20,2026-08-29,Completed
+SR25-00134,Rodent Baiting,Uptown,2025-09-14,2025-10-08,Completed
+SR25-00135,Street Light Out,Pilsen,2026-06-28,2026-07-20,Completed
+SR25-00136,Pothole in Street,Hyde Park,2026-10-11,2026-11-08,Completed
+SR25-00137,Rodent Baiting,Uptown,2025-06-13,2025-07-02,Completed
+SR25-00138,Street Light Out,Pilsen,2026-07-01,2026-07-12,Completed
+SR25-00139,Rodent Baiting,Lincoln Park,2026-07-10,2026-07-31,Completed
+SR25-00140,Rodent Baiting,Lincoln Park,2025-08-27,2025-09-21,Completed
+SR25-00141,Graffiti Removal,Lincoln Park,2025-11-20,2025-11-30,Completed
+SR25-00142,Graffiti Removal,Lincoln Park,2025-08-12,2025-08-16,Completed
+SR25-00143,Pothole in Street,Lincoln Park,2025-09-03,2025-09-13,Completed
+SR25-00144,Pothole in Street,Logan Square,2026-02-02,2026-02-10,Completed
+SR25-00145,Tree Trim,Hyde Park,2026-07-11,2026-08-01,Completed
+SR25-00146,Street Light Out,Hyde Park,2026-10-06,2026-10-07,Completed
+SR25-00147,Pothole in Street,Lincoln Park,2026-08-07,2026-08-31,Completed
+SR25-00148,Graffiti Removal,Austin,2026-12-23,,Open
+SR25-00149,Graffiti Removal,Uptown,2026-12-04,2026-12-06,Completed
+SR25-00150,Tree Trim,Austin,2025-01-25,2025-02-08,Completed
+SR25-00151,Rodent Baiting,Uptown,2026-06-12,2026-07-12,Completed
+SR25-00152,Rodent Baiting,Hyde Park,2025-05-31,2025-06-08,Completed
+SR25-00153,Street Light Out,Austin,2025-07-28,2025-08-06,Completed
+SR25-00154,Street Light Out,Logan Square,2026-11-21,2026-11-25,Completed
+SR25-00155,Rodent Baiting,Austin,2025-05-18,2025-06-23,Completed
+SR25-00156,Tree Trim,Austin,2025-04-10,2025-06-22,Completed
+SR25-00157,Tree Trim,Hyde Park,2026-03-13,2026-05-22,Completed
+SR25-00158,Graffiti Removal,Hyde Park,2025-08-04,2025-08-14,Completed
+SR25-00159,Graffiti Removal,Austin,2026-10-12,2026-10-13,Completed
+SR25-00160,Street Light Out,Lincoln Park,2026-02-22,2026-03-09,Completed
+SR25-00161,Graffiti Removal,Pilsen,2026-01-15,2026-01-26,Completed
+SR25-00162,Street Light Out,Uptown,2025-06-19,2025-06-23,Completed
+SR25-00163,Rodent Baiting,Austin,2025-11-28,2026-01-15,Completed
+SR25-00164,Pothole in Street,Pilsen,2026-10-07,2026-11-19,Completed
+SR25-00165,Rodent Baiting,Uptown,2025-07-15,2025-08-02,Completed
+SR25-00166,Rodent Baiting,Logan Square,2025-09-22,2025-10-02,Completed
+SR25-00167,Pothole in Street,Pilsen,2025-06-13,2025-07-26,Completed
+SR25-00168,Street Light Out,Logan Square,2026-07-06,2026-07-18,Completed
+SR25-00169,Tree Trim,Lincoln Park,2026-02-20,2026-03-23,Completed
+SR25-00170,Street Light Out,Austin,2025-12-16,2026-01-01,Completed
+SR25-00171,Tree Trim,Austin,2025-01-11,2025-04-01,Completed
+SR25-00172,Rodent Baiting,Austin,2025-08-26,2025-09-11,Completed
+SR25-00173,Graffiti Removal,Logan Square,2025-08-10,2025-08-17,Completed
+SR25-00174,Rodent Baiting,Lincoln Park,2026-06-30,2026-07-04,Completed
+SR25-00175,Tree Trim,Uptown,2026-05-25,2026-08-20,Completed
+SR25-00176,Street Light Out,Pilsen,2025-05-03,2025-05-23,Completed
+SR25-00177,Rodent Baiting,Austin,2025-04-28,2025-05-31,Completed
+SR25-00178,Pothole in Street,Pilsen,2025-08-31,2025-09-28,Completed
+SR25-00179,Tree Trim,Hyde Park,2026-06-01,2026-06-12,Completed
+SR25-00180,Street Light Out,Pilsen,2026-01-20,2026-01-21,Completed
+SR25-00181,Pothole in Street,Logan Square,2025-09-14,2025-10-03,Completed
+SR25-00182,Graffiti Removal,Uptown,2026-07-08,2026-07-17,Completed
+SR25-00183,Tree Trim,Uptown,2026-08-05,2026-08-22,Completed
+SR25-00184,Tree Trim,Pilsen,2025-03-20,2025-07-18,Completed
+SR25-00185,Rodent Baiting,Pilsen,2025-02-16,2025-03-10,Completed
+SR25-00186,Street Light Out,Hyde Park,2026-04-29,2026-05-05,Completed
+SR25-00187,Tree Trim,Uptown,2026-09-18,2026-12-08,Completed
+SR25-00188,Pothole in Street,Hyde Park,2026-05-22,2026-06-19,Completed
+SR25-00189,Graffiti Removal,Uptown,2026-02-13,2026-02-23,Completed
+SR25-00190,Graffiti Removal,Logan Square,2026-06-28,2026-07-03,Completed
+SR25-00191,Tree Trim,Pilsen,2025-10-04,2026-02-02,Completed
+SR25-00192,Graffiti Removal,Pilsen,2025-10-31,2025-11-01,Completed
+SR25-00193,Pothole in Street,Lincoln Park,2026-08-23,2026-08-27,Completed
+SR25-00194,Street Light Out,Hyde Park,2026-12-02,,Open
+SR25-00195,Graffiti Removal,Pilsen,2026-02-12,2026-02-13,Completed
+SR25-00196,Rodent Baiting,Pilsen,2025-11-23,2025-11-29,Completed
+SR25-00197,Street Light Out,Hyde Park,2026-05-05,2026-05-14,Completed
+SR25-00198,Street Light Out,Austin,2026-06-20,2026-06-26,Completed
+SR25-00199,Tree Trim,Lincoln Park,2025-09-09,2025-11-30,Completed
+SR25-00200,Pothole in Street,Austin,2026-10-02,2026-11-15,Completed
+SR25-00201,Tree Trim,Austin,2025-07-28,2025-08-14,Completed
+SR25-00202,Graffiti Removal,Uptown,2025-06-08,2025-06-10,Completed
+SR25-00203,Graffiti Removal,Hyde Park,2025-05-24,2025-05-31,Completed
+SR25-00204,Tree Trim,Uptown,2025-09-26,2025-12-21,Completed
+SR25-00205,Rodent Baiting,Pilsen,2026-03-06,2026-03-26,Completed
+SR25-00206,Rodent Baiting,Lincoln Park,2025-10-25,2025-11-19,Completed
+SR25-00207,Street Light Out,Lincoln Park,2026-05-08,2026-05-12,Completed
+SR25-00208,Rodent Baiting,Logan Square,2026-06-04,2026-06-25,Completed
+SR25-00209,Graffiti Removal,Logan Square,2025-10-06,2025-10-16,Completed
+SR25-00210,Rodent Baiting,Pilsen,2026-08-29,2026-09-10,Completed
+SR25-00211,Graffiti Removal,Lincoln Park,2025-07-14,2025-07-18,Completed
+SR25-00212,Rodent Baiting,Pilsen,2025-07-20,2025-09-06,Completed
+SR25-00213,Pothole in Street,Pilsen,2025-03-04,2025-03-07,Completed
+SR25-00214,Graffiti Removal,Logan Square,2026-03-12,2026-03-13,Completed
+SR25-00215,Rodent Baiting,Austin,2025-04-15,2025-04-29,Completed
+SR25-00216,Rodent Baiting,Logan Square,2025-03-16,2025-04-11,Completed
+SR25-00217,Pothole in Street,Pilsen,2025-06-14,2025-08-12,Completed
+SR25-00218,Street Light Out,Pilsen,2026-01-18,2026-02-12,Completed
+SR25-00219,Tree Trim,Logan Square,2025-08-04,2025-09-21,Completed
+SR25-00220,Graffiti Removal,Hyde Park,2025-05-17,2025-05-19,Completed
+SR25-00221,Pothole in Street,Hyde Park,2026-10-01,2026-10-16,Completed
+SR25-00222,Tree Trim,Hyde Park,2025-09-22,2025-11-15,Completed
+SR25-00223,Street Light Out,Logan Square,2025-06-07,2025-06-27,Completed
+SR25-00224,Graffiti Removal,Logan Square,2026-07-16,2026-07-19,Completed
+SR25-00225,Tree Trim,Pilsen,2026-01-14,2026-05-20,Completed
+SR25-00226,Pothole in Street,Hyde Park,2025-11-28,2025-12-05,Completed
+SR25-00227,Rodent Baiting,Austin,2026-03-19,2026-04-20,Completed
+SR25-00228,Rodent Baiting,Hyde Park,2026-12-03,,Open
+SR25-00229,Pothole in Street,Austin,2025-11-14,2025-12-08,Completed
+SR25-00230,Rodent Baiting,Austin,2026-12-13,,Open
+SR25-00231,Graffiti Removal,Logan Square,2025-05-27,2025-05-31,Completed
+SR25-00232,Graffiti Removal,Pilsen,2025-12-01,2025-12-10,Completed
+SR25-00233,Pothole in Street,Logan Square,2026-12-28,,Open
+SR25-00234,Rodent Baiting,Pilsen,2025-10-13,2025-11-07,Completed
+SR25-00235,Rodent Baiting,Logan Square,2026-04-15,2026-04-27,Completed
+SR25-00236,Street Light Out,Hyde Park,2026-06-13,2026-06-21,Completed
+SR25-00237,Pothole in Street,Logan Square,2026-01-10,2026-01-13,Completed
+SR25-00238,Graffiti Removal,Pilsen,2026-02-10,2026-02-26,Completed
+SR25-00239,Tree Trim,Lincoln Park,2026-08-01,2026-09-22,Completed
+SR25-00240,Tree Trim,Uptown,2025-06-08,2025-08-27,Completed
+SR25-00241,Rodent Baiting,Lincoln Park,2025-06-30,2025-07-04,Completed
+SR25-00242,Tree Trim,Logan Square,2025-01-23,2025-02-25,Completed
+SR25-00243,Rodent Baiting,Austin,2026-07-12,2026-07-23,Completed
+SR25-00244,Rodent Baiting,Logan Square,2025-01-23,2025-02-14,Completed
+SR25-00245,Tree Trim,Austin,2026-08-19,2026-12-15,Completed
+SR25-00246,Graffiti Removal,Uptown,2025-03-28,2025-04-03,Completed
+SR25-00247,Pothole in Street,Logan Square,2025-04-18,2025-05-10,Completed
+SR25-00248,Pothole in Street,Austin,2026-10-12,2026-10-29,Completed
+SR25-00249,Pothole in Street,Pilsen,2026-10-27,2026-12-12,Completed
+SR25-00250,Street Light Out,Pilsen,2025-08-14,2025-09-08,Completed
+SR25-00251,Rodent Baiting,Logan Square,2026-04-16,2026-04-30,Completed
+SR25-00252,Graffiti Removal,Logan Square,2025-12-07,2025-12-10,Completed
+SR25-00253,Tree Trim,Hyde Park,2026-07-05,2026-07-19,Completed
+SR25-00254,Rodent Baiting,Austin,2026-02-25,2026-04-07,Completed
+SR25-00255,Graffiti Removal,Austin,2026-01-23,2026-01-26,Completed
+SR25-00256,Tree Trim,Uptown,2026-10-18,2026-10-26,Completed
+SR25-00257,Rodent Baiting,Logan Square,2026-12-29,,Open
+SR25-00258,Pothole in Street,Hyde Park,2026-03-07,2026-03-18,Completed
+SR25-00259,Street Light Out,Pilsen,2025-06-16,2025-07-06,Completed
+SR25-00260,Street Light Out,Logan Square,2025-07-29,2025-08-11,Completed
+SR25-00261,Tree Trim,Uptown,2025-10-27,2025-12-06,Completed
+SR25-00262,Pothole in Street,Hyde Park,2025-11-12,2025-11-21,Completed
+SR25-00263,Graffiti Removal,Pilsen,2025-06-09,2025-06-13,Completed
+SR25-00264,Pothole in Street,Hyde Park,2025-01-18,2025-02-26,Completed
+SR25-00265,Tree Trim,Austin,2025-11-17,2025-12-15,Completed
+SR25-00266,Street Light Out,Lincoln Park,2026-01-03,2026-01-10,Completed
+SR25-00267,Rodent Baiting,Lincoln Park,2026-09-07,2026-10-01,Completed
+SR25-00268,Tree Trim,Uptown,2026-06-05,2026-07-08,Completed
+SR25-00269,Tree Trim,Lincoln Park,2025-10-15,2025-12-10,Completed
+SR25-00270,Street Light Out,Logan Square,2026-10-04,2026-10-22,Completed
+SR25-00271,Rodent Baiting,Hyde Park,2025-09-24,2025-10-11,Completed
+SR25-00272,Tree Trim,Logan Square,2026-11-08,2027-01-22,Completed
+SR25-00273,Pothole in Street,Hyde Park,2025-08-15,2025-09-11,Completed
+SR25-00274,Pothole in Street,Lincoln Park,2025-05-18,2025-06-13,Completed
+SR25-00275,Rodent Baiting,Uptown,2025-10-09,2025-11-05,Completed
+SR25-00276,Pothole in Street,Pilsen,2025-09-01,2025-09-04,Completed
+SR25-00277,Tree Trim,Logan Square,2026-04-06,2026-05-12,Completed
+SR25-00278,Tree Trim,Uptown,2025-06-11,2025-08-08,Completed
+SR25-00279,Street Light Out,Logan Square,2025-05-29,2025-06-07,Completed
+SR25-00280,Rodent Baiting,Lincoln Park,2026-10-15,2026-11-09,Completed
+SR25-00281,Rodent Baiting,Logan Square,2026-06-13,2026-07-02,Completed
+SR25-00282,Pothole in Street,Lincoln Park,2026-08-09,2026-08-22,Completed
+SR25-00283,Pothole in Street,Lincoln Park,2025-06-02,2025-06-12,Completed
+SR25-00284,Pothole in Street,Logan Square,2025-10-04,2025-11-08,Completed
+SR25-00285,Pothole in Street,Hyde Park,2026-12-12,,Open
+SR25-00286,Rodent Baiting,Uptown,2026-06-03,2026-06-14,Completed
+SR25-00287,Pothole in Street,Lincoln Park,2026-03-03,2026-03-17,Completed
+SR25-00288,Pothole in Street,Hyde Park,2025-08-02,2025-08-06,Completed
+SR25-00289,Rodent Baiting,Hyde Park,2026-06-23,2026-07-10,Completed
+SR25-00290,Street Light Out,Logan Square,2025-11-20,2025-11-30,Completed
+SR25-00291,Tree Trim,Austin,2026-07-24,2026-10-02,Completed
+SR25-00292,Tree Trim,Pilsen,2025-03-10,2025-05-30,Completed
+SR25-00293,Pothole in Street,Pilsen,2025-05-24,2025-06-05,Completed
+SR25-00294,Tree Trim,Pilsen,2026-04-18,2026-05-20,Completed
+SR25-00295,Tree Trim,Austin,2026-01-22,2026-05-06,Completed
+SR25-00296,Street Light Out,Logan Square,2026-08-01,2026-08-05,Completed
+SR25-00297,Tree Trim,Austin,2025-07-31,2025-12-10,Completed
+SR25-00298,Street Light Out,Logan Square,2026-10-05,2026-10-18,Completed
+SR25-00299,Rodent Baiting,Pilsen,2025-11-02,2025-11-21,Completed
+SR25-00300,Tree Trim,Uptown,2026-11-14,2026-11-30,Completed
+SR25-00301,Graffiti Removal,Lincoln Park,2025-07-24,2025-07-31,Completed
+SR25-00302,Pothole in Street,Logan Square,2025-11-14,2025-12-03,Completed
+SR25-00303,Rodent Baiting,Hyde Park,2026-10-18,2026-10-30,Completed
+SR25-00304,Tree Trim,Hyde Park,2025-04-05,2025-04-23,Completed
+SR25-00305,Street Light Out,Uptown,2025-04-07,2025-04-12,Completed
+SR25-00306,Street Light Out,Lincoln Park,2025-07-17,2025-07-30,Completed
+SR25-00307,Pothole in Street,Hyde Park,2026-08-30,2026-09-06,Completed
+SR25-00308,Pothole in Street,Lincoln Park,2025-02-03,2025-02-15,Completed
+SR25-00309,Pothole in Street,Hyde Park,2026-02-21,2026-02-27,Completed
+SR25-00310,Graffiti Removal,Hyde Park,2026-06-08,2026-06-11,Completed
+SR25-00311,Street Light Out,Lincoln Park,2026-12-09,,Open
+SR25-00312,Graffiti Removal,Hyde Park,2026-09-30,2026-10-01,Completed
+SR25-00313,Tree Trim,Uptown,2026-12-18,,Open
+SR25-00314,Street Light Out,Pilsen,2026-09-16,2026-10-13,Completed
+SR25-00315,Pothole in Street,Logan Square,2025-12-05,2025-12-19,Completed
+SR25-00316,Graffiti Removal,Logan Square,2026-10-29,2026-11-06,Completed
+SR25-00317,Pothole in Street,Uptown,2026-01-22,2026-02-06,Completed
+SR25-00318,Rodent Baiting,Logan Square,2025-10-28,2025-11-25,Completed
+SR25-00319,Pothole in Street,Uptown,2025-06-12,2025-06-30,Completed
+SR25-00320,Rodent Baiting,Logan Square,2026-07-16,2026-07-25,Completed
+SR25-00321,Graffiti Removal,Uptown,2026-05-28,2026-06-06,Completed
+SR25-00322,Street Light Out,Uptown,2025-07-22,2025-08-08,Completed
+SR25-00323,Street Light Out,Uptown,2025-01-28,2025-02-04,Completed
+SR25-00324,Pothole in Street,Lincoln Park,2025-09-08,2025-10-10,Completed
+SR25-00325,Rodent Baiting,Hyde Park,2026-12-15,,Open
+SR25-00326,Pothole in Street,Logan Square,2025-09-30,2025-10-31,Completed
+SR25-00327,Pothole in Street,Hyde Park,2025-05-19,2025-06-05,Completed
+SR25-00328,Rodent Baiting,Uptown,2026-07-14,2026-08-02,Completed
+SR25-00329,Pothole in Street,Uptown,2025-09-28,2025-10-10,Completed
+SR25-00330,Graffiti Removal,Uptown,2025-05-30,2025-06-01,Completed
+SR25-00331,Pothole in Street,Logan Square,2026-12-03,2026-12-20,Completed
+SR25-00332,Rodent Baiting,Logan Square,2025-06-19,2025-06-26,Completed
+SR25-00333,Rodent Baiting,Uptown,2025-03-20,2025-04-05,Completed
+SR25-00334,Pothole in Street,Hyde Park,2025-07-04,2025-07-14,Completed
+SR25-00335,Graffiti Removal,Pilsen,2026-01-26,2026-02-11,Completed
+SR25-00336,Rodent Baiting,Pilsen,2025-01-17,2025-01-28,Completed
+SR25-00337,Street Light Out,Hyde Park,2026-04-25,2026-04-27,Completed
+SR25-00338,Street Light Out,Uptown,2026-01-31,2026-02-04,Completed
+SR25-00339,Rodent Baiting,Hyde Park,2025-06-27,2025-07-09,Completed
+SR25-00340,Rodent Baiting,Lincoln Park,2025-09-27,2025-10-06,Completed
+SR25-00341,Rodent Baiting,Logan Square,2025-02-24,2025-03-18,Completed
+SR25-00342,Pothole in Street,Pilsen,2026-11-19,2026-12-06,Completed
+SR25-00343,Tree Trim,Hyde Park,2026-09-07,2026-09-25,Completed
+SR25-00344,Tree Trim,Logan Square,2026-02-26,2026-05-21,Completed
+SR25-00345,Rodent Baiting,Hyde Park,2025-10-16,2025-11-02,Completed
+SR25-00346,Tree Trim,Pilsen,2026-02-23,2026-05-30,Completed
+SR25-00347,Pothole in Street,Uptown,2025-04-28,2025-06-02,Completed
+SR25-00348,Graffiti Removal,Uptown,2026-06-18,2026-06-25,Completed
+SR25-00349,Tree Trim,Austin,2025-11-25,2025-12-12,Completed
+SR25-00350,Graffiti Removal,Pilsen,2026-09-23,2026-10-04,Completed
+SR25-00351,Tree Trim,Uptown,2025-11-26,2026-01-09,Completed
+SR25-00352,Rodent Baiting,Austin,2025-09-08,2025-09-16,Completed
+SR25-00353,Tree Trim,Lincoln Park,2026-05-30,2026-07-24,Completed
+SR25-00354,Pothole in Street,Hyde Park,2026-12-13,,Open
+SR25-00355,Street Light Out,Uptown,2025-11-10,2025-11-23,Completed
+SR25-00356,Street Light Out,Austin,2026-11-13,2026-12-02,Completed
+SR25-00357,Rodent Baiting,Hyde Park,2026-08-01,2026-08-28,Completed
+SR25-00358,Street Light Out,Lincoln Park,2026-10-28,2026-11-11,Completed
+SR25-00359,Rodent Baiting,Austin,2025-03-15,2025-03-23,Completed
+SR25-00360,Rodent Baiting,Lincoln Park,2025-05-07,2025-06-06,Completed
+SR25-00361,Rodent Baiting,Uptown,2026-04-10,2026-04-12,Completed
+SR25-00362,Graffiti Removal,Lincoln Park,2025-11-03,2025-11-04,Completed
+SR25-00363,Graffiti Removal,Lincoln Park,2025-03-06,2025-03-14,Completed
+SR25-00364,Tree Trim,Uptown,2026-02-11,2026-03-06,Completed
+SR25-00365,Graffiti Removal,Pilsen,2026-08-23,2026-08-29,Completed
+SR25-00366,Pothole in Street,Logan Square,2025-02-01,2025-03-04,Completed
+SR25-00367,Graffiti Removal,Logan Square,2025-11-29,2025-12-07,Completed
+SR25-00368,Street Light Out,Hyde Park,2025-07-31,2025-08-07,Completed
+SR25-00369,Graffiti Removal,Pilsen,2025-03-02,2025-03-08,Completed
+SR25-00370,Graffiti Removal,Logan Square,2026-04-29,2026-04-30,Completed
+SR25-00371,Street Light Out,Pilsen,2026-12-16,2026-12-27,Completed
+SR25-00372,Rodent Baiting,Pilsen,2025-08-30,2025-09-11,Completed
+SR25-00373,Pothole in Street,Pilsen,2025-04-19,2025-05-22,Completed
+SR25-00374,Graffiti Removal,Logan Square,2026-03-07,2026-03-10,Completed
+SR25-00375,Graffiti Removal,Pilsen,2026-04-01,2026-04-12,Completed
+SR25-00376,Pothole in Street,Lincoln Park,2025-08-17,2025-09-07,Completed
+SR25-00377,Pothole in Street,Pilsen,2026-12-09,,Open
+SR25-00378,Street Light Out,Pilsen,2025-08-30,2025-09-26,Completed
+SR25-00379,Graffiti Removal,Logan Square,2026-01-17,2026-01-26,Completed
+SR25-00380,Pothole in Street,Uptown,2026-06-13,2026-06-29,Completed
+SR25-00381,Graffiti Removal,Lincoln Park,2026-11-15,2026-11-19,Completed
+SR25-00382,Graffiti Removal,Lincoln Park,2026-10-18,2026-10-20,Completed
+SR25-00383,Tree Trim,Austin,2026-03-27,2026-07-20,Completed
+SR25-00384,Pothole in Street,Uptown,2025-02-16,2025-02-18,Completed
+SR25-00385,Rodent Baiting,Uptown,2025-10-19,2025-11-07,Completed
+SR25-00386,Graffiti Removal,Hyde Park,2026-08-06,2026-08-08,Completed
+SR25-00387,Street Light Out,Logan Square,2025-07-14,2025-07-22,Completed
+SR25-00388,Street Light Out,Logan Square,2026-07-16,2026-07-17,Completed
+SR25-00389,Street Light Out,Lincoln Park,2025-02-04,2025-02-24,Completed
+SR25-00390,Tree Trim,Uptown,2026-01-29,2026-02-03,Completed
+SR25-00391,Tree Trim,Austin,2025-07-04,2025-07-24,Completed
+SR25-00392,Rodent Baiting,Pilsen,2026-01-04,2026-01-23,Completed
+SR25-00393,Tree Trim,Austin,2026-06-14,2026-08-20,Completed
+SR25-00394,Rodent Baiting,Pilsen,2026-12-02,2027-01-11,Completed
+SR25-00395,Rodent Baiting,Lincoln Park,2026-09-01,2026-09-27,Completed
+SR25-00396,Street Light Out,Austin,2026-09-15,2026-10-07,Completed
+SR25-00397,Street Light Out,Pilsen,2026-03-28,2026-04-25,Completed
+SR25-00398,Graffiti Removal,Pilsen,2025-08-30,2025-09-07,Completed
+SR25-00399,Tree Trim,Uptown,2025-08-15,2025-11-02,Completed
+SR25-00400,Rodent Baiting,Hyde Park,2025-09-25,2025-09-28,Completed
+SR25-00401,Street Light Out,Uptown,2025-02-23,2025-03-14,Completed
+SR25-00402,Tree Trim,Lincoln Park,2025-11-29,2025-12-23,Completed
+SR25-00403,Rodent Baiting,Austin,2026-09-16,2026-10-13,Completed
+SR25-00404,Tree Trim,Uptown,2026-03-29,2026-05-06,Completed
+SR25-00405,Pothole in Street,Austin,2025-04-28,2025-05-18,Completed
+SR25-00406,Rodent Baiting,Pilsen,2026-07-11,2026-08-12,Completed
+SR25-00407,Street Light Out,Uptown,2025-05-30,2025-06-01,Completed
+SR25-00408,Graffiti Removal,Hyde Park,2025-02-13,2025-02-19,Completed
+SR25-00409,Rodent Baiting,Pilsen,2026-06-23,2026-08-03,Completed
+SR25-00410,Graffiti Removal,Uptown,2026-05-26,2026-05-28,Completed
+SR25-00411,Rodent Baiting,Lincoln Park,2026-01-23,2026-02-02,Completed
+SR25-00412,Street Light Out,Lincoln Park,2026-05-24,2026-06-13,Completed
+SR25-00413,Tree Trim,Austin,2025-11-20,2026-02-19,Completed
+SR25-00414,Tree Trim,Logan Square,2026-12-17,,Open
+SR25-00415,Pothole in Street,Lincoln Park,2026-05-17,2026-06-26,Completed
+SR25-00416,Street Light Out,Lincoln Park,2026-04-12,2026-04-29,Completed
+SR25-00417,Pothole in Street,Austin,2025-09-04,2025-10-18,Completed
+SR25-00418,Rodent Baiting,Lincoln Park,2025-04-04,2025-04-18,Completed
+SR25-00419,Rodent Baiting,Logan Square,2026-04-29,2026-05-14,Completed
+SR25-00420,Pothole in Street,Austin,2026-11-28,2026-12-23,Completed
+SR25-00421,Graffiti Removal,Logan Square,2025-05-02,2025-05-11,Completed
+SR25-00422,Street Light Out,Hyde Park,2026-04-18,2026-04-21,Completed
+SR25-00423,Street Light Out,Logan Square,2025-11-13,2025-11-24,Completed
+SR25-00424,Rodent Baiting,Lincoln Park,2025-02-10,2025-02-17,Completed
+SR25-00425,Tree Trim,Uptown,2026-10-28,2026-11-09,Completed
+SR25-00426,Graffiti Removal,Uptown,2026-12-13,2026-12-23,Completed
+SR25-00427,Street Light Out,Hyde Park,2026-02-07,2026-02-14,Completed
+SR25-00428,Tree Trim,Hyde Park,2025-02-20,2025-03-24,Completed
+SR25-00429,Tree Trim,Logan Square,2025-09-10,2025-10-08,Completed
+SR25-00430,Rodent Baiting,Lincoln Park,2026-05-07,2026-05-15,Completed
+SR25-00431,Tree Trim,Lincoln Park,2026-09-01,2026-11-04,Completed
+SR25-00432,Graffiti Removal,Hyde Park,2026-04-03,2026-04-11,Completed
+SR25-00433,Street Light Out,Hyde Park,2025-07-29,2025-08-16,Completed
+SR25-00434,Tree Trim,Hyde Park,2025-03-16,2025-03-27,Completed
+SR25-00435,Graffiti Removal,Logan Square,2025-10-09,2025-10-19,Completed
+SR25-00436,Pothole in Street,Uptown,2025-07-06,2025-07-24,Completed
+SR25-00437,Rodent Baiting,Hyde Park,2026-08-04,2026-08-26,Completed
+SR25-00438,Street Light Out,Logan Square,2025-04-16,2025-04-28,Completed
+SR25-00439,Pothole in Street,Lincoln Park,2026-01-04,2026-01-14,Completed
+SR25-00440,Street Light Out,Pilsen,2025-05-03,2025-05-04,Completed
+SR25-00441,Graffiti Removal,Hyde Park,2026-04-06,2026-04-08,Completed
+SR25-00442,Tree Trim,Logan Square,2025-09-20,2025-11-30,Completed
+SR25-00443,Pothole in Street,Logan Square,2026-02-08,2026-03-20,Completed
+SR25-00444,Street Light Out,Hyde Park,2025-02-11,2025-02-18,Completed
+SR25-00445,Street Light Out,Uptown,2026-09-02,2026-09-07,Completed
+SR25-00446,Pothole in Street,Lincoln Park,2025-11-16,2025-12-14,Completed
+SR25-00447,Tree Trim,Hyde Park,2026-07-12,2026-08-03,Completed
+SR25-00448,Rodent Baiting,Pilsen,2026-07-16,2026-08-01,Completed
+SR25-00449,Graffiti Removal,Pilsen,2026-04-08,2026-04-19,Completed
+SR25-00450,Street Light Out,Lincoln Park,2025-10-15,2025-11-02,Completed
+SR25-00451,Tree Trim,Hyde Park,2025-05-20,2025-07-13,Completed
+SR25-00452,Rodent Baiting,Logan Square,2025-08-20,2025-08-25,Completed
+SR25-00453,Graffiti Removal,Logan Square,2025-12-20,2025-12-30,Completed
+SR25-00454,Street Light Out,Lincoln Park,2025-02-11,2025-02-12,Completed
+SR25-00455,Tree Trim,Uptown,2025-01-12,2025-02-24,Completed
+SR25-00456,Pothole in Street,Lincoln Park,2026-07-26,2026-08-19,Completed
+SR25-00457,Pothole in Street,Logan Square,2025-08-29,2025-09-16,Completed
+SR25-00458,Pothole in Street,Hyde Park,2025-05-03,2025-05-30,Completed
+SR25-00459,Tree Trim,Austin,2026-05-17,2026-08-11,Completed
+SR25-00460,Graffiti Removal,Logan Square,2026-05-25,2026-05-30,Completed
+SR25-00461,Street Light Out,Lincoln Park,2026-02-17,2026-02-24,Completed
+SR25-00462,Tree Trim,Lincoln Park,2025-12-26,2026-03-26,Completed
+SR25-00463,Street Light Out,Uptown,2025-04-06,2025-04-17,Completed
+SR25-00464,Tree Trim,Lincoln Park,2026-05-05,2026-07-23,Completed
+SR25-00465,Graffiti Removal,Pilsen,2026-07-21,2026-07-29,Completed
+SR25-00466,Pothole in Street,Hyde Park,2025-05-04,2025-05-29,Completed
+SR25-00467,Pothole in Street,Hyde Park,2025-10-06,2025-10-11,Completed
+SR25-00468,Tree Trim,Hyde Park,2026-08-23,2026-10-05,Completed
+SR25-00469,Tree Trim,Pilsen,2025-11-30,2026-01-28,Completed
+SR25-00470,Pothole in Street,Austin,2025-02-06,2025-03-16,Completed
+SR25-00471,Graffiti Removal,Logan Square,2026-08-03,2026-08-08,Completed
+SR25-00472,Graffiti Removal,Pilsen,2025-07-10,2025-07-22,Completed
+SR25-00473,Tree Trim,Uptown,2025-12-16,2026-02-05,Completed
+SR25-00474,Pothole in Street,Uptown,2026-12-26,2027-01-01,Completed
+SR25-00475,Pothole in Street,Uptown,2026-07-10,2026-08-07,Completed
+SR25-00476,Rodent Baiting,Hyde Park,2025-03-07,2025-03-17,Completed
+SR25-00477,Pothole in Street,Hyde Park,2026-04-06,2026-05-02,Completed
+SR25-00478,Tree Trim,Austin,2025-05-20,2025-09-07,Completed
+SR25-00479,Graffiti Removal,Logan Square,2026-05-22,2026-05-28,Completed
+SR25-00480,Tree Trim,Austin,2025-06-03,2025-10-12,Completed
+SR25-00481,Street Light Out,Logan Square,2025-08-22,2025-08-31,Completed
+SR25-00482,Street Light Out,Lincoln Park,2026-06-18,2026-06-19,Completed
+SR25-00483,Rodent Baiting,Hyde Park,2025-01-04,2025-01-13,Completed
+SR25-00484,Rodent Baiting,Hyde Park,2026-10-28,2026-11-23,Completed
+SR25-00485,Rodent Baiting,Austin,2026-10-02,2026-11-15,Completed
+SR25-00486,Rodent Baiting,Pilsen,2025-12-08,2025-12-24,Completed
+SR25-00487,Graffiti Removal,Austin,2025-01-20,2025-01-29,Completed
+SR25-00488,Street Light Out,Pilsen,2026-02-10,2026-02-19,Completed
+SR25-00489,Street Light Out,Lincoln Park,2025-06-13,2025-06-24,Completed
+SR25-00490,Rodent Baiting,Pilsen,2026-05-18,2026-06-30,Completed
+SR25-00491,Rodent Baiting,Logan Square,2026-01-14,2026-01-29,Completed
+SR25-00492,Graffiti Removal,Logan Square,2026-11-16,2026-11-25,Completed
+SR25-00493,Tree Trim,Lincoln Park,2026-10-24,2026-11-29,Completed
+SR25-00494,Graffiti Removal,Logan Square,2026-12-25,,Open
+SR25-00495,Rodent Baiting,Pilsen,2025-05-10,2025-06-27,Completed
+SR25-00496,Pothole in Street,Austin,2025-04-15,2025-05-18,Completed
+SR25-00497,Pothole in Street,Hyde Park,2026-06-09,2026-07-11,Completed
+SR25-00498,Pothole in Street,Lincoln Park,2026-09-29,2026-10-27,Completed
+SR25-00499,Tree Trim,Austin,2025-12-19,2026-02-16,Completed
+SR25-00500,Tree Trim,Uptown,2026-12-12,,Open
+SR25-00501,Graffiti Removal,Logan Square,2026-12-01,2026-12-07,Completed
+SR25-00502,Street Light Out,Logan Square,2025-07-29,2025-08-17,Completed
+SR25-00503,Street Light Out,Uptown,2026-03-07,2026-03-12,Completed
+SR25-00504,Rodent Baiting,Pilsen,2025-10-03,2025-11-15,Completed
+SR25-00505,Street Light Out,Lincoln Park,2025-07-25,2025-08-07,Completed
+SR25-00506,Rodent Baiting,Pilsen,2025-10-26,2025-11-09,Completed
+SR25-00507,Street Light Out,Austin,2026-04-29,2026-05-29,Completed
+SR25-00508,Street Light Out,Logan Square,2026-12-06,,Open
+SR25-00509,Graffiti Removal,Pilsen,2026-11-13,2026-11-24,Completed
+SR25-00510,Tree Trim,Pilsen,2025-05-23,2025-06-09,Completed
+SR25-00511,Street Light Out,Pilsen,2025-05-02,2025-05-05,Completed
+SR25-00512,Street Light Out,Logan Square,2026-01-01,2026-01-19,Completed
+SR25-00513,Pothole in Street,Hyde Park,2025-12-04,2025-12-07,Completed
+SR25-00514,Rodent Baiting,Hyde Park,2025-06-25,2025-07-08,Completed
+SR25-00515,Pothole in Street,Logan Square,2026-03-26,2026-04-15,Completed
+SR25-00516,Street Light Out,Hyde Park,2026-09-25,2026-10-09,Completed
+SR25-00517,Street Light Out,Uptown,2026-02-03,2026-02-10,Completed
+SR25-00518,Rodent Baiting,Logan Square,2025-05-31,2025-06-16,Completed
+SR25-00519,Street Light Out,Austin,2026-07-24,2026-08-07,Completed
+SR25-00520,Tree Trim,Hyde Park,2025-05-04,2025-05-28,Completed
+SR25-00521,Graffiti Removal,Austin,2025-10-04,2025-10-20,Completed
+SR25-00522,Rodent Baiting,Lincoln Park,2025-10-08,2025-10-30,Completed
+SR25-00523,Tree Trim,Logan Square,2025-11-26,2025-12-30,Completed
+SR25-00524,Pothole in Street,Hyde Park,2025-07-25,2025-08-19,Completed
+SR25-00525,Rodent Baiting,Logan Square,2026-07-27,2026-07-30,Completed
+SR25-00526,Street Light Out,Austin,2025-01-08,2025-01-24,Completed
+SR25-00527,Pothole in Street,Austin,2025-07-06,2025-08-11,Completed
+SR25-00528,Tree Trim,Lincoln Park,2025-07-27,2025-09-22,Completed
+SR25-00529,Tree Trim,Austin,2026-03-01,2026-05-18,Completed
+SR25-00530,Rodent Baiting,Hyde Park,2026-07-25,2026-07-28,Completed
+SR25-00531,Street Light Out,Uptown,2026-09-24,2026-10-14,Completed
+SR25-00532,Graffiti Removal,Logan Square,2025-07-13,2025-07-18,Completed
+SR25-00533,Street Light Out,Hyde Park,2026-08-08,2026-08-10,Completed
+SR25-00534,Street Light Out,Austin,2025-06-22,2025-07-20,Completed
+SR25-00535,Pothole in Street,Pilsen,2025-03-18,2025-04-17,Completed
+SR25-00536,Graffiti Removal,Austin,2026-07-24,2026-08-01,Completed
+SR25-00537,Pothole in Street,Uptown,2026-04-23,2026-04-25,Completed
+SR25-00538,Street Light Out,Austin,2026-01-09,2026-01-10,Completed
+SR25-00539,Rodent Baiting,Logan Square,2025-09-08,2025-10-05,Completed
+SR25-00540,Tree Trim,Hyde Park,2025-11-12,2026-01-24,Completed
+SR25-00541,Pothole in Street,Hyde Park,2026-02-16,2026-03-16,Completed
+SR25-00542,Graffiti Removal,Uptown,2025-01-25,2025-01-26,Completed
+SR25-00543,Rodent Baiting,Lincoln Park,2025-08-21,2025-09-02,Completed
+SR25-00544,Tree Trim,Pilsen,2026-01-14,2026-05-04,Completed
+SR25-00545,Graffiti Removal,Logan Square,2026-10-04,2026-10-12,Completed
+SR25-00546,Graffiti Removal,Logan Square,2025-10-13,2025-10-15,Completed
+SR25-00547,Graffiti Removal,Uptown,2025-04-07,2025-04-12,Completed
+SR25-00548,Graffiti Removal,Lincoln Park,2025-07-04,2025-07-08,Completed
+SR25-00549,Pothole in Street,Pilsen,2025-05-14,2025-07-10,Completed
+SR25-00550,Graffiti Removal,Pilsen,2025-07-30,2025-08-03,Completed
+SR25-00551,Graffiti Removal,Austin,2025-06-09,2025-06-13,Completed
+SR25-00552,Graffiti Removal,Logan Square,2025-07-06,2025-07-13,Completed
+SR25-00553,Pothole in Street,Austin,2026-02-14,2026-04-09,Completed
+SR25-00554,Pothole in Street,Hyde Park,2025-04-08,2025-04-30,Completed
+SR25-00555,Rodent Baiting,Lincoln Park,2025-01-22,2025-02-21,Completed
+SR25-00556,Street Light Out,Logan Square,2025-03-10,2025-03-29,Completed
+SR25-00557,Pothole in Street,Uptown,2025-11-26,2025-12-25,Completed
+SR25-00558,Tree Trim,Lincoln Park,2026-05-27,2026-07-23,Completed
+SR25-00559,Street Light Out,Logan Square,2025-03-13,2025-03-26,Completed
+SR25-00560,Graffiti Removal,Lincoln Park,2026-01-01,2026-01-10,Completed
+SR25-00561,Pothole in Street,Lincoln Park,2026-10-12,2026-11-07,Completed
+SR25-00562,Pothole in Street,Lincoln Park,2026-09-24,2026-10-18,Completed
+SR25-00563,Tree Trim,Pilsen,2026-10-06,2027-01-08,Completed
+SR25-00564,Rodent Baiting,Uptown,2025-04-27,2025-05-02,Completed
+SR25-00565,Tree Trim,Hyde Park,2026-11-13,2027-01-16,Completed
+SR25-00566,Tree Trim,Hyde Park,2026-05-29,2026-07-02,Completed
+SR25-00567,Tree Trim,Uptown,2026-07-09,2026-09-25,Completed
+SR25-00568,Pothole in Street,Uptown,2025-02-02,2025-03-09,Completed
+SR25-00569,Tree Trim,Hyde Park,2025-10-18,2026-01-06,Completed
+SR25-00570,Pothole in Street,Uptown,2025-02-25,2025-03-19,Completed
+SR25-00571,Street Light Out,Uptown,2026-04-25,2026-05-06,Completed
+SR25-00572,Graffiti Removal,Pilsen,2026-09-30,2026-10-09,Completed
+SR25-00573,Street Light Out,Pilsen,2026-04-26,2026-05-24,Completed
+SR25-00574,Tree Trim,Austin,2025-05-10,2025-08-25,Completed
+SR25-00575,Pothole in Street,Lincoln Park,2025-07-11,2025-07-22,Completed
+SR25-00576,Pothole in Street,Austin,2026-06-08,2026-07-06,Completed
+SR25-00577,Graffiti Removal,Austin,2025-07-09,2025-07-10,Completed
+SR25-00578,Graffiti Removal,Logan Square,2026-06-15,2026-06-21,Completed
+SR25-00579,Tree Trim,Lincoln Park,2026-07-04,2026-07-10,Completed
+SR25-00580,Tree Trim,Lincoln Park,2026-05-16,2026-06-25,Completed
+SR25-00581,Street Light Out,Austin,2025-04-20,2025-05-18,Completed
+SR25-00582,Tree Trim,Hyde Park,2025-09-05,2025-09-19,Completed
+SR25-00583,Tree Trim,Austin,2026-07-17,2026-08-06,Completed
+SR25-00584,Street Light Out,Logan Square,2025-07-02,2025-07-06,Completed
+SR25-00585,Graffiti Removal,Austin,2025-12-21,2025-12-27,Completed
+SR25-00586,Graffiti Removal,Austin,2026-03-03,2026-03-07,Completed
+SR25-00587,Rodent Baiting,Hyde Park,2025-02-01,2025-03-02,Completed
+SR25-00588,Rodent Baiting,Hyde Park,2026-05-16,2026-05-20,Completed
+SR25-00589,Pothole in Street,Pilsen,2025-07-31,2025-09-26,Completed
+SR25-00590,Graffiti Removal,Pilsen,2025-07-21,2025-08-04,Completed
+SR25-00591,Tree Trim,Hyde Park,2025-01-16,2025-03-05,Completed
+SR25-00592,Graffiti Removal,Pilsen,2025-10-13,2025-10-29,Completed
+SR25-00593,Street Light Out,Pilsen,2025-08-03,2025-08-12,Completed
+SR25-00594,Street Light Out,Lincoln Park,2026-12-12,,Open
+SR25-00595,Pothole in Street,Lincoln Park,2025-10-12,2025-10-21,Completed
+SR25-00596,Graffiti Removal,Logan Square,2026-09-17,2026-09-27,Completed
+SR25-00597,Graffiti Removal,Logan Square,2025-07-20,2025-07-21,Completed
+SR25-00598,Pothole in Street,Pilsen,2025-07-30,2025-09-08,Completed
+SR25-00599,Graffiti Removal,Hyde Park,2025-07-24,2025-07-27,Completed
+SR25-00600,Pothole in Street,Pilsen,2025-09-30,2025-11-15,Completed
+SR25-00601,Graffiti Removal,Uptown,2026-02-23,2026-02-28,Completed
+SR25-00602,Tree Trim,Lincoln Park,2026-06-03,2026-06-23,Completed
+SR25-00603,Pothole in Street,Logan Square,2026-06-11,2026-07-09,Completed
+SR25-00604,Street Light Out,Hyde Park,2026-08-17,2026-08-21,Completed
+SR25-00605,Graffiti Removal,Austin,2025-10-21,2025-10-24,Completed
+SR25-00606,Tree Trim,Lincoln Park,2026-05-04,2026-06-27,Completed
+SR25-00607,Street Light Out,Pilsen,2026-02-28,2026-04-01,Completed
+SR25-00608,Street Light Out,Hyde Park,2026-10-18,2026-10-21,Completed
+SR25-00609,Graffiti Removal,Hyde Park,2025-12-08,2025-12-13,Completed
+SR25-00610,Rodent Baiting,Hyde Park,2026-11-06,2026-11-16,Completed
+SR25-00611,Graffiti Removal,Pilsen,2026-12-13,,Open
+SR25-00612,Rodent Baiting,Lincoln Park,2025-01-16,2025-01-31,Completed
+SR25-00613,Graffiti Removal,Lincoln Park,2026-08-31,2026-09-05,Completed
+SR25-00614,Tree Trim,Hyde Park,2025-10-13,2025-11-30,Completed
+SR25-00615,Pothole in Street,Uptown,2025-04-17,2025-05-23,Completed
+SR25-00616,Pothole in Street,Hyde Park,2025-08-03,2025-08-10,Completed
+SR25-00617,Graffiti Removal,Austin,2026-01-19,2026-01-20,Completed
+SR25-00618,Rodent Baiting,Pilsen,2026-12-16,,Open
+SR25-00619,Pothole in Street,Pilsen,2026-10-11,2026-10-28,Completed
+SR25-00620,Tree Trim,Austin,2026-01-06,2026-02-16,Completed
+SR25-00621,Tree Trim,Uptown,2025-11-20,2026-01-25,Completed
+SR25-00622,Rodent Baiting,Austin,2025-08-16,2025-08-19,Completed
+SR25-00623,Tree Trim,Hyde Park,2025-08-24,2025-11-20,Completed
+SR25-00624,Rodent Baiting,Pilsen,2025-04-23,2025-04-27,Completed
+SR25-00625,Pothole in Street,Hyde Park,2026-11-03,2026-11-30,Completed
+SR25-00626,Street Light Out,Uptown,2026-08-22,2026-08-29,Completed
+SR25-00627,Tree Trim,Logan Square,2025-05-27,2025-08-05,Completed
+SR25-00628,Tree Trim,Austin,2025-03-27,2025-04-04,Completed
+SR25-00629,Street Light Out,Pilsen,2026-12-14,2026-12-28,Completed
+SR25-00630,Tree Trim,Austin,2026-03-20,2026-06-30,Completed
+SR25-00631,Street Light Out,Austin,2026-01-15,2026-02-03,Completed
+SR25-00632,Pothole in Street,Austin,2025-12-26,2026-02-08,Completed
+SR25-00633,Rodent Baiting,Uptown,2026-07-01,2026-07-06,Completed
+SR25-00634,Pothole in Street,Logan Square,2026-06-04,2026-07-12,Completed
+SR25-00635,Pothole in Street,Austin,2026-08-05,2026-09-01,Completed
+SR25-00636,Street Light Out,Pilsen,2025-04-01,2025-04-28,Completed
+SR25-00637,Rodent Baiting,Logan Square,2025-10-29,2025-11-11,Completed
+SR25-00638,Street Light Out,Lincoln Park,2026-08-28,2026-09-11,Completed
+SR25-00639,Tree Trim,Austin,2025-08-11,2025-12-17,Completed
+SR25-00640,Tree Trim,Lincoln Park,2026-07-26,2026-08-13,Completed
+SR25-00641,Tree Trim,Lincoln Park,2025-04-17,2025-06-25,Completed
+SR25-00642,Street Light Out,Lincoln Park,2026-08-01,2026-08-18,Completed
+SR25-00643,Street Light Out,Hyde Park,2026-09-25,2026-10-15,Completed
+SR25-00644,Pothole in Street,Hyde Park,2025-01-11,2025-01-27,Completed
+SR25-00645,Street Light Out,Austin,2026-12-31,,Open
+SR25-00646,Graffiti Removal,Uptown,2026-09-26,2026-09-27,Completed
+SR25-00647,Tree Trim,Austin,2026-05-21,2026-07-28,Completed
+SR25-00648,Rodent Baiting,Pilsen,2025-02-17,2025-03-11,Completed
+SR25-00649,Tree Trim,Logan Square,2025-03-22,2025-04-23,Completed
+SR25-00650,Graffiti Removal,Uptown,2025-04-25,2025-05-02,Completed
+SR25-00651,Graffiti Removal,Hyde Park,2025-07-28,2025-08-06,Completed
+SR25-00652,Street Light Out,Uptown,2026-05-28,2026-06-01,Completed
+SR25-00653,Tree Trim,Pilsen,2025-11-03,2026-01-04,Completed
+SR25-00654,Rodent Baiting,Logan Square,2025-08-14,2025-08-27,Completed
+SR25-00655,Pothole in Street,Hyde Park,2026-05-04,2026-05-30,Completed
+SR25-00656,Graffiti Removal,Pilsen,2026-03-17,2026-03-26,Completed
+SR25-00657,Tree Trim,Austin,2025-02-20,2025-05-01,Completed
+SR25-00658,Rodent Baiting,Austin,2025-06-17,2025-07-15,Completed
+SR25-00659,Tree Trim,Uptown,2025-11-27,2026-01-22,Completed
+SR25-00660,Street Light Out,Pilsen,2025-04-12,2025-05-01,Completed
+SR25-00661,Pothole in Street,Logan Square,2026-01-04,2026-02-05,Completed
+SR25-00662,Street Light Out,Uptown,2026-06-24,2026-07-10,Completed
+SR25-00663,Pothole in Street,Logan Square,2026-02-21,2026-04-01,Completed
+SR25-00664,Pothole in Street,Austin,2026-12-06,,Open
+SR25-00665,Street Light Out,Logan Square,2026-09-05,2026-09-17,Completed
+SR25-00666,Graffiti Removal,Lincoln Park,2026-09-16,2026-09-26,Completed
+SR25-00667,Pothole in Street,Logan Square,2025-07-08,2025-08-10,Completed
+SR25-00668,Pothole in Street,Uptown,2025-12-19,2025-12-24,Completed
+SR25-00669,Pothole in Street,Lincoln Park,2025-09-16,2025-10-25,Completed
+SR25-00670,Graffiti Removal,Hyde Park,2026-10-25,2026-10-31,Completed
+SR25-00671,Tree Trim,Austin,2025-10-20,2026-02-21,Completed
+SR25-00672,Pothole in Street,Austin,2026-02-11,2026-03-08,Completed
+SR25-00673,Graffiti Removal,Logan Square,2025-02-03,2025-02-09,Completed
+SR25-00674,Street Light Out,Lincoln Park,2025-10-20,2025-10-30,Completed
+SR25-00675,Pothole in Street,Hyde Park,2025-02-19,2025-03-18,Completed
+SR25-00676,Rodent Baiting,Austin,2026-07-20,2026-07-29,Completed
+SR25-00677,Graffiti Removal,Pilsen,2025-01-23,2025-02-08,Completed
+SR25-00678,Street Light Out,Uptown,2026-07-14,2026-07-15,Completed
+SR25-00679,Tree Trim,Hyde Park,2025-12-10,2026-03-05,Completed
+SR25-00680,Pothole in Street,Lincoln Park,2025-03-27,2025-04-26,Completed
+SR25-00681,Street Light Out,Hyde Park,2026-04-04,2026-04-18,Completed
+SR25-00682,Pothole in Street,Hyde Park,2025-11-24,2025-11-30,Completed
+SR25-00683,Pothole in Street,Logan Square,2026-11-14,2026-12-21,Completed
+SR25-00684,Pothole in Street,Pilsen,2025-05-02,2025-06-14,Completed
+SR25-00685,Graffiti Removal,Pilsen,2026-10-31,2026-11-14,Completed
+SR25-00686,Pothole in Street,Lincoln Park,2025-04-10,2025-05-08,Completed
+SR25-00687,Graffiti Removal,Uptown,2025-05-24,2025-05-26,Completed
+SR25-00688,Street Light Out,Logan Square,2026-04-29,2026-05-13,Completed
+SR25-00689,Pothole in Street,Hyde Park,2026-01-22,2026-02-05,Completed
+SR25-00690,Tree Trim,Hyde Park,2026-03-24,2026-05-17,Completed
+SR25-00691,Rodent Baiting,Hyde Park,2025-04-18,2025-05-07,Completed
+SR25-00692,Street Light Out,Uptown,2025-11-28,2025-12-05,Completed
+SR25-00693,Pothole in Street,Logan Square,2025-06-17,2025-07-11,Completed
+SR25-00694,Tree Trim,Uptown,2026-06-17,2026-08-10,Completed
+SR25-00695,Tree Trim,Uptown,2026-08-26,2026-10-29,Completed
+SR25-00696,Graffiti Removal,Uptown,2025-06-01,2025-06-09,Completed
+SR25-00697,Tree Trim,Logan Square,2025-04-03,2025-06-09,Completed
+SR25-00698,Street Light Out,Pilsen,2025-09-25,2025-10-14,Completed
+SR25-00699,Tree Trim,Uptown,2025-02-16,2025-03-25,Completed
+SR25-00700,Pothole in Street,Logan Square,2026-01-22,2026-02-08,Completed
+SR25-00701,Street Light Out,Hyde Park,2026-09-25,2026-09-28,Completed
+SR25-00702,Rodent Baiting,Lincoln Park,2026-02-28,2026-03-18,Completed
+SR25-00703,Tree Trim,Hyde Park,2026-05-14,2026-06-03,Completed
+SR25-00704,Street Light Out,Lincoln Park,2026-09-27,2026-10-01,Completed
+SR25-00705,Graffiti Removal,Uptown,2025-06-03,2025-06-04,Completed
+SR25-00706,Graffiti Removal,Uptown,2025-06-13,2025-06-22,Completed
+SR25-00707,Tree Trim,Logan Square,2026-05-17,2026-06-10,Completed
+SR25-00708,Tree Trim,Logan Square,2025-11-06,2025-11-23,Completed
+SR25-00709,Street Light Out,Lincoln Park,2025-08-12,2025-08-19,Completed
+SR25-00710,Rodent Baiting,Pilsen,2026-09-17,2026-10-07,Completed
+SR25-00711,Pothole in Street,Lincoln Park,2025-07-14,2025-08-22,Completed
+SR25-00712,Street Light Out,Logan Square,2026-12-07,,Open
+SR25-00713,Pothole in Street,Pilsen,2025-10-25,2025-12-28,Completed
+SR25-00714,Graffiti Removal,Austin,2025-09-13,2025-09-22,Completed
+SR25-00715,Pothole in Street,Lincoln Park,2026-07-05,2026-07-23,Completed
+SR25-00716,Graffiti Removal,Logan Square,2025-09-16,2025-09-25,Completed
+SR25-00717,Street Light Out,Logan Square,2026-05-12,2026-05-15,Completed
+SR25-00718,Graffiti Removal,Austin,2025-10-19,2025-10-27,Completed
+SR25-00719,Rodent Baiting,Lincoln Park,2026-02-04,2026-02-11,Completed
+SR25-00720,Rodent Baiting,Lincoln Park,2026-09-17,2026-09-21,Completed
+SR25-00721,Rodent Baiting,Pilsen,2025-06-16,2025-07-16,Completed
+SR25-00722,Rodent Baiting,Pilsen,2025-09-24,2025-10-11,Completed
+SR25-00723,Pothole in Street,Hyde Park,2026-01-07,2026-02-12,Completed
+SR25-00724,Street Light Out,Hyde Park,2026-04-09,2026-04-21,Completed
+SR25-00725,Graffiti Removal,Pilsen,2025-08-10,2025-08-24,Completed
+SR25-00726,Graffiti Removal,Uptown,2025-12-24,2025-12-28,Completed
+SR25-00727,Pothole in Street,Uptown,2025-04-23,2025-05-31,Completed
+SR25-00728,Pothole in Street,Logan Square,2025-01-03,2025-01-11,Completed
+SR25-00729,Rodent Baiting,Austin,2025-07-19,2025-08-08,Completed
+SR25-00730,Graffiti Removal,Logan Square,2025-05-25,2025-05-26,Completed
+SR25-00731,Pothole in Street,Lincoln Park,2025-01-31,2025-02-28,Completed
+SR25-00732,Rodent Baiting,Lincoln Park,2026-12-03,2026-12-30,Completed
+SR25-00733,Rodent Baiting,Uptown,2025-03-21,2025-04-05,Completed
+SR25-00734,Rodent Baiting,Pilsen,2025-07-09,2025-07-15,Completed
+SR25-00735,Rodent Baiting,Pilsen,2025-12-29,2026-01-31,Completed
+SR25-00736,Tree Trim,Lincoln Park,2026-12-23,,Open
+SR25-00737,Street Light Out,Hyde Park,2025-07-17,2025-07-20,Completed
+SR25-00738,Tree Trim,Austin,2026-07-25,2026-11-23,Completed
+SR25-00739,Pothole in Street,Lincoln Park,2025-11-04,2025-11-22,Completed
+SR25-00740,Graffiti Removal,Lincoln Park,2026-12-20,,Open
+SR25-00741,Street Light Out,Uptown,2025-06-08,2025-06-22,Completed
+SR25-00742,Pothole in Street,Uptown,2026-05-17,2026-06-25,Completed
+SR25-00743,Rodent Baiting,Uptown,2026-09-20,2026-10-02,Completed
+SR25-00744,Street Light Out,Austin,2026-06-16,2026-06-25,Completed
+SR25-00745,Pothole in Street,Austin,2025-04-25,2025-05-28,Completed
+SR25-00746,Graffiti Removal,Austin,2026-03-01,2026-03-02,Completed
+SR25-00747,Street Light Out,Lincoln Park,2026-12-06,2026-12-25,Completed
+SR25-00748,Pothole in Street,Austin,2026-01-16,2026-01-25,Completed
+SR25-00749,Street Light Out,Hyde Park,2025-08-26,2025-09-09,Completed
+SR25-00750,Graffiti Removal,Logan Square,2025-08-13,2025-08-19,Completed
+SR25-00751,Tree Trim,Austin,2025-09-05,2025-11-04,Completed
+SR25-00752,Pothole in Street,Uptown,2026-01-14,2026-02-18,Completed
+SR25-00753,Graffiti Removal,Uptown,2026-11-23,2026-11-29,Completed
+SR25-00754,Tree Trim,Pilsen,2025-08-29,2025-11-29,Completed
+SR25-00755,Street Light Out,Lincoln Park,2025-06-03,2025-06-10,Completed
+SR25-00756,Graffiti Removal,Hyde Park,2026-05-06,2026-05-10,Completed
+SR25-00757,Graffiti Removal,Lincoln Park,2025-09-01,2025-09-11,Completed
+SR25-00758,Graffiti Removal,Uptown,2026-06-20,2026-06-30,Completed
+SR25-00759,Graffiti Removal,Uptown,2025-01-23,2025-01-26,Completed
+SR25-00760,Graffiti Removal,Lincoln Park,2025-03-09,2025-03-14,Completed
+SR25-00761,Rodent Baiting,Logan Square,2025-07-29,2025-08-21,Completed
+SR25-00762,Pothole in Street,Lincoln Park,2026-07-08,2026-07-15,Completed
+SR25-00763,Pothole in Street,Pilsen,2026-05-31,2026-06-27,Completed
+SR25-00764,Tree Trim,Lincoln Park,2025-02-15,2025-04-14,Completed
+SR25-00765,Rodent Baiting,Lincoln Park,2026-01-15,2026-02-07,Completed
+SR25-00766,Graffiti Removal,Austin,2025-03-16,2025-03-27,Completed
+SR25-00767,Street Light Out,Hyde Park,2026-11-18,2026-11-26,Completed
+SR25-00768,Graffiti Removal,Lincoln Park,2026-01-24,2026-01-29,Completed
+SR25-00769,Rodent Baiting,Uptown,2025-03-11,2025-03-28,Completed
+SR25-00770,Pothole in Street,Austin,2026-05-26,2026-06-01,Completed
+SR25-00771,Tree Trim,Austin,2026-03-12,2026-04-21,Completed
+SR25-00772,Street Light Out,Austin,2025-07-30,2025-08-08,Completed
+SR25-00773,Tree Trim,Lincoln Park,2025-11-23,2026-01-10,Completed
+SR25-00774,Street Light Out,Lincoln Park,2025-05-26,2025-06-06,Completed
+SR25-00775,Pothole in Street,Lincoln Park,2025-08-31,2025-09-10,Completed
+SR25-00776,Street Light Out,Pilsen,2026-11-16,2026-12-10,Completed
+SR25-00777,Graffiti Removal,Logan Square,2025-05-04,2025-05-09,Completed
+SR25-00778,Street Light Out,Austin,2025-07-09,2025-07-28,Completed
+SR25-00779,Pothole in Street,Austin,2025-11-11,2025-12-16,Completed
+SR25-00780,Street Light Out,Uptown,2025-05-06,2025-05-15,Completed
+SR25-00781,Rodent Baiting,Uptown,2026-07-08,2026-08-05,Completed
+SR25-00782,Rodent Baiting,Hyde Park,2026-06-24,2026-07-04,Completed
+SR25-00783,Pothole in Street,Austin,2026-11-01,2026-11-26,Completed
+SR25-00784,Pothole in Street,Austin,2025-11-13,2026-01-06,Completed
+SR25-00785,Street Light Out,Lincoln Park,2025-12-05,2025-12-24,Completed
+SR25-00786,Pothole in Street,Logan Square,2026-05-11,2026-06-20,Completed
+SR25-00787,Tree Trim,Logan Square,2026-09-10,2026-11-16,Completed
+SR25-00788,Tree Trim,Austin,2025-07-15,2025-08-20,Completed
+SR25-00789,Tree Trim,Pilsen,2025-01-26,2025-05-03,Completed
+SR25-00790,Rodent Baiting,Hyde Park,2026-07-11,2026-07-14,Completed
+SR25-00791,Graffiti Removal,Lincoln Park,2025-02-16,2025-02-19,Completed
+SR25-00792,Tree Trim,Pilsen,2025-08-05,2025-08-16,Completed
+SR25-00793,Pothole in Street,Lincoln Park,2026-03-11,2026-04-13,Completed
+SR25-00794,Rodent Baiting,Pilsen,2025-03-06,2025-03-31,Completed
+SR25-00795,Pothole in Street,Lincoln Park,2025-12-17,2025-12-19,Completed
+SR25-00796,Street Light Out,Logan Square,2025-02-12,2025-02-23,Completed
+SR25-00797,Graffiti Removal,Uptown,2026-07-30,2026-08-05,Completed
+SR25-00798,Tree Trim,Logan Square,2026-10-01,2026-11-15,Completed
+SR25-00799,Street Light Out,Logan Square,2025-05-28,2025-06-16,Completed
+SR25-00800,Rodent Baiting,Uptown,2026-03-03,2026-03-18,Completed
+SR25-00801,Rodent Baiting,Uptown,2026-04-17,2026-04-27,Completed
+SR25-00802,Graffiti Removal,Hyde Park,2025-08-27,2025-09-06,Completed
+SR25-00803,Street Light Out,Hyde Park,2026-06-06,2026-06-24,Completed
+SR25-00804,Graffiti Removal,Lincoln Park,2025-11-18,2025-11-22,Completed
+SR25-00805,Rodent Baiting,Uptown,2026-02-18,2026-02-25,Completed
+SR25-00806,Graffiti Removal,Logan Square,2026-10-17,2026-10-19,Completed
+SR25-00807,Pothole in Street,Logan Square,2026-05-06,2026-06-12,Completed
+SR25-00808,Pothole in Street,Hyde Park,2026-06-11,2026-07-07,Completed
+SR25-00809,Pothole in Street,Pilsen,2026-05-24,2026-07-06,Completed
+SR25-00810,Graffiti Removal,Hyde Park,2026-08-11,2026-08-21,Completed
+SR25-00811,Tree Trim,Austin,2025-04-03,2025-06-14,Completed
+SR25-00812,Tree Trim,Pilsen,2026-05-09,2026-05-28,Completed
+SR25-00813,Street Light Out,Austin,2025-10-14,2025-11-11,Completed
+SR25-00814,Tree Trim,Austin,2025-03-28,2025-05-31,Completed
+SR25-00815,Pothole in Street,Lincoln Park,2026-08-21,2026-09-17,Completed
+SR25-00816,Pothole in Street,Logan Square,2025-07-19,2025-08-22,Completed
+SR25-00817,Pothole in Street,Hyde Park,2025-12-28,2026-02-03,Completed
+SR25-00818,Pothole in Street,Austin,2026-05-17,2026-07-07,Completed
+SR25-00819,Street Light Out,Logan Square,2025-11-20,2025-12-07,Completed
+SR25-00820,Rodent Baiting,Logan Square,2025-07-21,2025-08-12,Completed
+SR25-00821,Street Light Out,Pilsen,2026-04-02,2026-04-18,Completed
+SR25-00822,Street Light Out,Pilsen,2025-09-10,2025-09-24,Completed
+SR25-00823,Graffiti Removal,Lincoln Park,2025-05-01,2025-05-09,Completed
+SR25-00824,Graffiti Removal,Pilsen,2025-09-07,2025-09-08,Completed
+SR25-00825,Pothole in Street,Uptown,2026-11-05,2026-11-28,Completed
+SR25-00826,Tree Trim,Pilsen,2026-09-18,2026-12-16,Completed
+SR25-00827,Pothole in Street,Pilsen,2025-06-13,2025-06-27,Completed
+SR25-00828,Graffiti Removal,Logan Square,2026-02-04,2026-02-09,Completed
+SR25-00829,Graffiti Removal,Lincoln Park,2026-09-18,2026-09-23,Completed
+SR25-00830,Rodent Baiting,Pilsen,2025-05-09,2025-06-18,Completed
+SR25-00831,Pothole in Street,Hyde Park,2026-02-22,2026-03-21,Completed
+SR25-00832,Pothole in Street,Uptown,2025-09-28,2025-10-31,Completed
+SR25-00833,Tree Trim,Lincoln Park,2026-01-29,2026-03-20,Completed
+SR25-00834,Pothole in Street,Austin,2025-06-14,2025-08-05,Completed
+SR25-00835,Street Light Out,Lincoln Park,2026-11-01,2026-11-21,Completed
+SR25-00836,Pothole in Street,Pilsen,2025-06-06,2025-08-01,Completed
+SR25-00837,Tree Trim,Logan Square,2026-04-23,2026-06-01,Completed
+SR25-00838,Street Light Out,Austin,2026-10-26,2026-11-09,Completed
+SR25-00839,Pothole in Street,Logan Square,2025-12-03,2025-12-08,Completed
+SR25-00840,Pothole in Street,Logan Square,2026-06-30,2026-08-08,Completed
+SR25-00841,Rodent Baiting,Logan Square,2026-04-21,2026-05-17,Completed
+SR25-00842,Pothole in Street,Logan Square,2025-04-22,2025-05-11,Completed
+SR25-00843,Street Light Out,Uptown,2026-05-15,2026-05-18,Completed
+SR25-00844,Pothole in Street,Austin,2026-12-24,,Open
+SR25-00845,Tree Trim,Pilsen,2026-06-23,2026-08-19,Completed
+SR25-00846,Graffiti Removal,Lincoln Park,2026-08-18,2026-08-24,Completed
+SR25-00847,Street Light Out,Hyde Park,2025-12-02,2025-12-15,Completed
+SR25-00848,Pothole in Street,Logan Square,2025-02-23,2025-03-19,Completed
+SR25-00849,Graffiti Removal,Uptown,2026-10-17,2026-10-26,Completed
+SR25-00850,Tree Trim,Lincoln Park,2026-02-21,2026-03-28,Completed
+SR25-00851,Tree Trim,Austin,2025-05-05,2025-08-07,Completed
+SR25-00852,Tree Trim,Hyde Park,2026-12-04,,Open
+SR25-00853,Rodent Baiting,Pilsen,2026-05-28,2026-07-15,Completed
+SR25-00854,Graffiti Removal,Uptown,2026-07-09,2026-07-16,Completed
+SR25-00855,Pothole in Street,Uptown,2025-03-31,2025-04-14,Completed
+SR25-00856,Street Light Out,Austin,2026-09-22,2026-09-30,Completed
+SR25-00857,Street Light Out,Uptown,2025-10-07,2025-10-26,Completed
+SR25-00858,Graffiti Removal,Logan Square,2026-10-26,2026-10-27,Completed
+SR25-00859,Pothole in Street,Hyde Park,2025-03-04,2025-04-02,Completed
+SR25-00860,Pothole in Street,Hyde Park,2025-07-18,2025-08-05,Completed
+SR25-00861,Pothole in Street,Uptown,2025-03-14,2025-03-16,Completed
+SR25-00862,Graffiti Removal,Hyde Park,2026-12-13,2026-12-16,Completed
+SR25-00863,Tree Trim,Hyde Park,2026-08-10,2026-09-15,Completed
+SR25-00864,Tree Trim,Pilsen,2025-09-03,2026-01-13,Completed
+SR25-00865,Tree Trim,Austin,2025-03-31,2025-08-01,Completed
+SR25-00866,Street Light Out,Lincoln Park,2025-02-26,2025-03-17,Completed
+SR25-00867,Tree Trim,Hyde Park,2025-01-18,2025-03-13,Completed
+SR25-00868,Pothole in Street,Pilsen,2026-02-05,2026-03-26,Completed
+SR25-00869,Rodent Baiting,Austin,2025-08-01,2025-08-15,Completed
+SR25-00870,Tree Trim,Uptown,2025-11-20,2026-02-14,Completed
+SR25-00871,Pothole in Street,Logan Square,2025-11-08,2025-11-11,Completed
+SR25-00872,Street Light Out,Pilsen,2026-06-06,2026-07-06,Completed
+SR25-00873,Tree Trim,Pilsen,2026-02-13,2026-03-31,Completed
+SR25-00874,Graffiti Removal,Austin,2025-04-05,2025-04-13,Completed
+SR25-00875,Tree Trim,Lincoln Park,2026-01-10,2026-04-09,Completed
+SR25-00876,Tree Trim,Lincoln Park,2026-04-09,2026-06-08,Completed
+SR25-00877,Graffiti Removal,Lincoln Park,2026-10-01,2026-10-02,Completed
+SR25-00878,Tree Trim,Logan Square,2026-09-29,2026-10-15,Completed
+SR25-00879,Tree Trim,Pilsen,2026-04-30,2026-09-13,Completed
+SR25-00880,Rodent Baiting,Hyde Park,2026-11-07,2026-11-21,Completed
+SR25-00881,Rodent Baiting,Hyde Park,2026-11-19,2026-11-23,Completed
+SR25-00882,Street Light Out,Logan Square,2025-08-23,2025-09-12,Completed
+SR25-00883,Rodent Baiting,Pilsen,2026-11-16,2026-12-11,Completed
+SR25-00884,Tree Trim,Lincoln Park,2026-11-01,2026-12-14,Completed
+SR25-00885,Street Light Out,Uptown,2025-03-29,2025-04-16,Completed
+SR25-00886,Rodent Baiting,Pilsen,2025-12-16,2026-01-17,Completed
+SR25-00887,Tree Trim,Austin,2026-03-03,2026-05-20,Completed
+SR25-00888,Tree Trim,Logan Square,2025-04-03,2025-06-25,Completed
+SR25-00889,Tree Trim,Lincoln Park,2026-02-12,2026-03-27,Completed
+SR25-00890,Street Light Out,Pilsen,2026-03-21,2026-03-24,Completed
+SR25-00891,Tree Trim,Uptown,2025-02-22,2025-03-26,Completed
+SR25-00892,Tree Trim,Austin,2026-08-28,2026-11-12,Completed
+SR25-00893,Graffiti Removal,Uptown,2026-05-05,2026-05-10,Completed
+SR25-00894,Graffiti Removal,Pilsen,2026-11-29,2026-12-13,Completed
+SR25-00895,Tree Trim,Uptown,2025-06-10,2025-06-18,Completed
+SR25-00896,Street Light Out,Uptown,2025-11-29,2025-12-16,Completed
+SR25-00897,Pothole in Street,Logan Square,2026-08-04,2026-08-27,Completed
+SR25-00898,Rodent Baiting,Hyde Park,2025-12-01,2025-12-08,Completed
+SR25-00899,Tree Trim,Pilsen,2026-05-15,2026-07-21,Completed
+SR25-00900,Tree Trim,Pilsen,2025-05-29,2025-06-25,Completed
+SR25-00901,Rodent Baiting,Austin,2026-04-17,2026-05-12,Completed
+SR25-00902,Rodent Baiting,Uptown,2026-03-27,2026-04-16,Completed
+SR25-00903,Pothole in Street,Logan Square,2025-12-28,2026-01-26,Completed
+SR25-00904,Pothole in Street,Austin,2025-01-10,2025-02-12,Completed
+SR25-00905,Rodent Baiting,Pilsen,2025-06-22,2025-07-30,Completed
+SR25-00906,Graffiti Removal,Lincoln Park,2026-01-25,2026-01-30,Completed
+SR25-00907,Street Light Out,Logan Square,2026-08-16,2026-09-03,Completed
+SR25-00908,Rodent Baiting,Austin,2026-07-07,2026-07-27,Completed
+SR25-00909,Tree Trim,Pilsen,2026-02-19,2026-03-29,Completed
+SR25-00910,Graffiti Removal,Pilsen,2026-09-18,2026-09-24,Completed
+SR25-00911,Street Light Out,Lincoln Park,2025-01-27,2025-01-31,Completed
+SR25-00912,Pothole in Street,Pilsen,2025-01-28,2025-02-19,Completed
+SR25-00913,Graffiti Removal,Austin,2026-05-16,2026-05-17,Completed
+SR25-00914,Rodent Baiting,Austin,2026-11-13,2026-12-27,Completed
+SR25-00915,Graffiti Removal,Logan Square,2025-08-05,2025-08-15,Completed
+SR25-00916,Graffiti Removal,Pilsen,2025-11-26,2025-12-05,Completed
+SR25-00917,Street Light Out,Hyde Park,2026-12-20,,Open
+SR25-00918,Tree Trim,Uptown,2025-10-16,2026-01-06,Completed
+SR25-00919,Rodent Baiting,Logan Square,2025-08-17,2025-09-05,Completed
+SR25-00920,Street Light Out,Uptown,2026-09-27,2026-10-08,Completed
+SR25-00921,Street Light Out,Pilsen,2025-12-16,2026-01-09,Completed
+SR25-00922,Tree Trim,Lincoln Park,2025-07-06,2025-09-24,Completed
+SR25-00923,Street Light Out,Hyde Park,2025-12-30,2026-01-19,Completed
+SR25-00924,Graffiti Removal,Lincoln Park,2025-11-23,2025-11-27,Completed
+SR25-00925,Tree Trim,Logan Square,2025-03-02,2025-04-05,Completed
+SR25-00926,Tree Trim,Pilsen,2026-11-16,2026-12-03,Completed
+SR25-00927,Pothole in Street,Pilsen,2026-07-11,2026-09-11,Completed
+SR25-00928,Pothole in Street,Austin,2025-11-28,2025-12-04,Completed
+SR25-00929,Rodent Baiting,Logan Square,2026-05-19,2026-06-09,Completed
+SR25-00930,Rodent Baiting,Hyde Park,2025-03-06,2025-04-02,Completed
+SR25-00931,Pothole in Street,Hyde Park,2025-01-22,2025-02-04,Completed
+SR25-00932,Rodent Baiting,Logan Square,2025-02-14,2025-03-09,Completed
+SR25-00933,Street Light Out,Pilsen,2026-11-26,2026-12-13,Completed
+SR25-00934,Pothole in Street,Hyde Park,2025-10-23,2025-11-08,Completed
+SR25-00935,Rodent Baiting,Austin,2025-12-31,2026-01-14,Completed
+SR25-00936,Graffiti Removal,Austin,2025-09-12,2025-09-20,Completed
+SR25-00937,Graffiti Removal,Logan Square,2025-01-16,2025-01-17,Completed
+SR25-00938,Graffiti Removal,Logan Square,2026-03-03,2026-03-13,Completed
+SR25-00939,Street Light Out,Logan Square,2025-06-27,2025-07-01,Completed
+SR25-00940,Street Light Out,Austin,2026-04-26,2026-05-23,Completed
+SR25-00941,Street Light Out,Logan Square,2026-07-13,2026-08-02,Completed
+SR25-00942,Tree Trim,Pilsen,2026-05-28,2026-07-24,Completed
+SR25-00943,Tree Trim,Hyde Park,2026-01-06,2026-03-16,Completed
+SR25-00944,Graffiti Removal,Hyde Park,2026-03-31,2026-04-09,Completed
+SR25-00945,Rodent Baiting,Uptown,2025-08-18,2025-08-29,Completed
+SR25-00946,Pothole in Street,Logan Square,2025-11-05,2025-12-02,Completed
+SR25-00947,Pothole in Street,Pilsen,2025-02-10,2025-03-31,Completed
+SR25-00948,Graffiti Removal,Uptown,2025-07-15,2025-07-21,Completed
+SR25-00949,Rodent Baiting,Pilsen,2026-04-19,2026-05-27,Completed
+SR25-00950,Graffiti Removal,Pilsen,2026-04-11,2026-04-14,Completed
+SR25-00951,Tree Trim,Uptown,2026-07-21,2026-08-24,Completed
+SR25-00952,Rodent Baiting,Pilsen,2025-07-19,2025-07-25,Completed
+SR25-00953,Pothole in Street,Lincoln Park,2026-07-02,2026-07-25,Completed
+SR25-00954,Rodent Baiting,Hyde Park,2026-06-12,2026-07-01,Completed
+SR25-00955,Graffiti Removal,Austin,2025-10-24,2025-11-07,Completed
+SR25-00956,Graffiti Removal,Austin,2026-06-29,2026-07-02,Completed
+SR25-00957,Pothole in Street,Lincoln Park,2026-02-03,2026-02-12,Completed
+SR25-00958,Tree Trim,Uptown,2026-03-22,2026-06-10,Completed
+SR25-00959,Rodent Baiting,Uptown,2025-02-27,2025-03-19,Completed
+SR25-00960,Street Light Out,Austin,2026-04-21,2026-05-03,Completed
+SR25-00961,Tree Trim,Lincoln Park,2026-04-03,2026-06-30,Completed
+SR25-00962,Rodent Baiting,Logan Square,2026-08-15,2026-09-06,Completed
+SR25-00963,Rodent Baiting,Austin,2025-01-13,2025-01-27,Completed
+SR25-00964,Street Light Out,Uptown,2025-03-16,2025-03-24,Completed
+SR25-00965,Graffiti Removal,Logan Square,2025-07-01,2025-07-10,Completed
+SR25-00966,Rodent Baiting,Austin,2026-10-15,2026-10-26,Completed
+SR25-00967,Graffiti Removal,Lincoln Park,2025-08-18,2025-08-21,Completed
+SR25-00968,Pothole in Street,Logan Square,2025-02-05,2025-02-15,Completed
+SR25-00969,Street Light Out,Pilsen,2025-01-31,2025-02-09,Completed
+SR25-00970,Tree Trim,Pilsen,2025-11-26,2026-01-25,Completed
+SR25-00971,Street Light Out,Logan Square,2026-10-13,2026-10-17,Completed
+SR25-00972,Rodent Baiting,Austin,2026-12-02,,Open
+SR25-00973,Rodent Baiting,Logan Square,2026-01-28,2026-02-27,Completed
+SR25-00974,Graffiti Removal,Hyde Park,2026-10-26,2026-10-29,Completed
+SR25-00975,Tree Trim,Hyde Park,2026-11-02,2026-11-11,Completed
+SR25-00976,Street Light Out,Uptown,2025-10-13,2025-10-22,Completed
+SR25-00977,Street Light Out,Pilsen,2025-03-26,2025-03-30,Completed
+SR25-00978,Graffiti Removal,Lincoln Park,2026-12-13,,Open
+SR25-00979,Graffiti Removal,Pilsen,2026-12-19,,Open
+SR25-00980,Tree Trim,Pilsen,2025-11-24,2026-03-12,Completed
+SR25-00981,Pothole in Street,Austin,2026-02-25,2026-04-18,Completed
+SR25-00982,Rodent Baiting,Hyde Park,2025-05-05,2025-05-23,Completed
+SR25-00983,Graffiti Removal,Austin,2025-04-30,2025-05-01,Completed
+SR25-00984,Graffiti Removal,Uptown,2026-01-16,2026-01-25,Completed
+SR25-00985,Graffiti Removal,Hyde Park,2025-06-01,2025-06-11,Completed
+SR25-00986,Rodent Baiting,Lincoln Park,2025-07-28,2025-08-15,Completed
+SR25-00987,Pothole in Street,Hyde Park,2026-11-05,2026-12-13,Completed
+SR25-00988,Street Light Out,Hyde Park,2025-07-14,2025-07-30,Completed
+SR25-00989,Pothole in Street,Austin,2026-07-10,2026-07-16,Completed
+SR25-00990,Street Light Out,Lincoln Park,2026-01-28,2026-02-12,Completed
+SR25-00991,Street Light Out,Hyde Park,2026-09-27,2026-10-10,Completed
+SR25-00992,Street Light Out,Logan Square,2025-02-22,2025-03-06,Completed
+SR25-00993,Pothole in Street,Lincoln Park,2025-10-11,2025-10-23,Completed
+SR25-00994,Rodent Baiting,Austin,2025-01-30,2025-02-13,Completed
+SR25-00995,Tree Trim,Lincoln Park,2025-03-30,2025-04-09,Completed
+SR25-00996,Street Light Out,Logan Square,2026-09-09,2026-09-11,Completed
+SR25-00997,Rodent Baiting,Austin,2025-08-24,2025-09-10,Completed
+SR25-00998,Street Light Out,Lincoln Park,2026-04-07,2026-04-11,Completed
+SR25-00999,Tree Trim,Lincoln Park,2025-03-17,2025-06-11,Completed
+SR25-01000,Rodent Baiting,Lincoln Park,2025-03-14,2025-03-21,Completed
+SR25-01001,Rodent Baiting,Hyde Park,2026-02-24,2026-03-02,Completed
+SR25-01002,Tree Trim,Uptown,2026-06-05,2026-06-22,Completed
+SR25-01003,Tree Trim,Austin,2026-05-01,2026-07-10,Completed
+SR25-01004,Pothole in Street,Uptown,2025-01-29,2025-02-12,Completed
+SR25-01005,Graffiti Removal,Austin,2026-03-09,2026-03-25,Completed
+SR25-01006,Tree Trim,Logan Square,2026-07-09,2026-08-19,Completed
+SR25-01007,Street Light Out,Lincoln Park,2026-01-28,2026-02-09,Completed
+SR25-01008,Pothole in Street,Pilsen,2025-02-11,2025-03-11,Completed
+SR25-01009,Graffiti Removal,Logan Square,2025-10-27,2025-10-31,Completed
+SR25-01010,Pothole in Street,Pilsen,2026-10-21,2026-11-10,Completed
+SR25-01011,Tree Trim,Logan Square,2025-09-15,2025-10-04,Completed
+SR25-01012,Rodent Baiting,Austin,2026-03-02,2026-04-17,Completed
+SR25-01013,Graffiti Removal,Uptown,2026-09-12,2026-09-22,Completed
+SR25-01014,Rodent Baiting,Logan Square,2025-08-28,2025-09-25,Completed
+SR25-01015,Tree Trim,Pilsen,2025-10-04,2026-02-05,Completed
+SR25-01016,Street Light Out,Logan Square,2026-02-18,2026-03-06,Completed
+SR25-01017,Rodent Baiting,Austin,2025-05-15,2025-06-25,Completed
+SR25-01018,Pothole in Street,Hyde Park,2026-10-06,2026-11-14,Completed
+SR25-01019,Graffiti Removal,Lincoln Park,2025-11-27,2025-12-07,Completed
+SR25-01020,Tree Trim,Lincoln Park,2025-10-02,2025-12-03,Completed
+SR25-01021,Pothole in Street,Logan Square,2025-07-11,2025-08-05,Completed
+SR25-01022,Rodent Baiting,Pilsen,2026-09-13,2026-09-25,Completed
+SR25-01023,Rodent Baiting,Logan Square,2025-07-23,2025-08-06,Completed
+SR25-01024,Rodent Baiting,Uptown,2025-12-14,2026-01-08,Completed
+SR25-01025,Pothole in Street,Austin,2025-01-02,2025-01-05,Completed
+SR25-01026,Graffiti Removal,Pilsen,2025-10-09,2025-10-21,Completed
+SR25-01027,Rodent Baiting,Pilsen,2025-01-28,2025-02-03,Completed
+SR25-01028,Tree Trim,Pilsen,2025-08-27,2025-12-10,Completed
+SR25-01029,Street Light Out,Pilsen,2026-04-20,2026-05-15,Completed
+SR25-01030,Tree Trim,Logan Square,2025-11-22,2026-02-06,Completed
+SR25-01031,Tree Trim,Lincoln Park,2025-11-17,2026-01-20,Completed
+SR25-01032,Rodent Baiting,Pilsen,2026-09-26,2026-10-05,Completed
+SR25-01033,Street Light Out,Lincoln Park,2026-09-24,2026-10-14,Completed
+SR25-01034,Street Light Out,Pilsen,2025-02-06,2025-02-28,Completed
+SR25-01035,Tree Trim,Lincoln Park,2026-07-13,2026-08-11,Completed
+SR25-01036,Rodent Baiting,Pilsen,2026-11-22,2026-12-12,Completed
+SR25-01037,Pothole in Street,Logan Square,2025-04-11,2025-04-15,Completed
+SR25-01038,Street Light Out,Hyde Park,2026-11-24,2026-12-03,Completed
+SR25-01039,Graffiti Removal,Uptown,2026-04-12,2026-04-18,Completed
+SR25-01040,Pothole in Street,Austin,2026-10-20,2026-10-24,Completed
+SR25-01041,Tree Trim,Lincoln Park,2025-04-14,2025-04-22,Completed
+SR25-01042,Rodent Baiting,Lincoln Park,2025-03-07,2025-03-14,Completed
+SR25-01043,Rodent Baiting,Logan Square,2025-05-12,2025-05-16,Completed
+SR25-01044,Rodent Baiting,Pilsen,2025-12-19,2025-12-27,Completed
+SR25-01045,Graffiti Removal,Pilsen,2026-10-28,2026-11-06,Completed
+SR25-01046,Tree Trim,Uptown,2026-10-16,2027-01-03,Completed
+SR25-01047,Street Light Out,Austin,2026-11-25,2026-12-23,Completed
+SR25-01048,Graffiti Removal,Logan Square,2026-03-31,2026-04-05,Completed
+SR25-01049,Tree Trim,Hyde Park,2025-08-05,2025-08-11,Completed
+SR25-01050,Tree Trim,Hyde Park,2025-09-27,2025-12-02,Completed
+SR25-01051,Rodent Baiting,Uptown,2025-06-10,2025-06-28,Completed
+SR25-01052,Graffiti Removal,Austin,2026-07-06,2026-07-10,Completed
+SR25-01053,Graffiti Removal,Uptown,2026-01-10,2026-01-12,Completed
+SR25-01054,Graffiti Removal,Austin,2026-04-12,2026-04-28,Completed
+SR25-01055,Rodent Baiting,Hyde Park,2025-10-14,2025-10-28,Completed
+SR25-01056,Tree Trim,Hyde Park,2026-11-30,2027-02-04,Completed
+SR25-01057,Graffiti Removal,Austin,2025-05-01,2025-05-02,Completed
+SR25-01058,Tree Trim,Uptown,2025-03-23,2025-04-16,Completed
+SR25-01059,Tree Trim,Lincoln Park,2026-08-06,2026-10-04,Completed
+SR25-01060,Pothole in Street,Uptown,2025-08-24,2025-09-04,Completed
+SR25-01061,Tree Trim,Pilsen,2025-10-30,2026-01-08,Completed
+SR25-01062,Graffiti Removal,Hyde Park,2025-08-07,2025-08-08,Completed
+SR25-01063,Pothole in Street,Lincoln Park,2026-05-10,2026-05-21,Completed
+SR25-01064,Street Light Out,Lincoln Park,2025-05-20,2025-05-24,Completed
+SR25-01065,Pothole in Street,Uptown,2026-11-23,2026-12-04,Completed
+SR25-01066,Street Light Out,Logan Square,2026-04-02,2026-04-08,Completed
+SR25-01067,Rodent Baiting,Austin,2025-10-16,2025-10-20,Completed
+SR25-01068,Graffiti Removal,Pilsen,2025-05-28,2025-06-08,Completed
+SR25-01069,Pothole in Street,Austin,2026-07-21,2026-07-27,Completed
+SR25-01070,Graffiti Removal,Hyde Park,2026-02-16,2026-02-20,Completed
+SR25-01071,Pothole in Street,Uptown,2025-07-02,2025-08-03,Completed
+SR25-01072,Tree Trim,Logan Square,2025-11-11,2026-01-08,Completed
+SR25-01073,Street Light Out,Pilsen,2025-03-17,2025-04-08,Completed
+SR25-01074,Street Light Out,Hyde Park,2026-09-25,2026-10-01,Completed
+SR25-01075,Graffiti Removal,Austin,2026-03-03,2026-03-04,Completed
+SR25-01076,Rodent Baiting,Lincoln Park,2025-05-24,2025-06-22,Completed
+SR25-01077,Rodent Baiting,Uptown,2026-07-14,2026-08-12,Completed
+SR25-01078,Graffiti Removal,Lincoln Park,2025-06-25,2025-07-04,Completed
+SR25-01079,Rodent Baiting,Logan Square,2025-06-22,2025-07-13,Completed
+SR25-01080,Graffiti Removal,Lincoln Park,2025-12-11,2025-12-18,Completed
+SR25-01081,Street Light Out,Hyde Park,2025-03-06,2025-03-10,Completed
+SR25-01082,Rodent Baiting,Austin,2025-08-25,2025-09-05,Completed
+SR25-01083,Street Light Out,Hyde Park,2026-05-24,2026-06-09,Completed
+SR25-01084,Graffiti Removal,Lincoln Park,2026-01-13,2026-01-15,Completed
+SR25-01085,Street Light Out,Lincoln Park,2026-09-14,2026-10-04,Completed
+SR25-01086,Street Light Out,Lincoln Park,2025-04-03,2025-04-20,Completed
+SR25-01087,Rodent Baiting,Uptown,2026-09-20,2026-10-16,Completed
+SR25-01088,Rodent Baiting,Hyde Park,2026-02-21,2026-03-02,Completed
+SR25-01089,Graffiti Removal,Hyde Park,2026-01-10,2026-01-12,Completed
+SR25-01090,Graffiti Removal,Logan Square,2026-04-22,2026-04-28,Completed
+SR25-01091,Rodent Baiting,Logan Square,2026-12-06,2027-01-03,Completed
+SR25-01092,Graffiti Removal,Hyde Park,2026-11-29,2026-11-30,Completed
+SR25-01093,Graffiti Removal,Hyde Park,2025-11-19,2025-11-29,Completed
+SR25-01094,Pothole in Street,Lincoln Park,2025-11-06,2025-12-15,Completed
+SR25-01095,Tree Trim,Pilsen,2025-04-30,2025-06-05,Completed
+SR25-01096,Rodent Baiting,Pilsen,2025-03-27,2025-04-26,Completed
+SR25-01097,Graffiti Removal,Hyde Park,2025-08-20,2025-08-22,Completed
+SR25-01098,Pothole in Street,Logan Square,2026-12-18,,Open
+SR25-01099,Street Light Out,Logan Square,2026-03-11,2026-03-20,Completed
+SR25-01100,Graffiti Removal,Pilsen,2026-05-07,2026-05-08,Completed
+SR25-01101,Street Light Out,Pilsen,2026-08-07,2026-08-24,Completed
+SR25-01102,Tree Trim,Lincoln Park,2025-01-13,2025-02-02,Completed
+SR25-01103,Tree Trim,Austin,2025-03-26,2025-08-04,Completed
+SR25-01104,Rodent Baiting,Austin,2025-09-05,2025-09-30,Completed
+SR25-01105,Tree Trim,Uptown,2026-05-15,2026-06-29,Completed
+SR25-01106,Graffiti Removal,Austin,2026-06-13,2026-06-24,Completed
+SR25-01107,Tree Trim,Logan Square,2025-09-22,2025-10-14,Completed
+SR25-01108,Graffiti Removal,Uptown,2026-12-02,,Open
+SR25-01109,Street Light Out,Logan Square,2026-10-07,2026-10-10,Completed
+SR25-01110,Street Light Out,Uptown,2026-11-03,2026-11-07,Completed
+SR25-01111,Rodent Baiting,Austin,2025-07-03,2025-07-27,Completed
+SR25-01112,Rodent Baiting,Lincoln Park,2025-11-03,2025-11-15,Completed
+SR25-01113,Rodent Baiting,Logan Square,2025-10-29,2025-11-02,Completed
+SR25-01114,Tree Trim,Pilsen,2025-02-06,2025-05-21,Completed
+SR25-01115,Street Light Out,Logan Square,2026-11-17,2026-11-21,Completed
+SR25-01116,Street Light Out,Uptown,2026-06-27,2026-07-11,Completed
+SR25-01117,Rodent Baiting,Pilsen,2026-12-07,2027-01-20,Completed
+SR25-01118,Tree Trim,Austin,2025-05-29,2025-06-15,Completed
+SR25-01119,Street Light Out,Logan Square,2025-04-27,2025-05-12,Completed
+SR25-01120,Street Light Out,Hyde Park,2025-06-22,2025-07-11,Completed
+SR25-01121,Rodent Baiting,Logan Square,2026-10-06,2026-11-01,Completed
+SR25-01122,Rodent Baiting,Logan Square,2025-04-17,2025-05-16,Completed
+SR25-01123,Graffiti Removal,Hyde Park,2025-01-02,2025-01-10,Completed
+SR25-01124,Rodent Baiting,Hyde Park,2025-04-06,2025-05-06,Completed
+SR25-01125,Street Light Out,Austin,2025-12-23,2026-01-06,Completed
+SR25-01126,Rodent Baiting,Pilsen,2025-07-06,2025-07-30,Completed
+SR25-01127,Graffiti Removal,Uptown,2026-11-01,2026-11-05,Completed
+SR25-01128,Tree Trim,Hyde Park,2025-02-12,2025-03-21,Completed
+SR25-01129,Pothole in Street,Pilsen,2026-04-22,2026-05-04,Completed
+SR25-01130,Rodent Baiting,Lincoln Park,2026-09-03,2026-09-11,Completed
+SR25-01131,Rodent Baiting,Uptown,2026-07-07,2026-07-27,Completed
+SR25-01132,Tree Trim,Austin,2025-08-07,2025-12-25,Completed
+SR25-01133,Tree Trim,Pilsen,2025-06-12,2025-09-24,Completed
+SR25-01134,Tree Trim,Lincoln Park,2026-12-21,2027-02-27,Completed
+SR25-01135,Rodent Baiting,Lincoln Park,2026-10-24,2026-10-29,Completed
+SR25-01136,Graffiti Removal,Lincoln Park,2026-03-14,2026-03-18,Completed
+SR25-01137,Pothole in Street,Austin,2026-05-01,2026-05-17,Completed
+SR25-01138,Graffiti Removal,Austin,2025-09-04,2025-09-12,Completed
+SR25-01139,Rodent Baiting,Logan Square,2026-03-24,2026-04-09,Completed
+SR25-01140,Pothole in Street,Hyde Park,2026-01-15,2026-02-15,Completed
+SR25-01141,Rodent Baiting,Pilsen,2026-12-30,2027-01-31,Completed
+SR25-01142,Street Light Out,Lincoln Park,2025-02-16,2025-03-05,Completed
+SR25-01143,Tree Trim,Uptown,2026-01-03,2026-01-12,Completed
+SR25-01144,Rodent Baiting,Austin,2026-03-12,2026-04-17,Completed
+SR25-01145,Street Light Out,Logan Square,2025-01-31,2025-02-03,Completed
+SR25-01146,Graffiti Removal,Lincoln Park,2026-01-13,2026-01-15,Completed
+SR25-01147,Graffiti Removal,Lincoln Park,2025-03-02,2025-03-12,Completed
+SR25-01148,Rodent Baiting,Hyde Park,2025-12-11,2025-12-18,Completed
+SR25-01149,Street Light Out,Austin,2025-12-16,2025-12-17,Completed
+SR25-01150,Tree Trim,Lincoln Park,2025-07-10,2025-07-25,Completed
+SR25-01151,Street Light Out,Lincoln Park,2026-01-23,2026-02-03,Completed
+SR25-01152,Tree Trim,Austin,2025-11-07,2025-11-23,Completed
+SR25-01153,Tree Trim,Hyde Park,2025-12-30,2026-01-15,Completed
+SR25-01154,Tree Trim,Austin,2025-09-26,2025-10-16,Completed
+SR25-01155,Graffiti Removal,Uptown,2025-12-18,2025-12-27,Completed
+SR25-01156,Pothole in Street,Lincoln Park,2025-12-03,2025-12-17,Completed
+SR25-01157,Street Light Out,Austin,2026-04-15,2026-05-01,Completed
+SR25-01158,Tree Trim,Austin,2026-08-25,2026-11-05,Completed
+SR25-01159,Street Light Out,Austin,2026-03-02,2026-03-29,Completed
+SR25-01160,Pothole in Street,Austin,2025-10-30,2025-12-01,Completed
+SR25-01161,Graffiti Removal,Hyde Park,2026-02-13,2026-02-15,Completed
+SR25-01162,Rodent Baiting,Hyde Park,2025-03-15,2025-03-30,Completed
+SR25-01163,Street Light Out,Hyde Park,2026-09-05,2026-09-16,Completed
+SR25-01164,Tree Trim,Lincoln Park,2026-05-27,2026-06-09,Completed
+SR25-01165,Pothole in Street,Logan Square,2026-02-27,2026-03-18,Completed
+SR25-01166,Rodent Baiting,Logan Square,2026-02-14,2026-03-06,Completed
+SR25-01167,Rodent Baiting,Logan Square,2026-01-13,2026-01-15,Completed
+SR25-01168,Tree Trim,Pilsen,2025-02-16,2025-05-02,Completed
+SR25-01169,Rodent Baiting,Hyde Park,2026-01-22,2026-01-26,Completed
+SR25-01170,Graffiti Removal,Uptown,2025-02-23,2025-02-24,Completed
+SR25-01171,Graffiti Removal,Logan Square,2025-06-10,2025-06-12,Completed
+SR25-01172,Street Light Out,Austin,2026-05-08,2026-06-09,Completed
+SR25-01173,Pothole in Street,Pilsen,2025-01-30,2025-03-11,Completed
+SR25-01174,Pothole in Street,Hyde Park,2026-07-03,2026-08-07,Completed
+SR25-01175,Street Light Out,Austin,2026-03-06,2026-03-12,Completed
+SR25-01176,Tree Trim,Uptown,2026-11-01,2027-01-08,Completed
+SR25-01177,Pothole in Street,Logan Square,2026-01-31,2026-02-19,Completed
+SR25-01178,Rodent Baiting,Hyde Park,2026-12-16,2027-01-10,Completed
+SR25-01179,Street Light Out,Pilsen,2025-11-04,2025-11-28,Completed
+SR25-01180,Rodent Baiting,Uptown,2026-06-22,2026-07-10,Completed
+SR25-01181,Pothole in Street,Uptown,2026-07-04,2026-08-13,Completed
+SR25-01182,Rodent Baiting,Austin,2026-09-06,2026-10-03,Completed
+SR25-01183,Street Light Out,Hyde Park,2025-01-08,2025-01-27,Completed
+SR25-01184,Street Light Out,Uptown,2025-10-04,2025-10-09,Completed
+SR25-01185,Tree Trim,Austin,2026-10-12,2026-12-21,Completed
+SR25-01186,Tree Trim,Austin,2025-12-03,2026-01-24,Completed
+SR25-01187,Tree Trim,Pilsen,2025-10-09,2025-11-02,Completed
+SR25-01188,Tree Trim,Pilsen,2026-04-18,2026-05-07,Completed
+SR25-01189,Rodent Baiting,Pilsen,2026-06-25,2026-07-01,Completed
+SR25-01190,Pothole in Street,Hyde Park,2026-05-07,2026-05-24,Completed
+SR25-01191,Graffiti Removal,Lincoln Park,2025-04-17,2025-04-27,Completed
+SR25-01192,Tree Trim,Hyde Park,2025-05-08,2025-07-09,Completed
+SR25-01193,Street Light Out,Logan Square,2026-07-20,2026-08-06,Completed
+SR25-01194,Pothole in Street,Lincoln Park,2025-12-08,2026-01-03,Completed
+SR25-01195,Tree Trim,Uptown,2026-04-30,2026-07-11,Completed
+SR25-01196,Tree Trim,Lincoln Park,2026-09-03,2026-10-17,Completed
+SR25-01197,Pothole in Street,Pilsen,2026-06-27,2026-07-22,Completed
+SR25-01198,Street Light Out,Lincoln Park,2026-04-16,2026-05-02,Completed
+SR25-01199,Rodent Baiting,Pilsen,2025-12-24,2026-01-29,Completed
+SR25-01200,Graffiti Removal,Logan Square,2026-10-31,2026-11-01,Completed

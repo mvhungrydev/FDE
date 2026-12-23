@@ -1,0 +1,11 @@
+SHIPFAST PARCEL MANIFEST AND BILL OF LADING
+BOL: SF-240199   Date: Nov 24, 2026   Carrier: ShipFast Express
+Shipper: Texoma Toys, 400 Lake Rd, Denison, TX 75020
+Consignee: Gulf Toys Outlet, 22 Seawall Blvd, Galveston, TX 77550
+Pieces and weights (metric scale at origin):
+  1. 4 boxes, plush toys, 40 kg
+  2. 2 boxes, board games, 30 kg
+  3. 1 box, wooden train sets, 25 kg
+  4. 3 boxes, puzzles, 45 kg
+  5. 2 boxes, kites, 80 kg
+Total: 12 boxes, 220 kg

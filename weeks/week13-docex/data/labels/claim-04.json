@@ -1,0 +1,20 @@
+{
+ "doc": "claim-04.txt",
+ "kind": "claim",
+ "outcome": "ok",
+ "expected": {
+  "claimant_company": "Sabine Appliances",
+  "contact_name": "Ivan Patel",
+  "contact_email": "ivan.patel@sabineappliances.com",
+  "shipment_id": "SH-0005521",
+  "delivered_date": "2026-11-25",
+  "damage_description": "One of three refrigerators has a dented door and a cracked shelf.",
+  "damaged_items": [
+   "Refrigerator"
+  ],
+  "claimed_amount_usd": 680,
+  "photos_attached": false,
+  "noted_on_receipt": false,
+  "language": "en"
+ }
+}

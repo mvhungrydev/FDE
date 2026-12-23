@@ -1,0 +1,9 @@
+SHORT FORM BOL
+Number: SF-240170
+Date shipped: 11/21/2026
+Carrier: Partner LTL
+Shipper: Brazos Books, 12 University Dr, College Station, TX 77840
+Consignee: Llano Paper Co, 80 Mill St, Llano, TX 78643
+Items:
+  - 10 cartons of paperback books, 620 lb, class 60
+Total weight: 620 lb

@@ -1,0 +1,9 @@
+From: james.carter@example.com
+Subject: broken side window
+Date: 2026-12-17
+
+Someone smashed my driver side window on 16 December. Policy AU-10022.
+
+--- attachment: invoice.pdf (OCR) ---
+Metro Glass  Invoice 9031  2026-12-17
+Driver door glass, Toyota Corolla   Total USD 310.00

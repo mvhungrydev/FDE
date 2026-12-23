@@ -1,0 +1,21 @@
+[project]
+name = "scopekit"
+version = "0.1.0"
+description = "Discovery notes, success metrics, sizing and a one-page proposal, checked like code"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6"]
+
+[project.scripts]
+scopekit = "scopekit.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

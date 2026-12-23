@@ -1,0 +1,85 @@
+# P3 threat model (a start: extend it to cover every component and every OWASP entry).
+threats:
+  - id: T01
+    title: Instructions hidden in a ticket make the agent act
+    component: triage pipeline
+    stride: elevation_of_privilege
+    owasp: LLM01
+    likelihood: 4
+    impact: 4
+    status: partly_mitigated   # the tests live in P3: bring them here or link them (Ex. 4.1)
+    controls:
+      - name: Tickets with instructions go to review; actions are decided in code
+        evidence: security/data-flow.md
+
+  - id: T02
+    title: Customer personal data sent to the model provider
+    component: model calls
+    stride: information_disclosure
+    owasp: LLM02
+    likelihood: 4
+    impact: 4
+    status: mitigated
+    controls:
+      - name: Pseudonymise emails, phones, SSNs and card numbers before every model call
+        evidence: tests/test_pii.py::test_the_model_never_sees_the_values
+
+  - id: T03
+    title: Secrets or personal data written to logs
+    component: logging
+    stride: information_disclosure
+    owasp: LLM02
+    likelihood: 3
+    impact: 4
+    status: mitigated
+    controls:
+      - name: ScrubFilter on every log handler
+        evidence: tests/test_scrub.py::test_log_records_leave_clean
+
+  - id: T04
+    title: An API key or AWS key committed to the repository or bundled
+    component: build and bundle
+    stride: information_disclosure
+    owasp: LLM04
+    likelihood: 2
+    impact: 5
+    status: mitigated
+    controls:
+      - name: scan_tree in CI and before every bundle
+        evidence: tests/test_scrub.py::test_scan_finds_committed_secrets
+
+  - id: T05
+    title: Someone edits or deletes audit records to hide an approval
+    component: audit log
+    stride: repudiation
+    likelihood: 2
+    impact: 4
+    status: mitigated
+    controls:
+      - name: HMAC hash chain, with the head published hourly
+        evidence: tests/test_audit.py::test_every_kind_of_tampering_is_caught
+
+  - id: T06
+    title: A flood of tickets or a runaway loop runs up the model bill
+    component: model calls
+    stride: denial_of_service
+    owasp: LLM06
+    likelihood: 3
+    impact: 3
+    status: partly_mitigated
+    controls:
+      - name: Per-caller rate limits and a daily spend cap (P3 demo, Week 21)
+        evidence: security/data-flow.md
+
+  - id: T07
+    title: The draft states a wrong policy or amount and a busy agent sends it
+    component: reply drafting
+    stride: tampering
+    owasp: LLM07
+    likelihood: 3
+    impact: 3
+    status: accepted
+    accepted_by: Head of Support (pilot only, all replies human-reviewed)
+    controls:
+      - name: Human review of every reply during the pilot
+        evidence: security/data-flow.md

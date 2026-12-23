@@ -1,0 +1,21 @@
+[project]
+name = "adoptkit"
+version = "0.1.0"
+description = "Capstone handover: adoption metrics, docs checks and the portfolio demo plan"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6"]
+
+[project.scripts]
+adoptkit = "adoptkit.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

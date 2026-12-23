@@ -1,0 +1,9 @@
+BILL OF LADING - SF-240184 - 11/23/2026
+Carrier: ShipFast Ground   PRO: 7704630
+Shipper: Waco Electronics Inc, 5 Tech Dr, Waco, TX 76701
+Consignee: Sabine Appliances LLC, 1200 Gulf Fwy, Beaumont, TX 77701
+PCS  DESCRIPTION                     WEIGHT LB  CLASS
+3    Refrigerators, crated           1,350      125
+2    Washing machines, crated        420        125
+TOTAL: 5 PCS  1,950 LB
+Special instructions: Inside delivery.

@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: One row per order with its latest status and amount.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      # TODO (Stage 5): an accepted_values test on status:
+      #   placed, shipped, delivered, cancelled, returned
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_id
+  - name: dim_customers
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+  - name: daily_revenue
+    # TODO (Stage 5): add unique and not_null tests on order_date.

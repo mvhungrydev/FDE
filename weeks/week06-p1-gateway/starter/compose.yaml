@@ -1,0 +1,17 @@
+services:
+  crm:
+    image: python:3.12-slim
+    command: python /mocks/crm_server.py --host 0.0.0.0 --failure-rate 0.3 --quiet
+    volumes:
+      - ./mocks:/mocks:ro
+
+  gateway:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      GATEWAY_API_KEYS: '["dev-key"]'
+      GATEWAY_CRM_BASE_URL: http://crm:8765
+      GATEWAY_NWS_USER_AGENT: "(fde-gateway, you@example.com)"
+    depends_on:
+      - crm

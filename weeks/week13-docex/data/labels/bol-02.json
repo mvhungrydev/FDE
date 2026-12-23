@@ -1,0 +1,49 @@
+{
+ "doc": "bol-02.txt",
+ "kind": "bol",
+ "outcome": "ok",
+ "expected": {
+  "bol_number": "SF-240133",
+  "ship_date": "2026-11-18",
+  "carrier": "Lone Star Freight",
+  "pro_number": "5512098",
+  "shipper": {
+   "name": "Pecos Hardware Inc",
+   "street": "410 W Main St",
+   "city": "San Antonio",
+   "state": "TX",
+   "postal_code": "78205",
+   "country": "US"
+  },
+  "consignee": {
+   "name": "Big Bend Tools Co",
+   "street": "9 Ranch Rd 170",
+   "city": "Alpine",
+   "state": "TX",
+   "postal_code": "79830",
+   "country": "US"
+  },
+  "items": [
+   {
+    "pieces": 2,
+    "description": "Hand tools, boxed, on skid",
+    "weight_lb": 1200,
+    "freight_class": "70",
+    "hazmat": false,
+    "un_number": null
+   },
+   {
+    "pieces": 1,
+    "description": "Steel shelving kit",
+    "weight_lb": 850,
+    "freight_class": "85",
+    "hazmat": false,
+    "un_number": null
+   }
+  ],
+  "total_pieces": 3,
+  "total_weight_lb": 2050,
+  "hazmat": false,
+  "special_instructions": null
+ }
+}

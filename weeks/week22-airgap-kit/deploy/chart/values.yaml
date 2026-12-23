@@ -1,0 +1,23 @@
+image:
+  repository: registry.corp.example/shipfast/shipfast-mcp   # your private registry
+  tag: "0.2.0"
+  pullPolicy: IfNotPresent
+imagePullSecrets:
+  - name: corp-registry          # created by the platform team, not by this chart
+
+replicaCount: 2
+
+config:
+  issuer: https://login.corp.example/
+  resourceUrl: https://mcp.shipfast.corp.example/mcp
+  jwksUrl: https://login.corp.example/.well-known/jwks.json
+
+# Name of an existing Secret with key SHIPFAST_STATE_KEYS (Week 18: shared by every pod)
+stateKeysSecret: shipfast-mcp-state
+
+resources:
+  requests: {cpu: 100m, memory: 192Mi}
+  limits: {cpu: "1", memory: 512Mi}
+
+service:
+  port: 80

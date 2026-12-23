@@ -1,0 +1,24 @@
+[project]
+name = "askcity"
+version = "0.1.0"
+description = "Flagship B: Ask the City - text-to-SQL over open city data that you can prove is correct"
+requires-python = ">=3.12"
+dependencies = ["duckdb>=1.1", "sqlglot>=25", "pyyaml>=6"]
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.70"]
+
+[project.scripts]
+askcity = "askcity.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
